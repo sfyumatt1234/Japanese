@@ -44,6 +44,36 @@ npm run preview  # serve the production build locally
 npm run lint     # eslint
 ```
 
+## Hosting on a custom domain (e.g. `test.gigxmatch.com:5173`)
+
+The Vite dev and preview servers are already configured to bind to `0.0.0.0:5173`
+and to accept the host `test.gigxmatch.com` (see `app/vite.config.ts`).
+
+1. Point a DNS **A record** for `test.gigxmatch.com` at the public IP of the
+   machine that will run the server.
+2. Open port `5173/tcp` in your firewall / security group.
+3. Start the server on that machine:
+
+   ```bash
+   cd app
+   npm install
+   npm run dev -- --host 0.0.0.0     # or: npm run build && npm run preview
+   ```
+
+4. Visit `http://test.gigxmatch.com:5173/`.
+
+### Notes
+
+- Vite ≥ 4 blocks unknown hosts by default — the `server.allowedHosts` /
+  `preview.allowedHosts` entries in `vite.config.ts` whitelist
+  `test.gigxmatch.com` and anything under `*.gigxmatch.com`.
+- HMR (hot reload) is configured to talk back to `test.gigxmatch.com:5173`. If
+  you terminate TLS at a reverse proxy in front of the dev server, change
+  `hmr.protocol` to `wss` and `hmr.clientPort` to the public HTTPS port.
+- For a production deployment behind HTTPS (`https://test.gigxmatch.com`),
+  prefer `npm run build` and serve `app/dist/` with nginx/Caddy/Cloudflare
+  Pages, or run `npm run preview` behind a reverse proxy.
+
 ## Project layout
 
 ```

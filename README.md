@@ -44,6 +44,21 @@ npm run preview  # serve the production build locally
 npm run lint     # eslint
 ```
 
+## One-click start on Windows
+
+From the repo root, double-click `start.bat` (or run it from a terminal):
+
+```cmd
+start.bat           :: install deps (first run) and launch the dev server
+start.bat preview   :: production build + preview server
+start.bat build     :: production build only (output in app\dist)
+```
+
+The script checks for Node.js, runs `npm install` if needed, and starts Vite
+on `0.0.0.0:5173` so the site is reachable at
+`http://test.gigxmatch.com:5173/` (and `http://localhost:5173/` on the
+host machine).
+
 ## Hosting on a custom domain (e.g. `test.gigxmatch.com:5173`)
 
 The Vite dev and preview servers are already configured to bind to `0.0.0.0:5173`

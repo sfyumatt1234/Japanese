@@ -1,3 +1,6 @@
+import { importedVocabulary } from './imported/vocabulary';
+import { loadImportedVocabulary } from '../lib/import/storage';
+
 export type JLPTLevel = 'N5' | 'N4' | 'N3' | 'N2' | 'N1';
 
 export type PartOfSpeech =
@@ -118,7 +121,7 @@ export const JLPT_LEVEL_DESCRIPTIONS: Record<
   },
 };
 
-export const vocabulary: VocabEntry[] = [
+export const curatedVocabulary: VocabEntry[] = [
   // ============ N5 ============
   {
     id: 'n5-1',
@@ -1145,3 +1148,25 @@ export const ALL_CATEGORIES: Category[] = [
 ];
 
 export const ALL_LEVELS: JLPTLevel[] = ['N5', 'N4', 'N3', 'N2', 'N1'];
+
+export function getVocabulary(): VocabEntry[] {
+  const seen = new Set<string>();
+
+  return [...curatedVocabulary, ...importedVocabulary, ...loadImportedVocabulary()].filter(
+    (entry) => {
+      const key = [
+        entry.kanji,
+        entry.hiragana,
+        entry.meaningEn,
+        entry.level,
+        entry.pos,
+      ].join('|');
+
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    }
+  );
+}
+
+export const vocabulary: VocabEntry[] = getVocabulary();

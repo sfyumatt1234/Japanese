@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import {
   ALL_LEVELS,
   type JLPTLevel,
-  vocabulary,
+  getVocabulary,
 } from '../data/vocabulary';
 import { hasKanji, toKatakana } from '../lib/kana';
 import SpeakButton from '../components/SpeakButton';
@@ -10,6 +10,7 @@ import SpeakButton from '../components/SpeakButton';
 export default function Kanji() {
   const [level, setLevel] = useState<JLPTLevel | 'ALL'>('ALL');
   const [query, setQuery] = useState('');
+  const vocabulary = getVocabulary();
 
   const items = useMemo(() => {
     return vocabulary.filter((v) => {

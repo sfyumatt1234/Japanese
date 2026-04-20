@@ -8,9 +8,9 @@ import {
   JLPT_LEVEL_DESCRIPTIONS,
   PART_OF_SPEECH_LABELS,
   type Category,
+  getVocabulary,
   type JLPTLevel,
   type PartOfSpeech,
-  vocabulary,
 } from '../data/vocabulary';
 import { toKatakana } from '../lib/kana';
 import SpeakButton from '../components/SpeakButton';
@@ -40,6 +40,7 @@ const LEVEL_COLOR: Record<JLPTLevel, string> = {
 
 export default function Vocabulary() {
   const [searchParams, setSearchParams] = useSearchParams();
+  const vocabulary = getVocabulary();
 
   const [query, setQuery] = useState('');
   const [levels, setLevels] = useState<Set<JLPTLevel>>(() => {

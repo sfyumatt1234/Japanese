@@ -3,7 +3,7 @@ import {
   ALL_LEVELS,
   JLPT_LEVEL_DESCRIPTIONS,
   PART_OF_SPEECH_LABELS,
-  vocabulary,
+  getVocabulary,
   type JLPTLevel,
   type PartOfSpeech,
 } from '../data/vocabulary';
@@ -57,6 +57,8 @@ const LEVEL_GOALS: Record<JLPTLevel, { kanji: string; skills: string[] }> = {
 };
 
 export default function Levels() {
+  const vocabulary = getVocabulary();
+
   return (
     <div className="mx-auto max-w-6xl px-4 py-10">
       <h1 className="jp-serif text-3xl sm:text-4xl font-black text-slate-900">

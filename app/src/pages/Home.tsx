@@ -2,11 +2,12 @@ import { Link } from 'react-router-dom';
 import {
   ALL_LEVELS,
   JLPT_LEVEL_DESCRIPTIONS,
-  vocabulary,
+  getVocabulary,
 } from '../data/vocabulary';
 import SpeakButton from '../components/SpeakButton';
 
 export default function Home() {
+  const vocabulary = getVocabulary();
   const totalWords = vocabulary.length;
 
   return (

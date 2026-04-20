@@ -6,6 +6,7 @@ const navItems = [
   { to: '/kanji', label: '漢字対照', en: 'Kanji' },
   { to: '/vocab', label: '語彙バンク', en: 'Vocabulary' },
   { to: '/levels', label: 'JLPT', en: 'Levels' },
+  { to: '/import', label: '匯入', en: 'Import' },
 ];
 
 export default function Layout() {

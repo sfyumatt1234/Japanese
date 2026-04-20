@@ -5,6 +5,7 @@ import Gojuon from './pages/Gojuon';
 import Kanji from './pages/Kanji';
 import Vocabulary from './pages/Vocabulary';
 import Levels from './pages/Levels';
+import ImportPage from './pages/Import';
 
 export default function App() {
   return (
@@ -16,6 +17,7 @@ export default function App() {
           <Route path="kanji" element={<Kanji />} />
           <Route path="vocab" element={<Vocabulary />} />
           <Route path="levels" element={<Levels />} />
+          <Route path="import" element={<ImportPage />} />
           <Route path="*" element={<Home />} />
         </Route>
       </Routes>

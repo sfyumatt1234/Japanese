@@ -42,7 +42,7 @@ export default function Vocabulary() {
   const [searchParams, setSearchParams] = useSearchParams();
   const vocabulary = getVocabulary();
 
-  const [query, setQuery] = useState('');
+  const [query, setQuery] = useState(searchParams.get('query') ?? '');
   const [levels, setLevels] = useState<Set<JLPTLevel>>(() => {
     const lvl = searchParams.get('level') as JLPTLevel | null;
     return new Set(lvl ? [lvl] : []);
@@ -53,9 +53,10 @@ export default function Vocabulary() {
   useEffect(() => {
     const params: Record<string, string> = {};
     if (levels.size === 1) params.level = Array.from(levels)[0];
+    if (query.trim()) params.query = query.trim();
     setSearchParams(params, { replace: true });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [levels]);
+  }, [levels, query]);
 
   const toggle = <T,>(set: Set<T>, value: T, setter: (s: Set<T>) => void) => {
     const next = new Set(set);

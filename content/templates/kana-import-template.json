@@ -1,0 +1,26 @@
+{
+  "defaults": {
+    "sourceType": "kana",
+    "group": "seion",
+    "studyLevel": "beginner"
+  },
+  "rows": [
+    {
+      "rowLabel": "a-row",
+      "hiragana": "あ",
+      "katakana": "ア",
+      "romaji": "a",
+      "level": "N5",
+      "notes": "Basic vowel"
+    },
+    {
+      "group": "dakuten",
+      "rowLabel": "ga-row",
+      "hiragana": "が",
+      "katakana": "ガ",
+      "romaji": "ga",
+      "level": "N5",
+      "notes": "Voiced counterpart"
+    }
+  ]
+}

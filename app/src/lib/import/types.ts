@@ -9,15 +9,19 @@ export type StudyLevel =
 
 export type ImportSourceType = 'vocab' | 'kana' | 'grammar';
 
-export interface VocabularyImportRow {
+export interface ImportRow {
   sourceType?: ImportSourceType;
   title?: string;
+  slug?: string;
+  group?: string;
+  rowLabel?: string;
   kanji?: string;
   hiragana?: string;
   katakana?: string;
   romaji?: string;
   meaningEn?: string;
   meaningZh?: string;
+  summary?: string;
   pos?: string;
   category?: string;
   subcategory?: string;
@@ -29,25 +33,55 @@ export interface VocabularyImportRow {
   example_zh?: string;
   notes?: string;
   bodyMd?: string;
+  relatedTerms?: string[] | string;
   tags?: string[] | string;
 }
+
+export type VocabularyImportRow = ImportRow;
 
 export interface ParsedImportData {
   format: 'markdown' | 'csv' | 'json';
   sourceName: string;
-  defaults: Partial<VocabularyImportRow>;
-  rows: VocabularyImportRow[];
+  defaults: Partial<ImportRow>;
+  rows: ImportRow[];
 }
 
 export interface ImportIssue {
   severity: 'warning' | 'error';
   rowNumber: number;
-  field?: keyof VocabularyImportRow | 'entry';
+  field?: keyof ImportRow | 'entry';
   message: string;
 }
 
+export interface NormalizedKanaEntry {
+  id: string;
+  group: string;
+  rowLabel?: string;
+  hiragana: string;
+  katakana: string;
+  romaji: string;
+  notes?: string;
+  level?: string;
+  studyLevel?: StudyLevel;
+}
+
+export interface NormalizedGrammarEntry {
+  id: string;
+  title: string;
+  slug: string;
+  group: string;
+  summary?: string;
+  bodyMd: string;
+  tags: string[];
+  relatedTerms: string[];
+  level?: string;
+  studyLevel?: StudyLevel;
+}
+
 export interface NormalizedImportResult {
-  entries: VocabEntry[];
+  vocabularyEntries: VocabEntry[];
+  kanaEntries: NormalizedKanaEntry[];
+  grammarEntries: NormalizedGrammarEntry[];
   issues: ImportIssue[];
   skippedRows: number;
 }

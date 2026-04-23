@@ -1,4 +1,4 @@
-import type { ParsedImportData, VocabularyImportRow } from './types';
+import type { ImportRow, ParsedImportData } from './types';
 
 function parseCsvLine(line: string): string[] {
   const values: string[] = [];
@@ -41,6 +41,11 @@ function coerceTags(value: string): string[] | undefined {
     .filter(Boolean);
 }
 
+function coerceListColumn(key: string, value: string): string[] | undefined {
+  if (key !== 'tags' && key !== 'relatedTerms') return undefined;
+  return coerceTags(value);
+}
+
 export function parseCsvImport(text: string, sourceName: string): ParsedImportData {
   const lines = text
     .replace(/^\uFEFF/, '')
@@ -53,7 +58,7 @@ export function parseCsvImport(text: string, sourceName: string): ParsedImportDa
   }
 
   const headers = parseCsvLine(lines[0]);
-  const rows: VocabularyImportRow[] = lines.slice(1).map((line) => {
+  const rows: ImportRow[] = lines.slice(1).map((line) => {
     const cells = parseCsvLine(line);
     const row: Record<string, unknown> = {};
 
@@ -61,10 +66,10 @@ export function parseCsvImport(text: string, sourceName: string): ParsedImportDa
       const key = header.trim();
       const value = cells[index]?.trim() ?? '';
       if (!key || !value) return;
-      row[key] = key === 'tags' ? coerceTags(value) : value;
+      row[key] = coerceListColumn(key, value) ?? value;
     });
 
-    return row as VocabularyImportRow;
+    return row as ImportRow;
   });
 
   return {

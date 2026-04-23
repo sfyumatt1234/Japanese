@@ -5,6 +5,7 @@ import {
   youonRows,
   type KanaEntry,
 } from '../data/gojuon';
+import { getKanaStudyContent } from '../data/studyContent';
 import SpeakButton from '../components/SpeakButton';
 import { speakJapanese } from '../lib/tts';
 
@@ -87,7 +88,18 @@ function KanaGrid({
 
 export default function Gojuon() {
   const [mode, setMode] = useState<KanaMode>('both');
-  const [tab, setTab] = useState<'seion' | 'dakuten' | 'youon'>('seion');
+  const [tab, setTab] = useState<'seion' | 'dakuten' | 'youon' | 'imported'>(
+    'seion'
+  );
+  const importedKana = getKanaStudyContent();
+  const importedGroups = importedKana.reduce<
+    Array<{ group: string; entries: typeof importedKana }>
+  >((acc, entry) => {
+    const existing = acc.find((group) => group.group === entry.group);
+    if (existing) existing.entries.push(entry);
+    else acc.push({ group: entry.group, entries: [entry] });
+    return acc;
+  }, []);
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-10">
@@ -124,6 +136,7 @@ export default function Gojuon() {
           { id: 'seion', label: '清音 (Seion)' },
           { id: 'dakuten', label: '濁音・半濁音 (Dakuten)' },
           { id: 'youon', label: '拗音 (Yōon)' },
+          { id: 'imported', label: '匯入資料 (Imported)' },
         ].map((t) => (
           <button
             key={t.id}
@@ -148,6 +161,62 @@ export default function Gojuon() {
         )}
         {tab === 'youon' && (
           <KanaGrid rows={youonRows} mode={mode} columns={3} />
+        )}
+        {tab === 'imported' && (
+          <div className="space-y-6">
+            {importedGroups.length === 0 ? (
+              <div className="rounded-2xl border border-dashed border-slate-300 bg-white/60 p-8 text-center text-slate-500">
+                No imported kana yet. Use the import workspace to upload kana
+                files and they will appear here.
+              </div>
+            ) : (
+              importedGroups.map((group) => (
+                <section key={group.group}>
+                  <div className="mb-3 flex items-center justify-between gap-3">
+                    <h2 className="jp-serif text-xl font-bold text-slate-900">
+                      {group.group}
+                    </h2>
+                    <div className="text-xs text-slate-500">
+                      {group.entries.length} entries
+                    </div>
+                  </div>
+                  <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                    {group.entries.map((entry) => (
+                      <button
+                        key={entry.id}
+                        onClick={() => speakJapanese(entry.hiragana, { rate: 0.85 })}
+                        className="kana-cell h-auto min-h-24 items-start p-4 text-left"
+                      >
+                        <div className="flex w-full items-start justify-between gap-3">
+                          <div>
+                            <div className="flex items-baseline gap-2">
+                              <span className="jp-serif text-2xl text-slate-900">
+                                {mode === 'katakana' ? entry.katakana : entry.hiragana}
+                              </span>
+                              {mode === 'both' && (
+                                <span className="jp-serif text-xl text-slate-500">
+                                  {entry.katakana}
+                                </span>
+                              )}
+                            </div>
+                            <div className="mt-1 text-xs uppercase tracking-wider text-slate-500">
+                              {entry.romaji}
+                            </div>
+                          </div>
+                          <span className="pill bg-slate-100 text-slate-700 ring-slate-200">
+                            {entry.rowLabel ?? 'custom'}
+                          </span>
+                        </div>
+                        {entry.notes && (
+                          <div className="mt-3 text-xs text-slate-500">{entry.notes}</div>
+                        )}
+                      </button>
+                    ))}
+                  </div>
+                </section>
+              ))
+            )}
+          </div>
         )}
       </div>
 

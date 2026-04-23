@@ -43,6 +43,12 @@ export default function Home() {
             >
               語彙バンクを見る
             </Link>
+            <Link
+              to="/word-sheet"
+              className="inline-flex items-center rounded-xl bg-white/15 px-5 py-3 font-semibold text-white ring-1 ring-white/30 backdrop-blur hover:bg-white/25 transition"
+            >
+              表格輸入單詞
+            </Link>
             <SpeakButton
               text="こんにちは、日本語の世界へようこそ。"
               label="サンプル音声"
@@ -69,6 +75,16 @@ export default function Home() {
             title: '語彙バンク',
             desc: 'Filter by JLPT level, category, and 10+ parts of speech — nouns, verbs, adjectives, adverbs, position words, proverbs.',
             to: '/vocab',
+          },
+          {
+            title: '單詞工作表',
+            desc: 'Add words in a spreadsheet-style editor with mobile cards, live validation, and one-click save to browser storage.',
+            to: '/word-sheet',
+          },
+          {
+            title: '文法ノート',
+            desc: 'Review imported grammar notes, theory summaries, and related terms from your own study materials.',
+            to: '/grammar',
           },
           {
             title: 'JLPT N1–N5',

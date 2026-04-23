@@ -5,6 +5,8 @@ const navItems = [
   { to: '/gojuon', label: '五十音', en: 'Gojūon' },
   { to: '/kanji', label: '漢字対照', en: 'Kanji' },
   { to: '/vocab', label: '語彙バンク', en: 'Vocabulary' },
+  { to: '/word-sheet', label: '單詞表', en: 'Word Sheet' },
+  { to: '/grammar', label: '文法', en: 'Grammar' },
   { to: '/levels', label: 'JLPT', en: 'Levels' },
   { to: '/import', label: '匯入', en: 'Import' },
 ];

@@ -1,4 +1,4 @@
-import type { ParsedImportData, VocabularyImportRow } from './types';
+import type { ImportRow, ParsedImportData } from './types';
 
 function parseFrontmatterValue(raw: string): string | string[] {
   const value = raw.trim();
@@ -26,12 +26,12 @@ function parseFrontmatter(text: string) {
   }
 
   return {
-    defaults: defaults as Partial<VocabularyImportRow>,
+    defaults: defaults as Partial<ImportRow>,
     body: text.slice(match[0].length),
   };
 }
 
-function parseTableBlock(block: string): VocabularyImportRow[] {
+function parseTableBlock(block: string): ImportRow[] {
   const lines = block
     .split(/\r?\n/)
     .map((line) => line.trim())
@@ -44,7 +44,7 @@ function parseTableBlock(block: string): VocabularyImportRow[] {
     .map((cell) => cell.trim())
     .filter(Boolean);
 
-  const rows: VocabularyImportRow[] = [];
+  const rows: ImportRow[] = [];
   for (const line of lines.slice(2)) {
     const values = line
       .split('|')
@@ -65,10 +65,22 @@ function parseTableBlock(block: string): VocabularyImportRow[] {
               .filter(Boolean)
           : value;
     });
-    rows.push(row as VocabularyImportRow);
+    rows.push(row as ImportRow);
   }
 
   return rows;
+}
+
+function extractFirstHeading(body: string): string {
+  return body.match(/^#\s+(.+)$/m)?.[1]?.trim() ?? '';
+}
+
+function extractSectionBody(body: string, sectionName: string): string {
+  const pattern = new RegExp(
+    `^##\\s+${sectionName}\\s*$([\\s\\S]*?)(?=^##\\s+|\\Z)`,
+    'm'
+  );
+  return body.match(pattern)?.[1]?.trim() ?? '';
 }
 
 export function parseMarkdownImport(
@@ -76,6 +88,39 @@ export function parseMarkdownImport(
   sourceName: string
 ): ParsedImportData {
   const { defaults, body } = parseFrontmatter(text.replace(/^\uFEFF/, ''));
+  const sourceType = typeof defaults.sourceType === 'string' ? defaults.sourceType : 'vocab';
+
+  if (sourceType === 'grammar') {
+    const row: ImportRow = {
+      sourceType: 'grammar',
+      title:
+        (typeof defaults.title === 'string' && defaults.title) ||
+        extractFirstHeading(body) ||
+        sourceName.replace(/\.[^.]+$/, ''),
+      summary:
+        (typeof defaults.summary === 'string' && defaults.summary) ||
+        extractSectionBody(body, 'Summary') ||
+        extractSectionBody(body, 'Notes'),
+      bodyMd: body.trim(),
+      group: typeof defaults.group === 'string' ? defaults.group : 'general',
+      slug: typeof defaults.slug === 'string' ? defaults.slug : undefined,
+      tags: Array.isArray(defaults.tags) ? defaults.tags : defaults.tags,
+      relatedTerms: Array.isArray(defaults.relatedTerms)
+        ? defaults.relatedTerms
+        : defaults.relatedTerms,
+      level: typeof defaults.level === 'string' ? defaults.level : undefined,
+      studyLevel:
+        typeof defaults.studyLevel === 'string' ? defaults.studyLevel : undefined,
+    };
+
+    return {
+      format: 'markdown',
+      sourceName,
+      defaults,
+      rows: [row],
+    };
+  }
+
   const tableBlocks = body.match(/(?:^\|.*\|\s*$\r?\n?)+/gm) ?? [];
   const rows = tableBlocks.flatMap((block) => parseTableBlock(block));
 

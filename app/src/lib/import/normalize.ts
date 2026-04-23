@@ -9,7 +9,10 @@ import {
 } from '../../data/vocabulary';
 import { hasKanji, toHiragana, toKatakana, toRomaji } from '../kana';
 import type {
+  ImportRow,
   ImportIssue,
+  NormalizedGrammarEntry,
+  NormalizedKanaEntry,
   NormalizedImportResult,
   ParsedImportData,
   VocabularyImportRow,
@@ -28,6 +31,15 @@ function slugify(value: string): string {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
+}
+
+function normalizeStringList(value: string[] | string | undefined): string[] {
+  if (!value) return [];
+  if (Array.isArray(value)) return value.map((item) => clean(item)).filter(Boolean);
+  return value
+    .split(/[|,]/)
+    .map((item) => item.trim())
+    .filter(Boolean);
 }
 
 function normalizePos(value: string, issues: ImportIssue[], rowNumber: number): PartOfSpeech {
@@ -94,17 +106,156 @@ function buildExample(row: VocabularyImportRow) {
 }
 
 function coerceRow(
-  row: VocabularyImportRow,
-  defaults: Partial<VocabularyImportRow>
-): VocabularyImportRow {
+  row: ImportRow,
+  defaults: Partial<ImportRow>
+): ImportRow {
   return { ...defaults, ...row };
 }
 
-export function normalizeVocabularyImport(
+function normalizeVocabularyRow(
+  merged: VocabularyImportRow,
+  sourceSlug: string,
+  rowNumber: number,
+  nextIndex: number,
+  issues: ImportIssue[]
+): VocabEntry | null {
+  const kanji = clean(merged.kanji);
+  const rawHiragana = clean(merged.hiragana);
+  const rawKatakana = clean(merged.katakana);
+  const hiragana = rawHiragana || (rawKatakana ? toHiragana(rawKatakana) : '');
+  const katakana = rawKatakana || (hiragana ? toKatakana(hiragana) : '');
+
+  if (!hiragana && !(kanji && !hasKanji(kanji))) {
+    issues.push({
+      severity: 'error',
+      rowNumber,
+      field: 'hiragana',
+      message: 'Missing hiragana/reading. Row was skipped.',
+    });
+    return null;
+  }
+
+  const meaningEn = clean(merged.meaningEn) || clean(merged.meaningZh);
+  if (!meaningEn) {
+    issues.push({
+      severity: 'error',
+      rowNumber,
+      field: 'meaningEn',
+      message: 'Missing meaningEn/meaningZh. Row was skipped.',
+    });
+    return null;
+  }
+
+  const pos = normalizePos(clean(merged.pos), issues, rowNumber);
+  const category = normalizeCategory(clean(merged.category), issues, rowNumber);
+  const level = normalizeLevel(clean(merged.level), issues, rowNumber);
+  const romaji =
+    clean(merged.romaji) || toRomaji(hiragana || clean(merged.kanji) || katakana);
+
+  return {
+    id: `${sourceSlug}-${String(nextIndex).padStart(3, '0')}`,
+    kanji: kanji && hasKanji(kanji) ? kanji : '',
+    hiragana: hiragana || toHiragana(kanji),
+    ...(katakana ? { katakana } : {}),
+    romaji,
+    meaningEn,
+    meaningZh: clean(merged.meaningZh),
+    pos,
+    category,
+    level,
+    ...(buildExample(merged) ? { example: buildExample(merged) } : {}),
+  };
+}
+
+function normalizeKanaRow(
+  merged: ImportRow,
+  sourceSlug: string,
+  rowNumber: number,
+  nextIndex: number,
+  issues: ImportIssue[]
+): NormalizedKanaEntry | null {
+  const rawHiragana = clean(merged.hiragana);
+  const rawKatakana = clean(merged.katakana);
+  const hiragana = rawHiragana || (rawKatakana ? toHiragana(rawKatakana) : '');
+  const katakana = rawKatakana || (hiragana ? toKatakana(hiragana) : '');
+
+  if (!hiragana && !katakana) {
+    issues.push({
+      severity: 'error',
+      rowNumber,
+      field: 'hiragana',
+      message: 'Kana rows need hiragana or katakana. Row was skipped.',
+    });
+    return null;
+  }
+
+  return {
+    id: `${sourceSlug}-kana-${String(nextIndex).padStart(3, '0')}`,
+    group: clean(merged.group) || 'general',
+    ...(clean(merged.rowLabel) ? { rowLabel: clean(merged.rowLabel) } : {}),
+    hiragana,
+    katakana,
+    romaji: clean(merged.romaji) || toRomaji(hiragana || toHiragana(katakana)),
+    ...(clean(merged.notes) ? { notes: clean(merged.notes) } : {}),
+    ...(clean(merged.level) ? { level: clean(merged.level) } : {}),
+    ...(clean(merged.studyLevel) ? { studyLevel: merged.studyLevel } : {}),
+  };
+}
+
+function normalizeGrammarRow(
+  merged: ImportRow,
+  sourceSlug: string,
+  rowNumber: number,
+  nextIndex: number,
+  issues: ImportIssue[]
+): NormalizedGrammarEntry | null {
+  const title = clean(merged.title);
+  const bodyMd = clean(merged.bodyMd);
+  const summary = clean(merged.summary) || clean(merged.notes);
+
+  if (!title) {
+    issues.push({
+      severity: 'error',
+      rowNumber,
+      field: 'title',
+      message: 'Grammar rows need a title. Row was skipped.',
+    });
+    return null;
+  }
+
+  if (!bodyMd && !summary) {
+    issues.push({
+      severity: 'error',
+      rowNumber,
+      field: 'bodyMd',
+      message: 'Grammar rows need bodyMd or summary. Row was skipped.',
+    });
+    return null;
+  }
+
+  const slug = clean(merged.slug) || slugify(title);
+
+  return {
+    id: `${sourceSlug}-grammar-${String(nextIndex).padStart(3, '0')}`,
+    title,
+    slug,
+    group: clean(merged.group) || 'general',
+    ...(summary ? { summary } : {}),
+    bodyMd: bodyMd || summary,
+    tags: normalizeStringList(merged.tags),
+    relatedTerms: normalizeStringList(merged.relatedTerms),
+    ...(clean(merged.level) ? { level: clean(merged.level) } : {}),
+    ...(clean(merged.studyLevel) ? { studyLevel: merged.studyLevel } : {}),
+  };
+}
+
+export function normalizeImportData(
   parsed: ParsedImportData
 ): NormalizedImportResult {
   const issues: ImportIssue[] = [];
-  const entries: VocabEntry[] = [];
+  const vocabularyEntries: VocabEntry[] = [];
+  const kanaEntries: NormalizedKanaEntry[] = [];
+  const grammarEntries: NormalizedGrammarEntry[] = [];
   let skippedRows = 0;
   const sourceSlug = slugify(parsed.sourceName || 'import');
 
@@ -113,66 +264,62 @@ export function normalizeVocabularyImport(
     const merged = coerceRow(row, parsed.defaults);
     const sourceType = clean(merged.sourceType || 'vocab');
 
-    if (sourceType && sourceType !== 'vocab') {
-      issues.push({
-        severity: 'warning',
+    if (sourceType === 'kana') {
+      const normalized = normalizeKanaRow(
+        merged,
+        sourceSlug,
         rowNumber,
-        field: 'sourceType',
-        message: `Skipped non-vocabulary row with sourceType "${sourceType}".`,
-      });
-      skippedRows += 1;
+        kanaEntries.length + 1,
+        issues
+      );
+      if (!normalized) {
+        skippedRows += 1;
+        return;
+      }
+      kanaEntries.push(normalized);
       return;
     }
 
-    const kanji = clean(merged.kanji);
-    const rawHiragana = clean(merged.hiragana);
-    const rawKatakana = clean(merged.katakana);
-    const hiragana = rawHiragana || (rawKatakana ? toHiragana(rawKatakana) : '');
-    const katakana = rawKatakana || (hiragana ? toKatakana(hiragana) : '');
-
-    if (!hiragana && !(kanji && !hasKanji(kanji))) {
-      issues.push({
-        severity: 'error',
+    if (sourceType === 'grammar') {
+      const normalized = normalizeGrammarRow(
+        merged,
+        sourceSlug,
         rowNumber,
-        field: 'hiragana',
-        message: 'Missing hiragana/reading. Row was skipped.',
-      });
-      skippedRows += 1;
+        grammarEntries.length + 1,
+        issues
+      );
+      if (!normalized) {
+        skippedRows += 1;
+        return;
+      }
+      grammarEntries.push(normalized);
       return;
     }
 
-    const meaningEn = clean(merged.meaningEn) || clean(merged.meaningZh);
-    if (!meaningEn) {
-      issues.push({
-        severity: 'error',
-        rowNumber,
-        field: 'meaningEn',
-        message: 'Missing meaningEn/meaningZh. Row was skipped.',
-      });
+    const normalized = normalizeVocabularyRow(
+      merged,
+      sourceSlug,
+      rowNumber,
+      vocabularyEntries.length + 1,
+      issues
+    );
+    if (!normalized) {
       skippedRows += 1;
       return;
     }
-
-    const pos = normalizePos(clean(merged.pos), issues, rowNumber);
-    const category = normalizeCategory(clean(merged.category), issues, rowNumber);
-    const level = normalizeLevel(clean(merged.level), issues, rowNumber);
-    const romaji =
-      clean(merged.romaji) || toRomaji(hiragana || clean(merged.kanji) || katakana);
-
-    entries.push({
-      id: `${sourceSlug}-${String(entries.length + 1).padStart(3, '0')}`,
-      kanji: kanji && hasKanji(kanji) ? kanji : '',
-      hiragana: hiragana || toHiragana(kanji),
-      ...(katakana ? { katakana } : {}),
-      romaji,
-      meaningEn,
-      meaningZh: clean(merged.meaningZh),
-      pos,
-      category,
-      level,
-      ...(buildExample(merged) ? { example: buildExample(merged) } : {}),
-    });
+    vocabularyEntries.push(normalized);
   });
 
-  return { entries, issues, skippedRows };
+  return { vocabularyEntries, kanaEntries, grammarEntries, issues, skippedRows };
+}
+
+export function normalizeVocabularyImport(
+  parsed: ParsedImportData
+): { entries: VocabEntry[]; issues: ImportIssue[]; skippedRows: number } {
+  const normalized = normalizeImportData(parsed);
+  return {
+    entries: normalized.vocabularyEntries,
+    issues: normalized.issues,
+    skippedRows: normalized.skippedRows,
+  };
 }

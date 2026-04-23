@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { getGrammarStudyContent } from '../data/studyContent';
 import {
   ALL_LEVELS,
   JLPT_LEVEL_DESCRIPTIONS,
@@ -58,6 +59,7 @@ const LEVEL_GOALS: Record<JLPTLevel, { kanji: string; skills: string[] }> = {
 
 export default function Levels() {
   const vocabulary = getVocabulary();
+  const grammarEntries = getGrammarStudyContent();
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-10">
@@ -75,6 +77,7 @@ export default function Levels() {
           const info = JLPT_LEVEL_DESCRIPTIONS[lvl];
           const goals = LEVEL_GOALS[lvl];
           const words = vocabulary.filter((v) => v.level === lvl);
+          const grammarTopics = grammarEntries.filter((entry) => entry.level === lvl);
           const posBreakdown = words.reduce<Record<PartOfSpeech, number>>(
             (acc, v) => {
               acc[v.pos] = (acc[v.pos] ?? 0) + 1;
@@ -86,6 +89,7 @@ export default function Levels() {
           return (
             <div
               key={lvl}
+              id={`level-${lvl}`}
               className="relative overflow-hidden rounded-3xl border border-slate-200 bg-white/80 shadow-sm"
             >
               <div
@@ -118,10 +122,16 @@ export default function Levels() {
                     >
                       {lvl} の語彙を見る
                     </Link>
+                    <Link
+                      to={`/grammar?level=${lvl}`}
+                      className="rounded-lg bg-sky-500 px-3 py-1.5 text-sm font-semibold text-white hover:bg-sky-600"
+                    >
+                      {lvl} の文法を見る
+                    </Link>
                   </div>
                 </div>
 
-                <div className="mt-6 grid gap-6 md:grid-cols-3">
+                <div className="mt-6 grid gap-6 xl:grid-cols-4">
                   <div>
                     <h3 className="text-sm font-semibold text-slate-700 mb-2">
                       学習目標 · Skills
@@ -159,6 +169,35 @@ export default function Levels() {
                           </span>
                         ))}
                     </div>
+                  </div>
+                  <div>
+                    <h3 className="text-sm font-semibold text-slate-700 mb-2">
+                      文法ノート · Grammar ({grammarTopics.length} topics)
+                    </h3>
+                    {grammarTopics.length === 0 ? (
+                      <p className="text-sm text-slate-500">
+                        No imported grammar topics tagged for this level yet.
+                      </p>
+                    ) : (
+                      <>
+                        <div className="flex flex-wrap gap-1.5">
+                          {grammarTopics.slice(0, 4).map((topic) => (
+                            <Link
+                              key={topic.id}
+                              to={`/grammar?level=${lvl}&topic=${topic.slug}#grammar-${topic.slug || topic.id}`}
+                              className="pill bg-sky-50 text-sky-700 ring-sky-200 hover:bg-sky-100"
+                            >
+                              {topic.title}
+                            </Link>
+                          ))}
+                        </div>
+                        {grammarTopics.length > 4 && (
+                          <p className="mt-2 text-xs text-slate-500">
+                            + {grammarTopics.length - 4} more topics on the grammar page
+                          </p>
+                        )}
+                      </>
+                    )}
                   </div>
                 </div>
               </div>

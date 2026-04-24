@@ -1,0 +1,18 @@
+{
+  "defaults": {
+    "sourceType": "grammar",
+    "group": "parts-of-speech",
+    "studyLevel": "beginner",
+    "level": "N5",
+    "tags": ["grammar", "parts-of-speech"]
+  },
+  "rows": [
+    {
+      "title": "Uninflected vs Inflected Words",
+      "slug": "uninflected-vs-inflected",
+      "summary": "Basic distinction between words that conjugate and words that do not.",
+      "bodyMd": "- 体言: nouns, pronouns, counters\n- 用言: verbs and adjectives that inflect",
+      "relatedTerms": ["体言", "用言", "活用"]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "defaults": {
+    "sourceType": "vocab",
+    "category": "daily-life",
+    "level": "N5",
+    "studyLevel": "beginner"
+  },
+  "rows": [
+    {
+      "kanji": "私",
+      "hiragana": "わたし",
+      "katakana": "ワタシ",
+      "romaji": "watashi",
+      "meaningEn": "I / me",
+      "meaningZh": "我",
+      "pos": "pronoun",
+      "category": "daily-life",
+      "subcategory": "personal",
+      "level": "N5",
+      "studyLevel": "beginner",
+      "example_jp": "私は学生です。",
+      "example_reading": "わたしはがくせいです。",
+      "example_en": "I am a student.",
+      "example_zh": "我是學生。",
+      "notes": "Neutral first-person pronoun",
+      "tags": ["pronoun", "starter"]
+    }
+  ]
+}

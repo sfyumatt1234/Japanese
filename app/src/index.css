@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Noto+Serif+JP:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply font-jp bg-gradient-to-br from-sakura-50 via-white to-sky-50 text-slate-800 antialiased;
+}
+
+.jp-serif {
+  font-family: 'Noto Serif JP', serif;
+}
+
+.kana-cell {
+  @apply relative flex flex-col items-center justify-center rounded-xl bg-white/80 backdrop-blur
+         shadow-sm ring-1 ring-slate-200 hover:ring-sakura-400 hover:shadow-md
+         transition cursor-pointer select-none;
+}
+
+.kana-cell[data-empty="true"] {
+  @apply bg-transparent ring-0 shadow-none cursor-default pointer-events-none;
+}
+
+.pill {
+  @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium
+         ring-1 ring-inset;
+}

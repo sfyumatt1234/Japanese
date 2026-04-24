@@ -1150,23 +1150,25 @@ export const ALL_CATEGORIES: Category[] = [
 export const ALL_LEVELS: JLPTLevel[] = ['N5', 'N4', 'N3', 'N2', 'N1'];
 
 export function getVocabulary(): VocabEntry[] {
-  const seen = new Set<string>();
+  const merged = new Map<string, VocabEntry>();
 
-  return [...curatedVocabulary, ...importedVocabulary, ...loadImportedVocabulary()].filter(
-    (entry) => {
-      const key = [
-        entry.kanji,
-        entry.hiragana,
-        entry.meaningEn,
-        entry.level,
-        entry.pos,
-      ].join('|');
+  for (const entry of [
+    ...curatedVocabulary,
+    ...importedVocabulary,
+    ...loadImportedVocabulary(),
+  ]) {
+    const key = [
+      entry.kanji,
+      entry.hiragana,
+      entry.meaningEn,
+      entry.level,
+      entry.pos,
+    ].join('|');
 
-      if (seen.has(key)) return false;
-      seen.add(key);
-      return true;
-    }
-  );
+    merged.set(key, entry);
+  }
+
+  return [...merged.values()];
 }
 
 export const vocabulary: VocabEntry[] = getVocabulary();

@@ -77,6 +77,11 @@ export default function Home() {
             to: '/vocab',
           },
           {
+            title: '詞庫 QA',
+            desc: 'Audit imported vocabulary for duplicate surfaces, overlap with curated entries, and suspicious OCR or gloss patterns.',
+            to: '/vocab-qa',
+          },
+          {
             title: '單詞工作表',
             desc: 'Add words in a spreadsheet-style editor with mobile cards, live validation, and one-click save to browser storage.',
             to: '/word-sheet',

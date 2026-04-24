@@ -15,18 +15,6 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-002",
-    "kanji": "弁当",
-    "hiragana": "べんとう",
-    "katakana": "ベントウ",
-    "romaji": "bentou",
-    "meaningEn": "bento",
-    "meaningZh": "便當",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-003",
     "kanji": "茶",
     "hiragana": "おちゃ",
     "katakana": "オチャ",
@@ -38,19 +26,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-004",
-    "kanji": "",
-    "hiragana": "かれー",
-    "katakana": "カレー",
-    "romaji": "karee",
-    "meaningEn": "curry",
-    "meaningZh": "咖喱",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-005",
+    "id": "word-import-003",
     "kanji": "",
     "hiragana": "すし",
     "katakana": "スシ",
@@ -62,19 +38,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-006",
-    "kanji": "",
-    "hiragana": "けーき",
-    "katakana": "ケーキ",
-    "romaji": "keeki",
-    "meaningEn": "cake",
-    "meaningZh": "蛋糕",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-007",
+    "id": "word-import-004",
     "kanji": "",
     "hiragana": "ぴざ",
     "katakana": "ピザ",
@@ -86,19 +50,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-008",
-    "kanji": "",
-    "hiragana": "こーひー",
-    "katakana": "コーヒー",
-    "romaji": "koohii",
-    "meaningEn": "coffee",
-    "meaningZh": "咖啡",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-009",
+    "id": "word-import-005",
     "kanji": "飯",
     "hiragana": "ごはん",
     "katakana": "ゴハン",
@@ -110,19 +62,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-010",
-    "kanji": "",
-    "hiragana": "さらだ",
-    "katakana": "サラダ",
-    "romaji": "sarada",
-    "meaningEn": "salad",
-    "meaningZh": "沙律",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-011",
+    "id": "word-import-006",
     "kanji": "",
     "hiragana": "かばん",
     "katakana": "カバン",
@@ -134,19 +74,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-012",
-    "kanji": "",
-    "hiragana": "さんどいっち",
-    "katakana": "サンドイッチ",
-    "romaji": "sandoicchi",
-    "meaningEn": "sandwich",
-    "meaningZh": "三文治",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-013",
+    "id": "word-import-007",
     "kanji": "晩御飯",
     "hiragana": "ばんごはん",
     "katakana": "バンゴハン",
@@ -158,19 +86,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-014",
-    "kanji": "",
-    "hiragana": "ぱすた",
-    "katakana": "パスタ",
-    "romaji": "pasuta",
-    "meaningEn": "pasta",
-    "meaningZh": "義大利麵",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-015",
+    "id": "word-import-008",
     "kanji": "昼ご飯",
     "hiragana": "ひるごはん",
     "katakana": "ヒルゴハン",
@@ -182,19 +98,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-016",
-    "kanji": "",
-    "hiragana": "ぱん",
-    "katakana": "パン",
-    "romaji": "pan",
-    "meaningEn": "bread",
-    "meaningZh": "麵包",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-017",
+    "id": "word-import-009",
     "kanji": "",
     "hiragana": "らーめん",
     "katakana": "ラーメン",
@@ -206,19 +110,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-018",
-    "kanji": "",
-    "hiragana": "ここあ",
-    "katakana": "ココア",
-    "romaji": "kokoa",
-    "meaningEn": "cocoa / chocolate",
-    "meaningZh": "可可/朱古力",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-019",
+    "id": "word-import-010",
     "kanji": "",
     "hiragana": "ろてぃてぃしゅ",
     "katakana": "ロティティシュ",
@@ -230,19 +122,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-020",
-    "kanji": "",
-    "hiragana": "おにぎり",
-    "katakana": "オニギリ",
-    "romaji": "onigiri",
-    "meaningEn": "rice ball",
-    "meaningZh": "飯團",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-021",
+    "id": "word-import-011",
     "kanji": "",
     "hiragana": "あいすこーひー",
     "katakana": "アイスコーヒー",
@@ -254,19 +134,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-022",
-    "kanji": "天麩羅",
-    "hiragana": "てんぷら",
-    "katakana": "テンプラ",
-    "romaji": "tenpura",
-    "meaningEn": "tempura",
-    "meaningZh": "天婦羅",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-023",
+    "id": "word-import-012",
     "kanji": "",
     "hiragana": "あいすくりーむ",
     "katakana": "アイスクリーム",
@@ -278,19 +146,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-024",
-    "kanji": "",
-    "hiragana": "うどん",
-    "katakana": "ウドン",
-    "romaji": "udon",
-    "meaningEn": "udon",
-    "meaningZh": "烏冬",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-025",
+    "id": "word-import-013",
     "kanji": "紅茶",
     "hiragana": "こうちゃ",
     "katakana": "コウチャ",
@@ -302,19 +158,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-026",
-    "kanji": "定食",
-    "hiragana": "ていしょく",
-    "katakana": "テイショク",
-    "romaji": "teishoku",
-    "meaningEn": "set meal",
-    "meaningZh": "套餐",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-027",
+    "id": "word-import-014",
     "kanji": "味噌汁",
     "hiragana": "みそしる",
     "katakana": "ミソシル",
@@ -326,19 +170,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-028",
-    "kanji": "",
-    "hiragana": "ぱい",
-    "katakana": "パイ",
-    "romaji": "pai",
-    "meaningEn": "pie",
-    "meaningZh": "派 / 派餅",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-029",
+    "id": "word-import-015",
     "kanji": "",
     "hiragana": "ちょこれーと",
     "katakana": "チョコレート",
@@ -350,19 +182,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-030",
-    "kanji": "苺",
-    "hiragana": "いちご",
-    "katakana": "イチゴ",
-    "romaji": "ichigo",
-    "meaningEn": "strawberry",
-    "meaningZh": "草莓",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-031",
+    "id": "word-import-016",
     "kanji": "",
     "hiragana": "くっきー",
     "katakana": "クッキー",
@@ -374,19 +194,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-032",
-    "kanji": "抹茶",
-    "hiragana": "まっちゃ",
-    "katakana": "マッチャ",
-    "romaji": "maccha",
-    "meaningEn": "matcha",
-    "meaningZh": "抹茶",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-033",
+    "id": "word-import-017",
     "kanji": "",
     "hiragana": "かっぷけーき",
     "katakana": "カップケーキ",
@@ -398,19 +206,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-034",
-    "kanji": "",
-    "hiragana": "どーなつ",
-    "katakana": "ドーナツ",
-    "romaji": "doonatsu",
-    "meaningEn": "doughnut",
-    "meaningZh": "甜甜圈",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-035",
+    "id": "word-import-018",
     "kanji": "料理",
     "hiragana": "りょうり",
     "katakana": "リョウリ",
@@ -422,19 +218,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-036",
-    "kanji": "",
-    "hiragana": "こーら",
-    "katakana": "コーラ",
-    "romaji": "koora",
-    "meaningEn": "cola",
-    "meaningZh": "可樂",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-037",
+    "id": "word-import-019",
     "kanji": "",
     "hiragana": "すてーき",
     "katakana": "ステーキ",
@@ -446,19 +230,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-038",
-    "kanji": "",
-    "hiragana": "わいん",
-    "katakana": "ワイン",
-    "romaji": "wain",
-    "meaningEn": "wine",
-    "meaningZh": "葡萄酒",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-039",
+    "id": "word-import-020",
     "kanji": "",
     "hiragana": "ほっとどっぐ",
     "katakana": "ホットドッグ",
@@ -470,19 +242,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-040",
-    "kanji": "",
-    "hiragana": "ぽっぷあっぷ",
-    "katakana": "ポップアップ",
-    "romaji": "poppuappu",
-    "meaningEn": "popcorn",
-    "meaningZh": "爆米花",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-041",
+    "id": "word-import-021",
     "kanji": "",
     "hiragana": "でざーと",
     "katakana": "デザート",
@@ -494,19 +254,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-042",
-    "kanji": "炒飯",
-    "hiragana": "ちゃーはん",
-    "katakana": "チャーハン",
-    "romaji": "chaahan",
-    "meaningEn": "fried rice",
-    "meaningZh": "炒飯",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-043",
+    "id": "word-import-022",
     "kanji": "",
     "hiragana": "ふらいどぽてと",
     "katakana": "フライドポテト",
@@ -518,19 +266,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-044",
-    "kanji": "",
-    "hiragana": "びーる",
-    "katakana": "ビール",
-    "romaji": "biiru",
-    "meaningEn": "beer",
-    "meaningZh": "啤酒",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-045",
+    "id": "word-import-023",
     "kanji": "豆腐",
     "hiragana": "どうふ",
     "katakana": "ドウフ",
@@ -542,25 +278,289 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-046",
-    "kanji": "野菜",
-    "hiragana": "やさい",
-    "katakana": "ヤサイ",
-    "romaji": "yasai",
-    "meaningEn": "vegetables",
-    "meaningZh": "蔬菜",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-047",
+    "id": "word-import-024",
     "kanji": "卵",
     "hiragana": "たまご",
     "katakana": "タマゴ",
     "romaji": "tamago",
     "meaningEn": "egg",
     "meaningZh": "雞蛋",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-025",
+    "kanji": "弁当",
+    "hiragana": "べんとう",
+    "katakana": "ベントウ",
+    "romaji": "bentou",
+    "meaningEn": "bento",
+    "meaningZh": "便當",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-026",
+    "kanji": "",
+    "hiragana": "かれー",
+    "katakana": "カレー",
+    "romaji": "karee",
+    "meaningEn": "curry",
+    "meaningZh": "咖喱",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-027",
+    "kanji": "",
+    "hiragana": "けーき",
+    "katakana": "ケーキ",
+    "romaji": "keeki",
+    "meaningEn": "cake",
+    "meaningZh": "蛋糕",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-028",
+    "kanji": "",
+    "hiragana": "こーひー",
+    "katakana": "コーヒー",
+    "romaji": "koohii",
+    "meaningEn": "coffee",
+    "meaningZh": "咖啡",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-029",
+    "kanji": "",
+    "hiragana": "さらだ",
+    "katakana": "サラダ",
+    "romaji": "sarada",
+    "meaningEn": "salad",
+    "meaningZh": "沙律",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-030",
+    "kanji": "",
+    "hiragana": "さんどいっち",
+    "katakana": "サンドイッチ",
+    "romaji": "sandoicchi",
+    "meaningEn": "sandwich",
+    "meaningZh": "三文治",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-031",
+    "kanji": "",
+    "hiragana": "ぱすた",
+    "katakana": "パスタ",
+    "romaji": "pasuta",
+    "meaningEn": "pasta",
+    "meaningZh": "義大利麵",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-032",
+    "kanji": "",
+    "hiragana": "ぱん",
+    "katakana": "パン",
+    "romaji": "pan",
+    "meaningEn": "bread",
+    "meaningZh": "麵包",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-033",
+    "kanji": "",
+    "hiragana": "ここあ",
+    "katakana": "ココア",
+    "romaji": "kokoa",
+    "meaningEn": "cocoa / chocolate",
+    "meaningZh": "可可/朱古力",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-034",
+    "kanji": "",
+    "hiragana": "おにぎり",
+    "katakana": "オニギリ",
+    "romaji": "onigiri",
+    "meaningEn": "rice ball",
+    "meaningZh": "飯團",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-035",
+    "kanji": "天麩羅",
+    "hiragana": "てんぷら",
+    "katakana": "テンプラ",
+    "romaji": "tenpura",
+    "meaningEn": "tempura",
+    "meaningZh": "天婦羅",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-036",
+    "kanji": "",
+    "hiragana": "うどん",
+    "katakana": "ウドン",
+    "romaji": "udon",
+    "meaningEn": "udon",
+    "meaningZh": "烏冬",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-037",
+    "kanji": "定食",
+    "hiragana": "ていしょく",
+    "katakana": "テイショク",
+    "romaji": "teishoku",
+    "meaningEn": "set meal",
+    "meaningZh": "套餐",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-038",
+    "kanji": "",
+    "hiragana": "ぱい",
+    "katakana": "パイ",
+    "romaji": "pai",
+    "meaningEn": "pie",
+    "meaningZh": "派 / 派餅",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-039",
+    "kanji": "苺",
+    "hiragana": "いちご",
+    "katakana": "イチゴ",
+    "romaji": "ichigo",
+    "meaningEn": "strawberry",
+    "meaningZh": "草莓",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-040",
+    "kanji": "抹茶",
+    "hiragana": "まっちゃ",
+    "katakana": "マッチャ",
+    "romaji": "maccha",
+    "meaningEn": "matcha",
+    "meaningZh": "抹茶",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-041",
+    "kanji": "",
+    "hiragana": "どーなつ",
+    "katakana": "ドーナツ",
+    "romaji": "doonatsu",
+    "meaningEn": "doughnut",
+    "meaningZh": "甜甜圈",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-042",
+    "kanji": "",
+    "hiragana": "こーら",
+    "katakana": "コーラ",
+    "romaji": "koora",
+    "meaningEn": "cola",
+    "meaningZh": "可樂",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-043",
+    "kanji": "",
+    "hiragana": "わいん",
+    "katakana": "ワイン",
+    "romaji": "wain",
+    "meaningEn": "wine",
+    "meaningZh": "葡萄酒",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-044",
+    "kanji": "",
+    "hiragana": "ぽっぷあっぷ",
+    "katakana": "ポップアップ",
+    "romaji": "poppuappu",
+    "meaningEn": "popcorn",
+    "meaningZh": "爆米花",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-045",
+    "kanji": "炒飯",
+    "hiragana": "ちゃーはん",
+    "katakana": "チャーハン",
+    "romaji": "chaahan",
+    "meaningEn": "fried rice",
+    "meaningZh": "炒飯",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-046",
+    "kanji": "",
+    "hiragana": "びーる",
+    "katakana": "ビール",
+    "romaji": "biiru",
+    "meaningEn": "beer",
+    "meaningZh": "啤酒",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-047",
+    "kanji": "野菜",
+    "hiragana": "やさい",
+    "katakana": "ヤサイ",
+    "romaji": "yasai",
+    "meaningEn": "vegetables",
+    "meaningZh": "蔬菜",
     "pos": "noun",
     "category": "food",
     "level": "N5"
@@ -579,18 +579,6 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-049",
-    "kanji": "牛肉",
-    "hiragana": "ぎゅうにく",
-    "katakana": "ギュウニク",
-    "romaji": "gyuuniku",
-    "meaningEn": "beef",
-    "meaningZh": "牛肉",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-050",
     "kanji": "豚肉",
     "hiragana": "ぶたにく",
     "katakana": "ブタニク",
@@ -602,25 +590,37 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-051",
-    "kanji": "",
-    "hiragana": "とんかつ",
-    "katakana": "トンカツ",
-    "romaji": "tonkatsu",
-    "meaningEn": "pork cutlet",
-    "meaningZh": "炸豬肉",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-052",
+    "id": "word-import-050",
     "kanji": "牛丼",
     "hiragana": "ぎゅうどん",
     "katakana": "ギュウドン",
     "romaji": "gyuudon",
     "meaningEn": "beef bowl",
     "meaningZh": "牛丼",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-051",
+    "kanji": "牛肉",
+    "hiragana": "ぎゅうにく",
+    "katakana": "ギュウニク",
+    "romaji": "gyuuniku",
+    "meaningEn": "beef",
+    "meaningZh": "牛肉",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-052",
+    "kanji": "",
+    "hiragana": "とんかつ",
+    "katakana": "トンカツ",
+    "romaji": "tonkatsu",
+    "meaningEn": "pork cutlet",
+    "meaningZh": "炸豬肉",
     "pos": "noun",
     "category": "food",
     "level": "N5"
@@ -651,24 +651,24 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-055",
-    "kanji": "",
-    "hiragana": "そーす",
-    "katakana": "ソース",
-    "romaji": "soosu",
-    "meaningEn": "sauce",
-    "meaningZh": "醬汁",
-    "pos": "noun",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-056",
     "kanji": "醤油",
     "hiragana": "しょうゆ",
     "katakana": "ショウユ",
     "romaji": "shouyu",
     "meaningEn": "soy sauce",
     "meaningZh": "醬油",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-056",
+    "kanji": "",
+    "hiragana": "そーす",
+    "katakana": "ソース",
+    "romaji": "soosu",
+    "meaningEn": "sauce",
+    "meaningZh": "醬汁",
     "pos": "noun",
     "category": "food",
     "level": "N5"
@@ -699,18 +699,6 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-059",
-    "kanji": "",
-    "hiragana": "どれす",
-    "katakana": "ドレス",
-    "romaji": "doresu",
-    "meaningEn": "dress",
-    "meaningZh": "裙",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-060",
     "kanji": "手袋",
     "hiragana": "てぶくろ",
     "katakana": "テブクロ",
@@ -722,31 +710,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-061",
-    "kanji": "腕時計",
-    "hiragana": "うでどけい",
-    "katakana": "ウデドケイ",
-    "romaji": "udedokei",
-    "meaningEn": "wristwatch",
-    "meaningZh": "手錶",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-062",
-    "kanji": "",
-    "hiragana": "ねっくれす",
-    "katakana": "ネックレス",
-    "romaji": "nekkuresu",
-    "meaningEn": "necklace",
-    "meaningZh": "頸鏈",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-063",
+    "id": "word-import-060",
     "kanji": "帽子",
     "hiragana": "ぼうし",
     "katakana": "ボウシ",
@@ -758,7 +722,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-064",
+    "id": "word-import-061",
     "kanji": "",
     "hiragana": "こーと",
     "katakana": "コート",
@@ -770,7 +734,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-065",
+    "id": "word-import-062",
     "kanji": "傘",
     "hiragana": "かさ",
     "katakana": "カサ",
@@ -782,7 +746,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-066",
+    "id": "word-import-063",
     "kanji": "財布",
     "hiragana": "さいふ",
     "katakana": "サイフ",
@@ -794,7 +758,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-067",
+    "id": "word-import-064",
     "kanji": "服",
     "hiragana": "ふく",
     "katakana": "フク",
@@ -806,7 +770,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-068",
+    "id": "word-import-065",
     "kanji": "",
     "hiragana": "すかーと",
     "katakana": "スカート",
@@ -818,19 +782,19 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-069",
-    "kanji": "",
+    "id": "word-import-066",
+    "kanji": "Tシャツ",
     "hiragana": "てぃーしゃつ",
     "katakana": "ティーシャツ",
     "romaji": "tiishatsu",
     "meaningEn": "T-shirt",
-    "meaningZh": "T 恤",
+    "meaningZh": "T-裇",
     "pos": "noun",
     "category": "daily-life",
     "level": "N5"
   },
   {
-    "id": "word-import-070",
+    "id": "word-import-067",
     "kanji": "",
     "hiragana": "ねくたい",
     "katakana": "ネクタイ",
@@ -842,7 +806,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-071",
+    "id": "word-import-068",
     "kanji": "",
     "hiragana": "じゃけっと",
     "katakana": "ジャケット",
@@ -854,7 +818,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-072",
+    "id": "word-import-069",
     "kanji": "",
     "hiragana": "おふる",
     "katakana": "オフル",
@@ -866,7 +830,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-073",
+    "id": "word-import-070",
     "kanji": "",
     "hiragana": "すーつ",
     "katakana": "スーツ",
@@ -878,7 +842,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-074",
+    "id": "word-import-071",
     "kanji": "",
     "hiragana": "ぶらうす",
     "katakana": "ブラウス",
@@ -890,31 +854,55 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
+    "id": "word-import-072",
+    "kanji": "",
+    "hiragana": "どれす",
+    "katakana": "ドレス",
+    "romaji": "doresu",
+    "meaningEn": "dress",
+    "meaningZh": "裙",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-073",
+    "kanji": "腕時計",
+    "hiragana": "うでどけい",
+    "katakana": "ウデドケイ",
+    "romaji": "udedokei",
+    "meaningEn": "wristwatch",
+    "meaningZh": "手錶",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-074",
+    "kanji": "",
+    "hiragana": "ねっくれす",
+    "katakana": "ネックレス",
+    "romaji": "nekkuresu",
+    "meaningEn": "necklace",
+    "meaningZh": "頸鏈",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
     "id": "word-import-075",
     "kanji": "今",
     "hiragana": "いま",
     "katakana": "イマ",
     "romaji": "ima",
     "meaningEn": "now",
-    "meaningZh": "現在",
+    "meaningZh": "现在",
     "pos": "adverb",
     "category": "time",
     "level": "N5"
   },
   {
     "id": "word-import-076",
-    "kanji": "明日",
-    "hiragana": "あした",
-    "katakana": "アシタ",
-    "romaji": "ashita",
-    "meaningEn": "tomorrow",
-    "meaningZh": "明日",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-077",
     "kanji": "何時",
     "hiragana": "なんじ",
     "katakana": "ナンジ",
@@ -926,19 +914,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-078",
-    "kanji": "週末",
-    "hiragana": "しゅうまつ",
-    "katakana": "シュウマツ",
-    "romaji": "shuumatsu",
-    "meaningEn": "weekend",
-    "meaningZh": "週末",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-079",
+    "id": "word-import-077",
     "kanji": "毎日",
     "hiragana": "まいにち",
     "katakana": "マイニチ",
@@ -950,19 +926,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-080",
-    "kanji": "時間",
-    "hiragana": "じかん",
-    "katakana": "ジカン",
-    "romaji": "jikan",
-    "meaningEn": "time / hour",
-    "meaningZh": "時間/小時",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-081",
+    "id": "word-import-078",
     "kanji": "毎朝",
     "hiragana": "まいあさ",
     "katakana": "マイアサ",
@@ -974,19 +938,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-082",
-    "kanji": "今週",
-    "hiragana": "こんしゅう",
-    "katakana": "コンシュウ",
-    "romaji": "konshuu",
-    "meaningEn": "this week",
-    "meaningZh": "今週",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-083",
+    "id": "word-import-079",
     "kanji": "毎晩",
     "hiragana": "まいばん",
     "katakana": "マイバン",
@@ -998,31 +950,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-084",
-    "kanji": "今日",
-    "hiragana": "きょう",
-    "katakana": "キョウ",
-    "romaji": "kyou",
-    "meaningEn": "today",
-    "meaningZh": "今天",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-085",
-    "kanji": "",
-    "hiragana": "さい",
-    "katakana": "サイ",
-    "romaji": "sai",
-    "meaningEn": "years old / recently",
-    "meaningZh": "歲/最近",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-086",
+    "id": "word-import-080",
     "kanji": "何時",
     "hiragana": "なんじ",
     "katakana": "ナンジ",
@@ -1034,19 +962,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-087",
-    "kanji": "",
-    "hiragana": "から",
-    "katakana": "カラ",
-    "romaji": "kara",
-    "meaningEn": "from",
-    "meaningZh": "從",
-    "pos": "particle",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-088",
+    "id": "word-import-081",
     "kanji": "毎週",
     "hiragana": "まいしゅう",
     "katakana": "マイシュウ",
@@ -1058,19 +974,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-089",
-    "kanji": "",
-    "hiragana": "まで",
-    "katakana": "マデ",
-    "romaji": "made",
-    "meaningEn": "until",
-    "meaningZh": "到 / 直到",
-    "pos": "particle",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-090",
+    "id": "word-import-082",
     "kanji": "来週",
     "hiragana": "らいしゅう",
     "katakana": "ライシュウ",
@@ -1078,6 +982,102 @@ export const importedVocabulary: VocabEntry[] = [
     "meaningEn": "next week",
     "meaningZh": "下週",
     "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-083",
+    "kanji": "明日",
+    "hiragana": "あした",
+    "katakana": "アシタ",
+    "romaji": "ashita",
+    "meaningEn": "tomorrow",
+    "meaningZh": "明日",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-084",
+    "kanji": "週末",
+    "hiragana": "しゅうまつ",
+    "katakana": "シュウマツ",
+    "romaji": "shuumatsu",
+    "meaningEn": "weekend",
+    "meaningZh": "週末",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-085",
+    "kanji": "時間",
+    "hiragana": "じかん",
+    "katakana": "ジカン",
+    "romaji": "jikan",
+    "meaningEn": "time / hour",
+    "meaningZh": "時間/小時",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-086",
+    "kanji": "今週",
+    "hiragana": "こんしゅう",
+    "katakana": "コンシュウ",
+    "romaji": "konshuu",
+    "meaningEn": "this week",
+    "meaningZh": "今週",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-087",
+    "kanji": "今日",
+    "hiragana": "きょう",
+    "katakana": "キョウ",
+    "romaji": "kyou",
+    "meaningEn": "today",
+    "meaningZh": "今天",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-088",
+    "kanji": "",
+    "hiragana": "さい",
+    "katakana": "サイ",
+    "romaji": "sai",
+    "meaningEn": "years old / recently",
+    "meaningZh": "歲/最近",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-089",
+    "kanji": "",
+    "hiragana": "から",
+    "katakana": "カラ",
+    "romaji": "kara",
+    "meaningEn": "from",
+    "meaningZh": "從",
+    "pos": "particle",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-090",
+    "kanji": "",
+    "hiragana": "まで",
+    "katakana": "マデ",
+    "romaji": "made",
+    "meaningEn": "until",
+    "meaningZh": "到 / 直到",
+    "pos": "particle",
     "category": "time",
     "level": "N5"
   },
@@ -1203,18 +1203,6 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-101",
-    "kanji": "七時",
-    "hiragana": "しちじ",
-    "katakana": "シチジ",
-    "romaji": "shichiji",
-    "meaningEn": "seven o'clock",
-    "meaningZh": "七點",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-102",
     "kanji": "二時",
     "hiragana": "にじ",
     "katakana": "ニジ",
@@ -1226,19 +1214,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-103",
-    "kanji": "八時",
-    "hiragana": "はちじ",
-    "katakana": "ハチジ",
-    "romaji": "hachiji",
-    "meaningEn": "eight o'clock",
-    "meaningZh": "八點",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-104",
+    "id": "word-import-102",
     "kanji": "三時",
     "hiragana": "さんじ",
     "katakana": "サンジ",
@@ -1250,19 +1226,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-105",
-    "kanji": "九時",
-    "hiragana": "くじ",
-    "katakana": "クジ",
-    "romaji": "kuji",
-    "meaningEn": "nine o'clock",
-    "meaningZh": "九點",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-106",
+    "id": "word-import-103",
     "kanji": "四時",
     "hiragana": "よじ",
     "katakana": "ヨジ",
@@ -1274,19 +1238,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-107",
-    "kanji": "十時",
-    "hiragana": "じゅうじ",
-    "katakana": "ジュウジ",
-    "romaji": "juuji",
-    "meaningEn": "ten o'clock",
-    "meaningZh": "十點",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-108",
+    "id": "word-import-104",
     "kanji": "五時",
     "hiragana": "ごじ",
     "katakana": "ゴジ",
@@ -1298,25 +1250,73 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-109",
-    "kanji": "十一時",
-    "hiragana": "じゅういちじ",
-    "katakana": "ジュウイチジ",
-    "romaji": "juuichiji",
-    "meaningEn": "eleven o'clock",
-    "meaningZh": "十一點",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-110",
+    "id": "word-import-105",
     "kanji": "六時",
     "hiragana": "ろくじ",
     "katakana": "ロクジ",
     "romaji": "rokuji",
     "meaningEn": "six o'clock",
     "meaningZh": "六點",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-106",
+    "kanji": "七時",
+    "hiragana": "しちじ",
+    "katakana": "シチジ",
+    "romaji": "shichiji",
+    "meaningEn": "seven o'clock",
+    "meaningZh": "七點",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-107",
+    "kanji": "八時",
+    "hiragana": "はちじ",
+    "katakana": "ハチジ",
+    "romaji": "hachiji",
+    "meaningEn": "eight o'clock",
+    "meaningZh": "八點",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-108",
+    "kanji": "九時",
+    "hiragana": "くじ",
+    "katakana": "クジ",
+    "romaji": "kuji",
+    "meaningEn": "nine o'clock",
+    "meaningZh": "九點",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-109",
+    "kanji": "十時",
+    "hiragana": "じゅうじ",
+    "katakana": "ジュウジ",
+    "romaji": "juuji",
+    "meaningEn": "ten o'clock",
+    "meaningZh": "十點",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-110",
+    "kanji": "十一時",
+    "hiragana": "じゅういちじ",
+    "katakana": "ジュウイチジ",
+    "romaji": "juuichiji",
+    "meaningEn": "eleven o'clock",
+    "meaningZh": "十一點",
     "pos": "noun",
     "category": "time",
     "level": "N5"
@@ -1347,18 +1347,6 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-113",
-    "kanji": "友達",
-    "hiragana": "ともだち",
-    "katakana": "トモダチ",
-    "romaji": "tomodachi",
-    "meaningEn": "friend",
-    "meaningZh": "朋友",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-114",
     "kanji": "学生",
     "hiragana": "がくせい",
     "katakana": "ガクセイ",
@@ -1366,35 +1354,23 @@ export const importedVocabulary: VocabEntry[] = [
     "meaningEn": "student",
     "meaningZh": "学生",
     "pos": "noun",
-    "category": "daily-life",
+    "category": "school",
     "level": "N5"
   },
   {
-    "id": "word-import-115",
-    "kanji": "人",
-    "hiragana": "ひと",
-    "katakana": "ヒト",
-    "romaji": "hito",
-    "meaningEn": "person",
-    "meaningZh": "人",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-116",
+    "id": "word-import-114",
     "kanji": "先生",
     "hiragana": "せんせい",
     "katakana": "センセイ",
     "romaji": "sensei",
     "meaningEn": "teacher",
-    "meaningZh": "老師",
+    "meaningZh": "老师",
     "pos": "noun",
-    "category": "daily-life",
+    "category": "school",
     "level": "N5"
   },
   {
-    "id": "word-import-117",
+    "id": "word-import-115",
     "kanji": "弁護士",
     "hiragana": "べんごし",
     "katakana": "ベンゴシ",
@@ -1406,19 +1382,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-118",
-    "kanji": "彼氏",
-    "hiragana": "かれし",
-    "katakana": "カレシ",
-    "romaji": "kareshi",
-    "meaningEn": "boyfriend",
-    "meaningZh": "男朋友",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-119",
+    "id": "word-import-116",
     "kanji": "警察",
     "hiragana": "けいさつ",
     "katakana": "ケイサツ",
@@ -1430,19 +1394,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-120",
-    "kanji": "彼女",
-    "hiragana": "かのじょ",
-    "katakana": "カノジョ",
-    "romaji": "kanojo",
-    "meaningEn": "girlfriend",
-    "meaningZh": "女朋友",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-121",
+    "id": "word-import-117",
     "kanji": "看護師",
     "hiragana": "かんごし",
     "katakana": "カンゴシ",
@@ -1450,23 +1402,11 @@ export const importedVocabulary: VocabEntry[] = [
     "meaningEn": "nurse",
     "meaningZh": "護士",
     "pos": "noun",
-    "category": "daily-life",
+    "category": "work",
     "level": "N5"
   },
   {
-    "id": "word-import-122",
-    "kanji": "父",
-    "hiragana": "ちち",
-    "katakana": "チチ",
-    "romaji": "chichi",
-    "meaningEn": "father",
-    "meaningZh": "父",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-123",
+    "id": "word-import-118",
     "kanji": "",
     "hiragana": "こーち",
     "katakana": "コーチ",
@@ -1478,19 +1418,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-124",
-    "kanji": "母",
-    "hiragana": "はは",
-    "katakana": "ハハ",
-    "romaji": "haha",
-    "meaningEn": "mother",
-    "meaningZh": "母",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-125",
+    "id": "word-import-119",
     "kanji": "監督",
     "hiragana": "かんとく",
     "katakana": "カントク",
@@ -1499,6 +1427,78 @@ export const importedVocabulary: VocabEntry[] = [
     "meaningZh": "導演",
     "pos": "noun",
     "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-120",
+    "kanji": "",
+    "hiragana": "えんじにあ",
+    "katakana": "エンジニア",
+    "romaji": "enjinia",
+    "meaningEn": "engineer",
+    "meaningZh": "工程師",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-121",
+    "kanji": "俳優",
+    "hiragana": "はいゆう",
+    "katakana": "ハイユウ",
+    "romaji": "haiyuu",
+    "meaningEn": "actor",
+    "meaningZh": "演員",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-122",
+    "kanji": "彼氏",
+    "hiragana": "かれし",
+    "katakana": "カレシ",
+    "romaji": "kareshi",
+    "meaningEn": "boyfriend",
+    "meaningZh": "男朋友",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-123",
+    "kanji": "彼女",
+    "hiragana": "かのじょ",
+    "katakana": "カノジョ",
+    "romaji": "kanojo",
+    "meaningEn": "girlfriend",
+    "meaningZh": "女朋友",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-124",
+    "kanji": "父",
+    "hiragana": "ちち",
+    "katakana": "チチ",
+    "romaji": "chichi",
+    "meaningEn": "father (humble)",
+    "meaningZh": "父亲",
+    "pos": "noun",
+    "category": "family",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-125",
+    "kanji": "母",
+    "hiragana": "はは",
+    "katakana": "ハハ",
+    "romaji": "haha",
+    "meaningEn": "mother (humble)",
+    "meaningZh": "母亲",
+    "pos": "noun",
+    "category": "family",
     "level": "N5"
   },
   {
@@ -1515,18 +1515,6 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-127",
-    "kanji": "",
-    "hiragana": "えんじにあ",
-    "katakana": "エンジニア",
-    "romaji": "enjinia",
-    "meaningEn": "engineer",
-    "meaningZh": "工程師",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-128",
     "kanji": "兄",
     "hiragana": "あに",
     "katakana": "アニ",
@@ -1538,19 +1526,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-129",
-    "kanji": "俳優",
-    "hiragana": "はいゆう",
-    "katakana": "ハイユウ",
-    "romaji": "haiyuu",
-    "meaningEn": "actor",
-    "meaningZh": "演員",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-130",
+    "id": "word-import-128",
     "kanji": "姉",
     "hiragana": "あね",
     "katakana": "アネ",
@@ -1562,7 +1538,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-131",
+    "id": "word-import-129",
     "kanji": "両親",
     "hiragana": "りょうしん",
     "katakana": "リョウシン",
@@ -1570,11 +1546,11 @@ export const importedVocabulary: VocabEntry[] = [
     "meaningEn": "parents",
     "meaningZh": "父母 / 雙親",
     "pos": "noun",
-    "category": "daily-life",
+    "category": "family",
     "level": "N5"
   },
   {
-    "id": "word-import-132",
+    "id": "word-import-130",
     "kanji": "弟",
     "hiragana": "おとうと",
     "katakana": "オトウト",
@@ -1586,7 +1562,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-133",
+    "id": "word-import-131",
     "kanji": "妹",
     "hiragana": "いもうと",
     "katakana": "イモウト",
@@ -1598,7 +1574,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-134",
+    "id": "word-import-132",
     "kanji": "兄弟",
     "hiragana": "きょうだい",
     "katakana": "キョウダイ",
@@ -1610,7 +1586,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-135",
+    "id": "word-import-133",
     "kanji": "お子さん",
     "hiragana": "おこさん",
     "katakana": "オコサン",
@@ -1622,13 +1598,37 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-136",
+    "id": "word-import-134",
     "kanji": "子供",
     "hiragana": "こども",
     "katakana": "コドモ",
     "romaji": "kodomo",
     "meaningEn": "child / children",
     "meaningZh": "孩子",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-135",
+    "kanji": "友達",
+    "hiragana": "ともだち",
+    "katakana": "トモダチ",
+    "romaji": "tomodachi",
+    "meaningEn": "friend",
+    "meaningZh": "朋友",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-136",
+    "kanji": "人",
+    "hiragana": "ひと",
+    "katakana": "ヒト",
+    "romaji": "hito",
+    "meaningEn": "person",
+    "meaningZh": "人",
     "pos": "noun",
     "category": "daily-life",
     "level": "N5"
@@ -1647,18 +1647,6 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-138",
-    "kanji": "",
-    "hiragana": "れすとらん",
-    "katakana": "レストラン",
-    "romaji": "resutoran",
-    "meaningEn": "restaurant",
-    "meaningZh": "餐廳",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-139",
     "kanji": "地図",
     "hiragana": "ちず",
     "katakana": "チズ",
@@ -1670,19 +1658,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-140",
-    "kanji": "ケーキ屋",
-    "hiragana": "けーきや",
-    "katakana": "ケーキヤ",
-    "romaji": "keekiya",
-    "meaningEn": "cake shop",
-    "meaningZh": "蛋糕店",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-141",
+    "id": "word-import-139",
     "kanji": "都市",
     "hiragana": "とし",
     "katakana": "トシ",
@@ -1694,19 +1670,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-142",
-    "kanji": "",
-    "hiragana": "かふぇ",
-    "katakana": "カフェ",
-    "romaji": "kafue",
-    "meaningEn": "cafe",
-    "meaningZh": "咖啡店",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-143",
+    "id": "word-import-140",
     "kanji": "町",
     "hiragana": "まち",
     "katakana": "マチ",
@@ -1718,19 +1682,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-144",
-    "kanji": "動物園",
-    "hiragana": "どうぶつえん",
-    "katakana": "ドウブツエン",
-    "romaji": "doubutsuen",
-    "meaningEn": "zoo",
-    "meaningZh": "動物園",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-145",
+    "id": "word-import-141",
     "kanji": "海",
     "hiragana": "うみ",
     "katakana": "ウミ",
@@ -1742,19 +1694,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-146",
-    "kanji": "広場",
-    "hiragana": "ひろば",
-    "katakana": "ヒロバ",
-    "romaji": "hiroba",
-    "meaningEn": "plaza",
-    "meaningZh": "廣場",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-147",
+    "id": "word-import-142",
     "kanji": "映画館",
     "hiragana": "えいがかん",
     "katakana": "エイガカン",
@@ -1766,19 +1706,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-148",
-    "kanji": "美術館",
-    "hiragana": "びじゅつかん",
-    "katakana": "ビジュツカン",
-    "romaji": "bijutsukan",
-    "meaningEn": "art museum",
-    "meaningZh": "美術館",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-149",
+    "id": "word-import-143",
     "kanji": "神社",
     "hiragana": "じんじゃ",
     "katakana": "ジンジャ",
@@ -1790,19 +1718,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-150",
-    "kanji": "山",
-    "hiragana": "やま",
-    "katakana": "ヤマ",
-    "romaji": "yama",
-    "meaningEn": "mountain",
-    "meaningZh": "山",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-151",
+    "id": "word-import-144",
     "kanji": "ラーメン屋",
     "hiragana": "らーめんや",
     "katakana": "ラーメンヤ",
@@ -1814,19 +1730,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-152",
-    "kanji": "寺",
-    "hiragana": "おてら",
-    "katakana": "オテラ",
-    "romaji": "otera",
-    "meaningEn": "temple",
-    "meaningZh": "寺",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-153",
+    "id": "word-import-145",
     "kanji": "",
     "hiragana": "ばー",
     "katakana": "バー",
@@ -1838,7 +1742,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-154",
+    "id": "word-import-146",
     "kanji": "",
     "hiragana": "からおけ",
     "katakana": "カラオケ",
@@ -1850,7 +1754,127 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
+    "id": "word-import-147",
+    "kanji": "",
+    "hiragana": "れすとらん",
+    "katakana": "レストラン",
+    "romaji": "resutoran",
+    "meaningEn": "restaurant",
+    "meaningZh": "餐廳",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-148",
+    "kanji": "ケーキ屋",
+    "hiragana": "けーきや",
+    "katakana": "ケーキヤ",
+    "romaji": "keekiya",
+    "meaningEn": "cake shop",
+    "meaningZh": "蛋糕店",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-149",
+    "kanji": "屋",
+    "hiragana": "や",
+    "katakana": "ヤ",
+    "romaji": "ya",
+    "meaningEn": "shop suffix",
+    "meaningZh": "店（接尾）",
+    "pos": "expression",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-150",
+    "kanji": "",
+    "hiragana": "かふぇ",
+    "katakana": "カフェ",
+    "romaji": "kafue",
+    "meaningEn": "cafe",
+    "meaningZh": "咖啡店",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-151",
+    "kanji": "動物園",
+    "hiragana": "どうぶつえん",
+    "katakana": "ドウブツエン",
+    "romaji": "doubutsuen",
+    "meaningEn": "zoo",
+    "meaningZh": "動物園",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-152",
+    "kanji": "広場",
+    "hiragana": "ひろば",
+    "katakana": "ヒロバ",
+    "romaji": "hiroba",
+    "meaningEn": "plaza",
+    "meaningZh": "廣場",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-153",
+    "kanji": "美術館",
+    "hiragana": "びじゅつかん",
+    "katakana": "ビジュツカン",
+    "romaji": "bijutsukan",
+    "meaningEn": "art museum",
+    "meaningZh": "美術館",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-154",
+    "kanji": "山",
+    "hiragana": "やま",
+    "katakana": "ヤマ",
+    "romaji": "yama",
+    "meaningEn": "mountain",
+    "meaningZh": "山",
+    "pos": "noun",
+    "category": "nature",
+    "level": "N5"
+  },
+  {
     "id": "word-import-155",
+    "kanji": "寺",
+    "hiragana": "おてら",
+    "katakana": "オテラ",
+    "romaji": "otera",
+    "meaningEn": "temple",
+    "meaningZh": "寺",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-156",
+    "kanji": "本屋",
+    "hiragana": "ほんや",
+    "katakana": "ホンヤ",
+    "romaji": "honya",
+    "meaningEn": "bookstore",
+    "meaningZh": "書店",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-157",
     "kanji": "",
     "hiragana": "すーぱー",
     "katakana": "スーパー",
@@ -1862,7 +1886,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-156",
+    "id": "word-import-158",
     "kanji": "大阪",
     "hiragana": "おおさか",
     "katakana": "オオサカ",
@@ -1874,37 +1898,13 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-157",
-    "kanji": "京都",
-    "hiragana": "きょうと",
-    "katakana": "キョウト",
-    "romaji": "kyouto",
-    "meaningEn": "Kyoto",
-    "meaningZh": "京都",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-158",
+    "id": "word-import-159",
     "kanji": "日本",
     "hiragana": "にほん",
     "katakana": "ニホン",
     "romaji": "nihon",
     "meaningEn": "Japan",
     "meaningZh": "日本",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-159",
-    "kanji": "東京",
-    "hiragana": "とうきょう",
-    "katakana": "トウキョウ",
-    "romaji": "toukyou",
-    "meaningEn": "Tokyo",
-    "meaningZh": "東京",
     "pos": "noun",
     "category": "travel",
     "level": "N5"
@@ -1923,18 +1923,6 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-161",
-    "kanji": "中国",
-    "hiragana": "ちゅうごく",
-    "katakana": "チュウゴク",
-    "romaji": "chuugoku",
-    "meaningEn": "China",
-    "meaningZh": "中國",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-162",
     "kanji": "",
     "hiragana": "かなだ",
     "katakana": "カナダ",
@@ -1946,19 +1934,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-163",
-    "kanji": "",
-    "hiragana": "そうる",
-    "katakana": "ソウル",
-    "romaji": "souru",
-    "meaningEn": "Seoul",
-    "meaningZh": "首爾",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-164",
+    "id": "word-import-162",
     "kanji": "",
     "hiragana": "とろんと",
     "katakana": "トロント",
@@ -1970,19 +1946,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-165",
-    "kanji": "",
-    "hiragana": "いんどねしあ",
-    "katakana": "インドネシア",
-    "romaji": "indoneshia",
-    "meaningEn": "Indonesia",
-    "meaningZh": "印度尼西亞",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-166",
+    "id": "word-import-163",
     "kanji": "",
     "hiragana": "にゅーよーく",
     "katakana": "ニューヨーク",
@@ -1994,19 +1958,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-167",
-    "kanji": "台湾",
-    "hiragana": "たいわん",
-    "katakana": "タイワン",
-    "romaji": "taiwan",
-    "meaningEn": "Taiwan",
-    "meaningZh": "台湾",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-168",
+    "id": "word-import-164",
     "kanji": "",
     "hiragana": "ぶらじる",
     "katakana": "ブラジル",
@@ -2018,19 +1970,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-169",
-    "kanji": "",
-    "hiragana": "おーすとらりあ",
-    "katakana": "オーストラリア",
-    "romaji": "oosutoraria",
-    "meaningEn": "Australia",
-    "meaningZh": "澳大利亞",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-170",
+    "id": "word-import-165",
     "kanji": "",
     "hiragana": "べとなむ",
     "katakana": "ベトナム",
@@ -2042,19 +1982,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-171",
-    "kanji": "富士山",
-    "hiragana": "ふじさん",
-    "katakana": "フジサン",
-    "romaji": "fujisan",
-    "meaningEn": "Mount Fuji",
-    "meaningZh": "富士山",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-172",
+    "id": "word-import-166",
     "kanji": "韓国",
     "hiragana": "かんこく",
     "katakana": "カンコク",
@@ -2066,19 +1994,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-173",
-    "kanji": "原宿",
-    "hiragana": "はらじゅく",
-    "katakana": "ハラジュク",
-    "romaji": "harajuku",
-    "meaningEn": "Harajuku",
-    "meaningZh": "原宿",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-174",
+    "id": "word-import-167",
     "kanji": "",
     "hiragana": "いぎりす",
     "katakana": "イギリス",
@@ -2090,7 +2006,115 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
+    "id": "word-import-168",
+    "kanji": "京都",
+    "hiragana": "きょうと",
+    "katakana": "キョウト",
+    "romaji": "kyouto",
+    "meaningEn": "Kyoto",
+    "meaningZh": "京都",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-169",
+    "kanji": "東京",
+    "hiragana": "とうきょう",
+    "katakana": "トウキョウ",
+    "romaji": "toukyou",
+    "meaningEn": "Tokyo",
+    "meaningZh": "東京",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-170",
+    "kanji": "中国",
+    "hiragana": "ちゅうごく",
+    "katakana": "チュウゴク",
+    "romaji": "chuugoku",
+    "meaningEn": "China",
+    "meaningZh": "中國",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-171",
+    "kanji": "",
+    "hiragana": "そうる",
+    "katakana": "ソウル",
+    "romaji": "souru",
+    "meaningEn": "Seoul",
+    "meaningZh": "首爾",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-172",
+    "kanji": "",
+    "hiragana": "いんどねしあ",
+    "katakana": "インドネシア",
+    "romaji": "indoneshia",
+    "meaningEn": "Indonesia",
+    "meaningZh": "印度尼西亞",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-173",
+    "kanji": "台湾",
+    "hiragana": "たいわん",
+    "katakana": "タイワン",
+    "romaji": "taiwan",
+    "meaningEn": "Taiwan",
+    "meaningZh": "台湾",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-174",
+    "kanji": "",
+    "hiragana": "おーすとらりあ",
+    "katakana": "オーストラリア",
+    "romaji": "oosutoraria",
+    "meaningEn": "Australia",
+    "meaningZh": "澳大利亞",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
     "id": "word-import-175",
+    "kanji": "富士山",
+    "hiragana": "ふじさん",
+    "katakana": "フジサン",
+    "romaji": "fujisan",
+    "meaningEn": "Mount Fuji",
+    "meaningZh": "富士山",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-176",
+    "kanji": "原宿",
+    "hiragana": "はらじゅく",
+    "katakana": "ハラジュク",
+    "romaji": "harajuku",
+    "meaningEn": "Harajuku",
+    "meaningZh": "原宿",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-177",
     "kanji": "",
     "hiragana": "えき",
     "katakana": "エキ",
@@ -2102,37 +2126,13 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-176",
-    "kanji": "乗換",
-    "hiragana": "のりかえ",
-    "katakana": "ノリカエ",
-    "romaji": "norikae",
-    "meaningEn": "transfer",
-    "meaningZh": "換乘",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-177",
+    "id": "word-import-178",
     "kanji": "空港",
     "hiragana": "くうこう",
     "katakana": "クウコウ",
     "romaji": "kuukou",
     "meaningEn": "airport",
     "meaningZh": "機場",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-178",
-    "kanji": "病院",
-    "hiragana": "びょういん",
-    "katakana": "ビョウイン",
-    "romaji": "byouin",
-    "meaningEn": "hospital",
-    "meaningZh": "醫院",
     "pos": "noun",
     "category": "travel",
     "level": "N5"
@@ -2151,42 +2151,6 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-180",
-    "kanji": "救急車",
-    "hiragana": "きゅうきゅうしゃ",
-    "katakana": "キュウキュウシャ",
-    "romaji": "kyuukyuusha",
-    "meaningEn": "ambulance",
-    "meaningZh": "救急車",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-181",
-    "kanji": "地下鉄",
-    "hiragana": "ちかてつ",
-    "katakana": "チカテツ",
-    "romaji": "chikatetsu",
-    "meaningEn": "subway",
-    "meaningZh": "地鐵",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-182",
-    "kanji": "監獄",
-    "hiragana": "かんごく",
-    "katakana": "カンゴク",
-    "romaji": "kangoku",
-    "meaningEn": "prison",
-    "meaningZh": "監獄",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-183",
     "kanji": "",
     "hiragana": "こんびに",
     "katakana": "コンビニ",
@@ -2198,19 +2162,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-184",
-    "kanji": "飛行機",
-    "hiragana": "ひこうき",
-    "katakana": "ヒコウキ",
-    "romaji": "hikouki",
-    "meaningEn": "airplane",
-    "meaningZh": "飛機",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-185",
+    "id": "word-import-181",
     "kanji": "",
     "hiragana": "ほてる",
     "katakana": "ホテル",
@@ -2222,25 +2174,73 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-186",
-    "kanji": "所",
-    "hiragana": "ところ",
-    "katakana": "トコロ",
-    "romaji": "tokoro",
-    "meaningEn": "place / spot",
-    "meaningZh": "地點",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-187",
+    "id": "word-import-182",
     "kanji": "店",
     "hiragana": "みせ",
     "katakana": "ミセ",
     "romaji": "mise",
     "meaningEn": "shop / store",
     "meaningZh": "店",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-183",
+    "kanji": "終点",
+    "hiragana": "しゅうてん",
+    "katakana": "シュウテン",
+    "romaji": "shuuten",
+    "meaningEn": "last stop / terminal",
+    "meaningZh": "終点站",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-184",
+    "kanji": "乗換",
+    "hiragana": "のりかえ",
+    "katakana": "ノリカエ",
+    "romaji": "norikae",
+    "meaningEn": "transfer",
+    "meaningZh": "換乘",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-185",
+    "kanji": "病院",
+    "hiragana": "びょういん",
+    "katakana": "ビョウイン",
+    "romaji": "byouin",
+    "meaningEn": "hospital",
+    "meaningZh": "醫院",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-186",
+    "kanji": "監獄",
+    "hiragana": "かんごく",
+    "katakana": "カンゴク",
+    "romaji": "kangoku",
+    "meaningEn": "prison",
+    "meaningZh": "監獄",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-187",
+    "kanji": "所",
+    "hiragana": "ところ",
+    "katakana": "トコロ",
+    "romaji": "tokoro",
+    "meaningEn": "place / spot",
+    "meaningZh": "地點",
     "pos": "noun",
     "category": "travel",
     "level": "N5"
@@ -2259,12 +2259,12 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-189",
-    "kanji": "終点",
-    "hiragana": "しゅうてん",
-    "katakana": "シュウテン",
-    "romaji": "shuuten",
-    "meaningEn": "last stop / terminal",
-    "meaningZh": "終点站",
+    "kanji": "地下鉄",
+    "hiragana": "ちかてつ",
+    "katakana": "チカテツ",
+    "romaji": "chikatetsu",
+    "meaningEn": "subway",
+    "meaningZh": "地鐵",
     "pos": "noun",
     "category": "travel",
     "level": "N5"
@@ -2319,6 +2319,30 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-194",
+    "kanji": "飛行機",
+    "hiragana": "ひこうき",
+    "katakana": "ヒコウキ",
+    "romaji": "hikouki",
+    "meaningEn": "airplane",
+    "meaningZh": "飛機",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-195",
+    "kanji": "救急車",
+    "hiragana": "きゅうきゅうしゃ",
+    "katakana": "キュウキュウシャ",
+    "romaji": "kyuukyuusha",
+    "meaningEn": "ambulance",
+    "meaningZh": "救急車",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-196",
     "kanji": "出口",
     "hiragana": "でぐち",
     "katakana": "デグチ",
@@ -2330,19 +2354,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-195",
-    "kanji": "",
-    "hiragana": "こいんろっかー",
-    "katakana": "コインロッカー",
-    "romaji": "koinrokkaa",
-    "meaningEn": "coin locker",
-    "meaningZh": "投幣儲物櫃",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-196",
+    "id": "word-import-197",
     "kanji": "自販機",
     "hiragana": "じはんき",
     "katakana": "ジハンキ",
@@ -2354,43 +2366,19 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-197",
-    "kanji": "階段",
-    "hiragana": "かいだん",
-    "katakana": "カイダン",
-    "romaji": "kaidan",
-    "meaningEn": "stairs",
-    "meaningZh": "樓梯",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
     "id": "word-import-198",
-    "kanji": "",
-    "hiragana": "えれべーたー",
-    "katakana": "エレベーター",
-    "romaji": "erebeetaa",
-    "meaningEn": "elevator",
-    "meaningZh": "電梯",
+    "kanji": "ATM",
+    "hiragana": "えーてぃーえむ",
+    "katakana": "エーティーエム",
+    "romaji": "eetiemu",
+    "meaningEn": "ATM",
+    "meaningZh": "自動取款機",
     "pos": "noun",
     "category": "travel",
     "level": "N5"
   },
   {
     "id": "word-import-199",
-    "kanji": "",
-    "hiragana": "ほーむ",
-    "katakana": "ホーム",
-    "romaji": "hoomu",
-    "meaningEn": "platform",
-    "meaningZh": "站台",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-200",
     "kanji": "お手洗い",
     "hiragana": "おてあらい",
     "katakana": "オテアライ",
@@ -2402,19 +2390,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-201",
-    "kanji": "箱",
-    "hiragana": "ごみばこ",
-    "katakana": "ゴミバコ",
-    "romaji": "gomibako",
-    "meaningEn": "trash can",
-    "meaningZh": "垃圾桶",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-202",
+    "id": "word-import-200",
     "kanji": "改札",
     "hiragana": "かいさつ",
     "katakana": "カイサツ",
@@ -2426,19 +2402,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-203",
-    "kanji": "",
-    "hiragana": "こーなー",
-    "katakana": "コーナー",
-    "romaji": "koonaa",
-    "meaningEn": "section / corner",
-    "meaningZh": "專區/角落",
-    "pos": "noun",
-    "category": "travel",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-204",
+    "id": "word-import-201",
     "kanji": "",
     "hiragana": "ちけっと",
     "katakana": "チケット",
@@ -2450,7 +2414,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-205",
+    "id": "word-import-202",
     "kanji": "何階",
     "hiragana": "なんがい",
     "katakana": "ナンガイ",
@@ -2462,49 +2426,85 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-206",
-    "kanji": "地下",
-    "hiragana": "ちか",
-    "katakana": "チカ",
-    "romaji": "chika",
-    "meaningEn": "basement / underground",
-    "meaningZh": "地下",
+    "id": "word-import-203",
+    "kanji": "",
+    "hiragana": "こいんろっかー",
+    "katakana": "コインロッカー",
+    "romaji": "koinrokkaa",
+    "meaningEn": "coin locker",
+    "meaningZh": "投幣儲物櫃",
     "pos": "noun",
-    "category": "daily-life",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-204",
+    "kanji": "階段",
+    "hiragana": "かいだん",
+    "katakana": "カイダン",
+    "romaji": "kaidan",
+    "meaningEn": "stairs",
+    "meaningZh": "樓梯",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-205",
+    "kanji": "",
+    "hiragana": "えれべーたー",
+    "katakana": "エレベーター",
+    "romaji": "erebeetaa",
+    "meaningEn": "elevator",
+    "meaningZh": "電梯",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-206",
+    "kanji": "",
+    "hiragana": "ほーむ",
+    "katakana": "ホーム",
+    "romaji": "hoomu",
+    "meaningEn": "platform",
+    "meaningZh": "站台",
+    "pos": "noun",
+    "category": "travel",
     "level": "N5"
   },
   {
     "id": "word-import-207",
-    "kanji": "一階",
-    "hiragana": "いっかい",
-    "katakana": "イッカイ",
-    "romaji": "ikkai",
-    "meaningEn": "first floor",
-    "meaningZh": "一樓",
+    "kanji": "箱",
+    "hiragana": "ごみばこ",
+    "katakana": "ゴミバコ",
+    "romaji": "gomibako",
+    "meaningEn": "trash can",
+    "meaningZh": "垃圾桶",
     "pos": "noun",
-    "category": "daily-life",
+    "category": "travel",
     "level": "N5"
   },
   {
     "id": "word-import-208",
+    "kanji": "",
+    "hiragana": "こーなー",
+    "katakana": "コーナー",
+    "romaji": "koonaa",
+    "meaningEn": "section / corner",
+    "meaningZh": "專區/角落",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-209",
     "kanji": "映画",
     "hiragana": "えいが",
     "katakana": "エイガ",
     "romaji": "eiga",
     "meaningEn": "movie",
     "meaningZh": "電影",
-    "pos": "noun",
-    "category": "culture",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-209",
-    "kanji": "",
-    "hiragana": "じぇいぽっぷ",
-    "katakana": "ジェイポップ",
-    "romaji": "jeipoppu",
-    "meaningEn": "J-pop",
-    "meaningZh": "J-POP",
     "pos": "noun",
     "category": "culture",
     "level": "N5"
@@ -2523,18 +2523,6 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-211",
-    "kanji": "切符",
-    "hiragana": "きっぷ",
-    "katakana": "キップ",
-    "romaji": "kippu",
-    "meaningEn": "ticket",
-    "meaningZh": "票",
-    "pos": "noun",
-    "category": "culture",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-212",
     "kanji": "雑誌",
     "hiragana": "ざっし",
     "katakana": "ザッシ",
@@ -2546,19 +2534,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-213",
-    "kanji": "",
-    "hiragana": "こめでぃ",
-    "katakana": "コメディ",
-    "romaji": "komedei",
-    "meaningEn": "comedy",
-    "meaningZh": "喜劇",
-    "pos": "noun",
-    "category": "culture",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-214",
+    "id": "word-import-212",
     "kanji": "漫画",
     "hiragana": "まんが",
     "katakana": "マンガ",
@@ -2570,19 +2546,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-215",
-    "kanji": "",
-    "hiragana": "げーむ",
-    "katakana": "ゲーム",
-    "romaji": "geemu",
-    "meaningEn": "game",
-    "meaningZh": "遊戲",
-    "pos": "noun",
-    "category": "culture",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-216",
+    "id": "word-import-213",
     "kanji": "",
     "hiragana": "あにめ",
     "katakana": "アニメ",
@@ -2594,19 +2558,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-217",
-    "kanji": "",
-    "hiragana": "らじお",
-    "katakana": "ラジオ",
-    "romaji": "rajio",
-    "meaningEn": "radio",
-    "meaningZh": "收音機",
-    "pos": "noun",
-    "category": "culture",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-218",
+    "id": "word-import-214",
     "kanji": "",
     "hiragana": "じゃず",
     "katakana": "ジャズ",
@@ -2618,19 +2570,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-219",
-    "kanji": "",
-    "hiragana": "みすてりー",
-    "katakana": "ミステリー",
-    "romaji": "misuterii",
-    "meaningEn": "mystery",
-    "meaningZh": "懸疑",
-    "pos": "noun",
-    "category": "culture",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-220",
+    "id": "word-import-215",
     "kanji": "",
     "hiragana": "じゅーす",
     "katakana": "ジュース",
@@ -2642,19 +2582,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-221",
-    "kanji": "温泉",
-    "hiragana": "おんせん",
-    "katakana": "オンセン",
-    "romaji": "onsen",
-    "meaningEn": "hot spring",
-    "meaningZh": "温泉",
-    "pos": "noun",
-    "category": "culture",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-222",
+    "id": "word-import-216",
     "kanji": "",
     "hiragana": "ろっく",
     "katakana": "ロック",
@@ -2666,19 +2594,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-223",
-    "kanji": "",
-    "hiragana": "こんさーと",
-    "katakana": "コンサート",
-    "romaji": "konsaato",
-    "meaningEn": "concert",
-    "meaningZh": "音樂會",
-    "pos": "noun",
-    "category": "culture",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-224",
+    "id": "word-import-217",
     "kanji": "本",
     "hiragana": "ほん",
     "katakana": "ホン",
@@ -2690,19 +2606,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-225",
-    "kanji": "花火",
-    "hiragana": "はなび",
-    "katakana": "ハナビ",
-    "romaji": "hanabi",
-    "meaningEn": "fireworks",
-    "meaningZh": "煙花",
-    "pos": "noun",
-    "category": "culture",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-226",
+    "id": "word-import-218",
     "kanji": "",
     "hiragana": "どらま",
     "katakana": "ドラマ",
@@ -2714,31 +2618,19 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-227",
-    "kanji": "動画",
-    "hiragana": "どうが",
-    "katakana": "ドウガ",
-    "romaji": "douga",
-    "meaningEn": "video",
-    "meaningZh": "影片",
-    "pos": "noun",
-    "category": "culture",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-228",
+    "id": "word-import-219",
     "kanji": "",
     "hiragana": "あくしょん",
     "katakana": "アクション",
     "romaji": "akushon",
-    "meaningEn": "action",
+    "meaningEn": "action movie",
     "meaningZh": "動作片",
     "pos": "noun",
     "category": "culture",
     "level": "N5"
   },
   {
-    "id": "word-import-229",
+    "id": "word-import-220",
     "kanji": "",
     "hiragana": "ぷれぜんと",
     "katakana": "プレゼント",
@@ -2750,19 +2642,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-230",
-    "kanji": "誕生日",
-    "hiragana": "たんじょうび",
-    "katakana": "タンジョウビ",
-    "romaji": "tanjoubi",
-    "meaningEn": "birthday",
-    "meaningZh": "生日",
-    "pos": "noun",
-    "category": "culture",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-231",
+    "id": "word-import-221",
     "kanji": "",
     "hiragana": "でーと",
     "katakana": "デート",
@@ -2774,19 +2654,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-232",
-    "kanji": "土産",
-    "hiragana": "おみやげ",
-    "katakana": "オミヤゲ",
-    "romaji": "omiyage",
-    "meaningEn": "souvenir",
-    "meaningZh": "手信 / 伴手禮",
-    "pos": "noun",
-    "category": "culture",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-233",
+    "id": "word-import-222",
     "kanji": "",
     "hiragana": "ぽすとかーど",
     "katakana": "ポストカード",
@@ -2798,19 +2666,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-234",
-    "kanji": "菓子",
-    "hiragana": "おかし",
-    "katakana": "オカシ",
-    "romaji": "okashi",
-    "meaningEn": "snack",
-    "meaningZh": "零食",
-    "pos": "noun",
-    "category": "culture",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-235",
+    "id": "word-import-223",
     "kanji": "",
     "hiragana": "せーる",
     "katakana": "セール",
@@ -2822,7 +2678,175 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
+    "id": "word-import-224",
+    "kanji": "Jポップ",
+    "hiragana": "じぇいぽっぷ",
+    "katakana": "ジェイポップ",
+    "romaji": "jeipoppu",
+    "meaningEn": "J-pop",
+    "meaningZh": "JPOP",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-225",
+    "kanji": "切符",
+    "hiragana": "きっぷ",
+    "katakana": "キップ",
+    "romaji": "kippu",
+    "meaningEn": "ticket",
+    "meaningZh": "票",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-226",
+    "kanji": "",
+    "hiragana": "こめでぃ",
+    "katakana": "コメディ",
+    "romaji": "komedi",
+    "meaningEn": "comedy",
+    "meaningZh": "喜劇",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-227",
+    "kanji": "",
+    "hiragana": "げーむ",
+    "katakana": "ゲーム",
+    "romaji": "geemu",
+    "meaningEn": "game",
+    "meaningZh": "遊戲",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-228",
+    "kanji": "",
+    "hiragana": "らじお",
+    "katakana": "ラジオ",
+    "romaji": "rajio",
+    "meaningEn": "radio",
+    "meaningZh": "收音機",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-229",
+    "kanji": "",
+    "hiragana": "みすてりー",
+    "katakana": "ミステリー",
+    "romaji": "misuterii",
+    "meaningEn": "mystery",
+    "meaningZh": "懸疑",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-230",
+    "kanji": "温泉",
+    "hiragana": "おんせん",
+    "katakana": "オンセン",
+    "romaji": "onsen",
+    "meaningEn": "hot spring",
+    "meaningZh": "温泉",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-231",
+    "kanji": "",
+    "hiragana": "こんさーと",
+    "katakana": "コンサート",
+    "romaji": "konsaato",
+    "meaningEn": "concert",
+    "meaningZh": "音樂會",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-232",
+    "kanji": "花火",
+    "hiragana": "はなび",
+    "katakana": "ハナビ",
+    "romaji": "hanabi",
+    "meaningEn": "fireworks",
+    "meaningZh": "煙花",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-233",
+    "kanji": "動画",
+    "hiragana": "どうが",
+    "katakana": "ドウガ",
+    "romaji": "douga",
+    "meaningEn": "video",
+    "meaningZh": "影片",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-234",
+    "kanji": "予約",
+    "hiragana": "よやく",
+    "katakana": "ヨヤク",
+    "romaji": "yoyaku",
+    "meaningEn": "reservation",
+    "meaningZh": "預約",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-235",
+    "kanji": "誕生日",
+    "hiragana": "たんじょうび",
+    "katakana": "タンジョウビ",
+    "romaji": "tanjoubi",
+    "meaningEn": "birthday",
+    "meaningZh": "生日",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
     "id": "word-import-236",
+    "kanji": "土産",
+    "hiragana": "おみやげ",
+    "katakana": "オミヤゲ",
+    "romaji": "omiyage",
+    "meaningEn": "souvenir",
+    "meaningZh": "手信 / 伴手禮",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-237",
+    "kanji": "菓子",
+    "hiragana": "おかし",
+    "katakana": "オカシ",
+    "romaji": "okashi",
+    "meaningEn": "snack",
+    "meaningZh": "零食",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-238",
     "kanji": "",
     "hiragana": "どきゅめんたりー",
     "katakana": "ドキュメンタリー",
@@ -2834,19 +2858,19 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-237",
-    "kanji": "",
-    "hiragana": "かーどげーむ",
-    "katakana": "カードゲーム",
-    "romaji": "kaadogeemu",
-    "meaningEn": "card game",
-    "meaningZh": "卡牌遊戲",
+    "id": "word-import-239",
+    "kanji": "RPG",
+    "hiragana": "あーるぴーじー",
+    "katakana": "アールピージー",
+    "romaji": "aarupiijii",
+    "meaningEn": "role-playing game",
+    "meaningZh": "RPG",
     "pos": "noun",
     "category": "culture",
     "level": "N5"
   },
   {
-    "id": "word-import-238",
+    "id": "word-import-240",
     "kanji": "",
     "hiragana": "ぱずる",
     "katakana": "パズル",
@@ -2858,37 +2882,13 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-239",
-    "kanji": "",
-    "hiragana": "あるばむ",
-    "katakana": "アルバム",
-    "romaji": "arubamu",
-    "meaningEn": "album",
-    "meaningZh": "專輯",
-    "pos": "noun",
-    "category": "culture",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-240",
+    "id": "word-import-241",
     "kanji": "",
     "hiragana": "あにそん",
     "katakana": "アニソン",
     "romaji": "anison",
     "meaningEn": "anime song",
     "meaningZh": "動漫歌曲",
-    "pos": "noun",
-    "category": "culture",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-241",
-    "kanji": "",
-    "hiragana": "ぽっぷす",
-    "katakana": "ポップス",
-    "romaji": "poppusu",
-    "meaningEn": "pop music",
-    "meaningZh": "流行音樂",
     "pos": "noun",
     "category": "culture",
     "level": "N5"
@@ -2908,18 +2908,6 @@ export const importedVocabulary: VocabEntry[] = [
   {
     "id": "word-import-243",
     "kanji": "",
-    "hiragana": "ふぃくしょん",
-    "katakana": "フィクション",
-    "romaji": "fuikushon",
-    "meaningEn": "fiction",
-    "meaningZh": "虛構作品",
-    "pos": "noun",
-    "category": "culture",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-244",
-    "kanji": "",
     "hiragana": "のんふぃくしょん",
     "katakana": "ノンフィクション",
     "romaji": "nonfuikushon",
@@ -2930,7 +2918,67 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
+    "id": "word-import-244",
+    "kanji": "SF",
+    "hiragana": "えすえふ",
+    "katakana": "エスエフ",
+    "romaji": "esuefu",
+    "meaningEn": "science fiction",
+    "meaningZh": "科幻",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
     "id": "word-import-245",
+    "kanji": "",
+    "hiragana": "かーどげーむ",
+    "katakana": "カードゲーム",
+    "romaji": "kaadogeemu",
+    "meaningEn": "card game",
+    "meaningZh": "卡牌遊戲",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-246",
+    "kanji": "",
+    "hiragana": "あるばむ",
+    "katakana": "アルバム",
+    "romaji": "arubamu",
+    "meaningEn": "album",
+    "meaningZh": "專輯",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-247",
+    "kanji": "",
+    "hiragana": "ぽっぷす",
+    "katakana": "ポップス",
+    "romaji": "poppusu",
+    "meaningEn": "pop music",
+    "meaningZh": "流行音樂",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-248",
+    "kanji": "",
+    "hiragana": "ふぃくしょん",
+    "katakana": "フィクション",
+    "romaji": "fuikushon",
+    "meaningEn": "fiction",
+    "meaningZh": "虛構作品",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-249",
     "kanji": "話",
     "hiragana": "はなし",
     "katakana": "ハナシ",
@@ -2942,7 +2990,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-246",
+    "id": "word-import-250",
     "kanji": "",
     "hiragana": "すぽーつ",
     "katakana": "スポーツ",
@@ -2954,7 +3002,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-247",
+    "id": "word-import-251",
     "kanji": "野球",
     "hiragana": "やきゅう",
     "katakana": "ヤキュウ",
@@ -2966,7 +3014,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-248",
+    "id": "word-import-252",
     "kanji": "",
     "hiragana": "さっかー",
     "katakana": "サッカー",
@@ -2978,7 +3026,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-249",
+    "id": "word-import-253",
     "kanji": "",
     "hiragana": "ばすけっとぼーる",
     "katakana": "バスケットボール",
@@ -2990,7 +3038,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-250",
+    "id": "word-import-254",
     "kanji": "",
     "hiragana": "ばれーぼーる",
     "katakana": "バレーボール",
@@ -3002,7 +3050,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-251",
+    "id": "word-import-255",
     "kanji": "",
     "hiragana": "よが",
     "katakana": "ヨガ",
@@ -3014,7 +3062,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-252",
+    "id": "word-import-256",
     "kanji": "空手",
     "hiragana": "からて",
     "katakana": "カラテ",
@@ -3026,7 +3074,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-253",
+    "id": "word-import-257",
     "kanji": "泳ぎ",
     "hiragana": "およぎ",
     "katakana": "オヨギ",
@@ -3034,11 +3082,11 @@ export const importedVocabulary: VocabEntry[] = [
     "meaningEn": "swimming",
     "meaningZh": "游泳",
     "pos": "noun",
-    "category": "daily-life",
+    "category": "culture",
     "level": "N5"
   },
   {
-    "id": "word-import-254",
+    "id": "word-import-258",
     "kanji": "柔道",
     "hiragana": "じゅうどう",
     "katakana": "ジュウドウ",
@@ -3050,7 +3098,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-255",
+    "id": "word-import-259",
     "kanji": "冷蔵庫",
     "hiragana": "れいぞうこ",
     "katakana": "レイゾウコ",
@@ -3062,19 +3110,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-256",
-    "kanji": "風呂",
-    "hiragana": "おふろ",
-    "katakana": "オフロ",
-    "romaji": "ofuro",
-    "meaningEn": "bathroom",
-    "meaningZh": "浴室",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-257",
+    "id": "word-import-260",
     "kanji": "机",
     "hiragana": "つくえ",
     "katakana": "ツクエ",
@@ -3086,19 +3122,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-258",
-    "kanji": "",
-    "hiragana": "きっちん",
-    "katakana": "キッチン",
-    "romaji": "kicchin",
-    "meaningEn": "kitchen",
-    "meaningZh": "廚房",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-259",
+    "id": "word-import-261",
     "kanji": "洗濯機",
     "hiragana": "せんたくき",
     "katakana": "センタクキ",
@@ -3110,37 +3134,13 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-260",
-    "kanji": "",
-    "hiragana": "りびんぐ",
-    "katakana": "リビング",
-    "romaji": "ribingu",
-    "meaningEn": "living room",
-    "meaningZh": "客廳",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-261",
+    "id": "word-import-262",
     "kanji": "",
     "hiragana": "てーぶる",
     "katakana": "テーブル",
     "romaji": "teeburu",
     "meaningEn": "table",
     "meaningZh": "桌子",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-262",
-    "kanji": "家",
-    "hiragana": "いえ",
-    "katakana": "イエ",
-    "romaji": "ie",
-    "meaningEn": "home",
-    "meaningZh": "家",
     "pos": "noun",
     "category": "daily-life",
     "level": "N5"
@@ -3159,18 +3159,6 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-264",
-    "kanji": "",
-    "hiragana": "あぱーと",
-    "katakana": "アパート",
-    "romaji": "apaato",
-    "meaningEn": "apartment",
-    "meaningZh": "公寓",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-265",
     "kanji": "椅子",
     "hiragana": "いす",
     "katakana": "イス",
@@ -3182,19 +3170,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-266",
-    "kanji": "お手洗い",
-    "hiragana": "おてあらい",
-    "katakana": "オテアライ",
-    "romaji": "otearai",
-    "meaningEn": "restroom",
-    "meaningZh": "洗手間",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-267",
+    "id": "word-import-265",
     "kanji": "電子レンジ",
     "hiragana": "でんしれんじ",
     "katakana": "デンシレンジ",
@@ -3206,7 +3182,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-268",
+    "id": "word-import-266",
     "kanji": "",
     "hiragana": "えあこん",
     "katakana": "エアコン",
@@ -3218,7 +3194,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-269",
+    "id": "word-import-267",
     "kanji": "掃除機",
     "hiragana": "そうじき",
     "katakana": "ソウジキ",
@@ -3230,7 +3206,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-270",
+    "id": "word-import-268",
     "kanji": "",
     "hiragana": "べっと",
     "katakana": "ベット",
@@ -3242,7 +3218,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-271",
+    "id": "word-import-269",
     "kanji": "本棚",
     "hiragana": "ほんだな",
     "katakana": "ホンダナ",
@@ -3254,7 +3230,67 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
+    "id": "word-import-270",
+    "kanji": "風呂",
+    "hiragana": "おふろ",
+    "katakana": "オフロ",
+    "romaji": "ofuro",
+    "meaningEn": "bathroom",
+    "meaningZh": "浴室",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-271",
+    "kanji": "",
+    "hiragana": "きっちん",
+    "katakana": "キッチン",
+    "romaji": "kicchin",
+    "meaningEn": "kitchen",
+    "meaningZh": "廚房",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
     "id": "word-import-272",
+    "kanji": "",
+    "hiragana": "りびんぐ",
+    "katakana": "リビング",
+    "romaji": "ribingu",
+    "meaningEn": "living room",
+    "meaningZh": "客廳",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-273",
+    "kanji": "家",
+    "hiragana": "いえ",
+    "katakana": "イエ",
+    "romaji": "ie",
+    "meaningEn": "home",
+    "meaningZh": "家",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-274",
+    "kanji": "",
+    "hiragana": "あぱーと",
+    "katakana": "アパート",
+    "romaji": "apaato",
+    "meaningEn": "apartment",
+    "meaningZh": "公寓",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-275",
     "kanji": "",
     "hiragana": "すまほ",
     "katakana": "スマホ",
@@ -3266,7 +3302,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-273",
+    "id": "word-import-276",
     "kanji": "",
     "hiragana": "てれび",
     "katakana": "テレビ",
@@ -3278,7 +3314,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-274",
+    "id": "word-import-277",
     "kanji": "",
     "hiragana": "でぱーと",
     "katakana": "デパート",
@@ -3290,7 +3326,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-275",
+    "id": "word-import-278",
     "kanji": "",
     "hiragana": "ぱすぽーと",
     "katakana": "パスポート",
@@ -3302,7 +3338,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-276",
+    "id": "word-import-279",
     "kanji": "",
     "hiragana": "しゃわー",
     "katakana": "シャワー",
@@ -3314,7 +3350,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-277",
+    "id": "word-import-280",
     "kanji": "電話",
     "hiragana": "でんわ",
     "katakana": "デンワ",
@@ -3326,7 +3362,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-278",
+    "id": "word-import-281",
     "kanji": "",
     "hiragana": "こんせんと",
     "katakana": "コンセント",
@@ -3338,7 +3374,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-279",
+    "id": "word-import-282",
     "kanji": "電話番号",
     "hiragana": "でんわばんごう",
     "katakana": "デンワバンゴウ",
@@ -3350,7 +3386,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-280",
+    "id": "word-import-283",
     "kanji": "写真",
     "hiragana": "しゃしん",
     "katakana": "シャシン",
@@ -3362,7 +3398,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-281",
+    "id": "word-import-284",
     "kanji": "",
     "hiragana": "すーつけーす",
     "katakana": "スーツケース",
@@ -3374,7 +3410,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-282",
+    "id": "word-import-285",
     "kanji": "",
     "hiragana": "ぽすたー",
     "katakana": "ポスター",
@@ -3386,7 +3422,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-283",
+    "id": "word-import-286",
     "kanji": "",
     "hiragana": "けん",
     "katakana": "ケン",
@@ -3398,7 +3434,31 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-284",
+    "id": "word-import-287",
+    "kanji": "高山",
+    "hiragana": "たかやま",
+    "katakana": "タカヤマ",
+    "romaji": "takayama",
+    "meaningEn": "Takayama",
+    "meaningZh": "高山",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-288",
+    "kanji": "山口",
+    "hiragana": "やまぐち",
+    "katakana": "ヤマグチ",
+    "romaji": "yamaguchi",
+    "meaningEn": "Yamaguchi",
+    "meaningZh": "山口",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-289",
     "kanji": "",
     "hiragana": "なおみ",
     "katakana": "ナオミ",
@@ -3410,7 +3470,19 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-285",
+    "id": "word-import-290",
+    "kanji": "長山",
+    "hiragana": "ながやま",
+    "katakana": "ナガヤマ",
+    "romaji": "nagayama",
+    "meaningEn": "Nagayama",
+    "meaningZh": "長山",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-291",
     "kanji": "",
     "hiragana": "じ",
     "katakana": "ジ",
@@ -3422,7 +3494,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-286",
+    "id": "word-import-292",
     "kanji": "感覚",
     "hiragana": "かんかく",
     "katakana": "カンカク",
@@ -3434,7 +3506,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-287",
+    "id": "word-import-293",
     "kanji": "才",
     "hiragana": "さい",
     "katakana": "サイ",
@@ -3446,7 +3518,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-288",
+    "id": "word-import-294",
     "kanji": "",
     "hiragana": "ごろ",
     "katakana": "ゴロ",
@@ -3458,31 +3530,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-289",
-    "kanji": "",
-    "hiragana": "あれるぎー",
-    "katakana": "アレルギー",
-    "romaji": "arerugii",
-    "meaningEn": "allergy",
-    "meaningZh": "過敏",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-290",
-    "kanji": "",
-    "hiragana": "ご",
-    "katakana": "ゴ",
-    "romaji": "go",
-    "meaningEn": "language suffix",
-    "meaningZh": "語（語言後綴）",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-291",
+    "id": "word-import-295",
     "kanji": "元気",
     "hiragana": "げんき",
     "katakana": "ゲンキ",
@@ -3494,67 +3542,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-292",
-    "kanji": "冬",
-    "hiragana": "ふゆ",
-    "katakana": "フユ",
-    "romaji": "fuyu",
-    "meaningEn": "winter",
-    "meaningZh": "冬天",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-293",
-    "kanji": "秋",
-    "hiragana": "あき",
-    "katakana": "アキ",
-    "romaji": "aki",
-    "meaningEn": "autumn",
-    "meaningZh": "秋天",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-294",
-    "kanji": "夏",
-    "hiragana": "なつ",
-    "katakana": "ナツ",
-    "romaji": "natsu",
-    "meaningEn": "summer",
-    "meaningZh": "夏天",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-295",
-    "kanji": "春",
-    "hiragana": "はる",
-    "katakana": "ハル",
-    "romaji": "haru",
-    "meaningEn": "spring",
-    "meaningZh": "春天",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
     "id": "word-import-296",
-    "kanji": "雨",
-    "hiragana": "あめ",
-    "katakana": "アメ",
-    "romaji": "ame",
-    "meaningEn": "rain",
-    "meaningZh": "雨",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-297",
     "kanji": "休み",
     "hiragana": "やすみ",
     "katakana": "ヤスミ",
@@ -3566,7 +3554,67 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
+    "id": "word-import-297",
+    "kanji": "冬",
+    "hiragana": "ふゆ",
+    "katakana": "フユ",
+    "romaji": "fuyu",
+    "meaningEn": "winter",
+    "meaningZh": "冬天",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
     "id": "word-import-298",
+    "kanji": "秋",
+    "hiragana": "あき",
+    "katakana": "アキ",
+    "romaji": "aki",
+    "meaningEn": "autumn",
+    "meaningZh": "秋天",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-299",
+    "kanji": "夏",
+    "hiragana": "なつ",
+    "katakana": "ナツ",
+    "romaji": "natsu",
+    "meaningEn": "summer",
+    "meaningZh": "夏天",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-300",
+    "kanji": "春",
+    "hiragana": "はる",
+    "katakana": "ハル",
+    "romaji": "haru",
+    "meaningEn": "spring",
+    "meaningZh": "春天",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-301",
+    "kanji": "雨",
+    "hiragana": "あめ",
+    "katakana": "アメ",
+    "romaji": "ame",
+    "meaningEn": "rain",
+    "meaningZh": "雨",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-302",
     "kanji": "雪",
     "hiragana": "ゆき",
     "katakana": "ユキ",
@@ -3578,7 +3626,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-299",
+    "id": "word-import-303",
     "kanji": "晴れ",
     "hiragana": "はれ",
     "katakana": "ハレ",
@@ -3590,31 +3638,31 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-300",
-    "kanji": "日",
-    "hiragana": "ひ",
-    "katakana": "ヒ",
-    "romaji": "hi",
-    "meaningEn": "day / sun",
-    "meaningZh": "日 / 太陽",
+    "id": "word-import-304",
+    "kanji": "雨の日",
+    "hiragana": "あめのひ",
+    "katakana": "アメノヒ",
+    "romaji": "amenohi",
+    "meaningEn": "rainy day",
+    "meaningZh": "下雨天",
     "pos": "noun",
-    "category": "daily-life",
+    "category": "nature",
     "level": "N5"
   },
   {
-    "id": "word-import-301",
-    "kanji": "今日",
-    "hiragana": "きょう",
-    "katakana": "キョウ",
-    "romaji": "kyou",
-    "meaningEn": "today",
-    "meaningZh": "今日",
+    "id": "word-import-305",
+    "kanji": "月",
+    "hiragana": "がつ",
+    "katakana": "ガツ",
+    "romaji": "gatsu",
+    "meaningEn": "month / month suffix",
+    "meaningZh": "月",
     "pos": "noun",
-    "category": "daily-life",
+    "category": "time",
     "level": "N5"
   },
   {
-    "id": "word-import-302",
+    "id": "word-import-306",
     "kanji": "来月",
     "hiragana": "らいげつ",
     "katakana": "ライゲツ",
@@ -3626,7 +3674,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-303",
+    "id": "word-import-307",
     "kanji": "七月",
     "hiragana": "しちがつ",
     "katakana": "シチガツ",
@@ -3638,7 +3686,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-304",
+    "id": "word-import-308",
     "kanji": "九月",
     "hiragana": "きゅうがつ",
     "katakana": "キュウガツ",
@@ -3650,7 +3698,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-305",
+    "id": "word-import-309",
     "kanji": "英語",
     "hiragana": "えいご",
     "katakana": "エイゴ",
@@ -3662,7 +3710,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-306",
+    "id": "word-import-310",
     "kanji": "日本語",
     "hiragana": "にほんご",
     "katakana": "ニホンゴ",
@@ -3674,7 +3722,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-307",
+    "id": "word-import-311",
     "kanji": "韓国語",
     "hiragana": "かんこくご",
     "katakana": "カンコクゴ",
@@ -3686,7 +3734,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-308",
+    "id": "word-import-312",
     "kanji": "中国語",
     "hiragana": "ちゅうごくご",
     "katakana": "チュウゴクゴ",
@@ -3698,7 +3746,19 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-309",
+    "id": "word-import-313",
+    "kanji": "",
+    "hiragana": "ご",
+    "katakana": "ゴ",
+    "romaji": "go",
+    "meaningEn": "language suffix",
+    "meaningZh": "語（語言後綴）",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-314",
     "kanji": "",
     "hiragana": "らいおん",
     "katakana": "ライオン",
@@ -3710,7 +3770,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-310",
+    "id": "word-import-315",
     "kanji": "",
     "hiragana": "くらいあんと",
     "katakana": "クライアント",
@@ -3722,19 +3782,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-311",
-    "kanji": "昼休み",
-    "hiragana": "ひるやすみ",
-    "katakana": "ヒルヤスミ",
-    "romaji": "hiruyasumi",
-    "meaningEn": "lunch break",
-    "meaningZh": "午休",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-312",
+    "id": "word-import-316",
     "kanji": "",
     "hiragana": "ぷれぜん",
     "katakana": "プレゼン",
@@ -3746,7 +3794,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-313",
+    "id": "word-import-317",
     "kanji": "",
     "hiragana": "ぷりんたー",
     "katakana": "プリンター",
@@ -3758,7 +3806,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-314",
+    "id": "word-import-318",
     "kanji": "",
     "hiragana": "おりえんてーしょん",
     "katakana": "オリエンテーション",
@@ -3770,7 +3818,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-315",
+    "id": "word-import-319",
     "kanji": "受付",
     "hiragana": "うけつけ",
     "katakana": "ウケツケ",
@@ -3782,7 +3830,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-316",
+    "id": "word-import-320",
     "kanji": "",
     "hiragana": "みーてぃんぐ",
     "katakana": "ミーティング",
@@ -3794,7 +3842,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-317",
+    "id": "word-import-321",
     "kanji": "",
     "hiragana": "ぱそこん",
     "katakana": "パソコン",
@@ -3806,7 +3854,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-318",
+    "id": "word-import-322",
     "kanji": "",
     "hiragana": "あそこ",
     "katakana": "アソコ",
@@ -3818,19 +3866,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-319",
-    "kanji": "何時",
-    "hiragana": "いつ",
-    "katakana": "イツ",
-    "romaji": "itsu",
-    "meaningEn": "when / what time",
-    "meaningZh": "何時",
-    "pos": "pronoun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-320",
+    "id": "word-import-323",
     "kanji": "",
     "hiragana": "ここ",
     "katakana": "ココ",
@@ -3842,19 +3878,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-321",
-    "kanji": "",
-    "hiragana": "あれ",
-    "katakana": "アレ",
-    "romaji": "are",
-    "meaningEn": "that",
-    "meaningZh": "那",
-    "pos": "pronoun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-322",
+    "id": "word-import-324",
     "kanji": "",
     "hiragana": "どこ",
     "katakana": "ドコ",
@@ -3866,7 +3890,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-323",
+    "id": "word-import-325",
     "kanji": "",
     "hiragana": "これ",
     "katakana": "コレ",
@@ -3878,7 +3902,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-324",
+    "id": "word-import-326",
     "kanji": "",
     "hiragana": "それ",
     "katakana": "ソレ",
@@ -3890,7 +3914,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-325",
+    "id": "word-import-327",
     "kanji": "",
     "hiragana": "そこ",
     "katakana": "ソコ",
@@ -3902,7 +3926,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-326",
+    "id": "word-import-328",
     "kanji": "",
     "hiragana": "こちら",
     "katakana": "コチラ",
@@ -3914,7 +3938,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-327",
+    "id": "word-import-329",
     "kanji": "次",
     "hiragana": "つぎ",
     "katakana": "ツギ",
@@ -3926,19 +3950,19 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-328",
-    "kanji": "全部で",
-    "hiragana": "ぜんぶで",
-    "katakana": "ゼンブデ",
-    "romaji": "zenbude",
+    "id": "word-import-330",
+    "kanji": "全部",
+    "hiragana": "ぜんぶ",
+    "katakana": "ゼンブ",
+    "romaji": "zenbu",
     "meaningEn": "all",
     "meaningZh": "全部",
-    "pos": "pronoun",
+    "pos": "adverb",
     "category": "daily-life",
     "level": "N5"
   },
   {
-    "id": "word-import-329",
+    "id": "word-import-331",
     "kanji": "",
     "hiragana": "もの",
     "katakana": "モノ",
@@ -3950,43 +3974,139 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-330",
-    "kanji": "",
-    "hiragana": "はん",
-    "katakana": "ハン",
-    "romaji": "han",
-    "meaningEn": "half (time)",
-    "meaningZh": "半 （時間）",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-331",
-    "kanji": "百",
-    "hiragana": "ひゃく",
-    "katakana": "ヒャク",
-    "romaji": "hyaku",
-    "meaningEn": "hundred",
-    "meaningZh": "百",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
     "id": "word-import-332",
-    "kanji": "",
-    "hiragana": "せん",
-    "katakana": "セン",
-    "romaji": "sen",
-    "meaningEn": "thousand",
-    "meaningZh": "千",
-    "pos": "noun",
-    "category": "time",
+    "kanji": "何時",
+    "hiragana": "いつ",
+    "katakana": "イツ",
+    "romaji": "itsu",
+    "meaningEn": "when / what time",
+    "meaningZh": "何時",
+    "pos": "pronoun",
+    "category": "daily-life",
     "level": "N5"
   },
   {
     "id": "word-import-333",
+    "kanji": "",
+    "hiragana": "あれ",
+    "katakana": "アレ",
+    "romaji": "are",
+    "meaningEn": "that",
+    "meaningZh": "那",
+    "pos": "pronoun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-334",
+    "kanji": "",
+    "hiragana": "れい",
+    "katakana": "レイ",
+    "romaji": "rei",
+    "meaningEn": "zero",
+    "meaningZh": "零",
+    "pos": "noun",
+    "category": "numbers",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-335",
+    "kanji": "一",
+    "hiragana": "いち",
+    "katakana": "イチ",
+    "romaji": "ichi",
+    "meaningEn": "one (1)",
+    "meaningZh": "一",
+    "pos": "noun",
+    "category": "numbers",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-336",
+    "kanji": "二",
+    "hiragana": "に",
+    "katakana": "ニ",
+    "romaji": "ni",
+    "meaningEn": "two (2)",
+    "meaningZh": "二",
+    "pos": "noun",
+    "category": "numbers",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-337",
+    "kanji": "三",
+    "hiragana": "さん",
+    "katakana": "サン",
+    "romaji": "san",
+    "meaningEn": "three (3)",
+    "meaningZh": "三",
+    "pos": "noun",
+    "category": "numbers",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-338",
+    "kanji": "",
+    "hiragana": "し",
+    "katakana": "シ",
+    "romaji": "shi",
+    "meaningEn": "four",
+    "meaningZh": "四",
+    "pos": "noun",
+    "category": "numbers",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-339",
+    "kanji": "",
+    "hiragana": "ろく",
+    "katakana": "ロク",
+    "romaji": "roku",
+    "meaningEn": "six",
+    "meaningZh": "六",
+    "pos": "noun",
+    "category": "numbers",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-340",
+    "kanji": "",
+    "hiragana": "しち",
+    "katakana": "シチ",
+    "romaji": "shichi",
+    "meaningEn": "seven",
+    "meaningZh": "七",
+    "pos": "noun",
+    "category": "numbers",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-341",
+    "kanji": "",
+    "hiragana": "はち",
+    "katakana": "ハチ",
+    "romaji": "hachi",
+    "meaningEn": "eight",
+    "meaningZh": "八",
+    "pos": "noun",
+    "category": "numbers",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-342",
+    "kanji": "",
+    "hiragana": "きゅう",
+    "katakana": "キュウ",
+    "romaji": "kyuu",
+    "meaningEn": "nine",
+    "meaningZh": "九",
+    "pos": "noun",
+    "category": "numbers",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-343",
     "kanji": "十",
     "hiragana": "じゅう",
     "katakana": "ジュウ",
@@ -3998,7 +4118,43 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-334",
+    "id": "word-import-344",
+    "kanji": "",
+    "hiragana": "はん",
+    "katakana": "ハン",
+    "romaji": "han",
+    "meaningEn": "half (time)",
+    "meaningZh": "半 （時間）",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-345",
+    "kanji": "百",
+    "hiragana": "ひゃく",
+    "katakana": "ヒャク",
+    "romaji": "hyaku",
+    "meaningEn": "hundred",
+    "meaningZh": "百",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-346",
+    "kanji": "",
+    "hiragana": "せん",
+    "katakana": "セン",
+    "romaji": "sen",
+    "meaningEn": "thousand",
+    "meaningZh": "千",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-347",
     "kanji": "十一",
     "hiragana": "じゅういち",
     "katakana": "ジュウイチ",
@@ -4010,169 +4166,13 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-335",
-    "kanji": "一つ",
-    "hiragana": "ひとつ",
-    "katakana": "ヒトツ",
-    "romaji": "hitotsu",
-    "meaningEn": "one item",
-    "meaningZh": "一個",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-336",
-    "kanji": "二つ",
-    "hiragana": "ふたつ",
-    "katakana": "フタツ",
-    "romaji": "futatsu",
-    "meaningEn": "two items",
-    "meaningZh": "二個",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-337",
-    "kanji": "三つ",
-    "hiragana": "みっつ",
-    "katakana": "ミッツ",
-    "romaji": "mittsu",
-    "meaningEn": "three items",
-    "meaningZh": "三個",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-338",
-    "kanji": "四つ",
-    "hiragana": "よっつ",
-    "katakana": "ヨッツ",
-    "romaji": "yottsu",
-    "meaningEn": "four items",
-    "meaningZh": "四個",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-339",
-    "kanji": "五つ",
-    "hiragana": "いつつ",
-    "katakana": "イツツ",
-    "romaji": "itsutsu",
-    "meaningEn": "five items",
-    "meaningZh": "五個",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-340",
-    "kanji": "六つ",
-    "hiragana": "むっつ",
-    "katakana": "ムッツ",
-    "romaji": "muttsu",
-    "meaningEn": "six items",
-    "meaningZh": "六個",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-341",
-    "kanji": "七つ",
-    "hiragana": "ななつ",
-    "katakana": "ナナツ",
-    "romaji": "nanatsu",
-    "meaningEn": "seven items",
-    "meaningZh": "七個",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-342",
-    "kanji": "八つ",
-    "hiragana": "やっつ",
-    "katakana": "ヤッツ",
-    "romaji": "yattsu",
-    "meaningEn": "eight items",
-    "meaningZh": "八個",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-343",
-    "kanji": "九つ",
-    "hiragana": "ここのつ",
-    "katakana": "ココノツ",
-    "romaji": "kokonotsu",
-    "meaningEn": "nine items",
-    "meaningZh": "九個",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-344",
-    "kanji": "十",
-    "hiragana": "とお",
-    "katakana": "トオ",
-    "romaji": "too",
-    "meaningEn": "ten items",
-    "meaningZh": "十個",
-    "pos": "noun",
-    "category": "time",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-345",
-    "kanji": "一人",
-    "hiragana": "ひとり",
-    "katakana": "ヒトリ",
-    "romaji": "hitori",
-    "meaningEn": "one person",
-    "meaningZh": "一人",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-346",
-    "kanji": "二人",
-    "hiragana": "ふたり",
-    "katakana": "フタリ",
-    "romaji": "futari",
-    "meaningEn": "two people",
-    "meaningZh": "二人",
-    "pos": "noun",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-347",
+    "id": "word-import-348",
     "kanji": "聞きます",
     "hiragana": "ききます",
     "katakana": "キキマス",
     "romaji": "kikimasu",
     "meaningEn": "listen",
     "meaningZh": "聽",
-    "pos": "verb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-348",
-    "kanji": "",
-    "hiragana": "します",
-    "katakana": "シマス",
-    "romaji": "shimasu",
-    "meaningEn": "do / play",
-    "meaningZh": "做 /運動",
     "pos": "verb",
     "category": "daily-life",
     "level": "N5"
@@ -4191,18 +4191,6 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-350",
-    "kanji": "",
-    "hiragana": "しゃわー",
-    "katakana": "シャワー",
-    "romaji": "shawaa",
-    "meaningEn": "take a shower",
-    "meaningZh": "洗澡",
-    "pos": "verb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-351",
     "kanji": "食べます",
     "hiragana": "たべます",
     "katakana": "タベマス",
@@ -4214,19 +4202,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-352",
-    "kanji": "会います",
-    "hiragana": "あいます",
-    "katakana": "アイマス",
-    "romaji": "aimasu",
-    "meaningEn": "meet",
-    "meaningZh": "見面",
-    "pos": "verb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-353",
+    "id": "word-import-351",
     "kanji": "住んでいます",
     "hiragana": "すんでいます",
     "katakana": "スンデイマス",
@@ -4238,19 +4214,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-354",
-    "kanji": "遊びます",
-    "hiragana": "あそびます",
-    "katakana": "アソビマス",
-    "romaji": "asobimasu",
-    "meaningEn": "play / hang out",
-    "meaningZh": "玩",
-    "pos": "verb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-355",
+    "id": "word-import-352",
     "kanji": "観ます",
     "hiragana": "みます",
     "katakana": "ミマス",
@@ -4262,19 +4226,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-356",
-    "kanji": "掛かる",
-    "hiragana": "かかる",
-    "katakana": "カカル",
-    "romaji": "kakaru",
-    "meaningEn": "take / cost / hang",
-    "meaningZh": "花費 / 需要",
-    "pos": "verb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-357",
+    "id": "word-import-353",
     "kanji": "読みます",
     "hiragana": "よみます",
     "katakana": "ヨミマス",
@@ -4286,31 +4238,19 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-358",
-    "kanji": "來ます",
-    "hiragana": "きます",
-    "katakana": "キマス",
-    "romaji": "kimasu",
-    "meaningEn": "come",
-    "meaningZh": "來/",
-    "pos": "verb",
-    "category": "daily-life",
+    "id": "word-import-354",
+    "kanji": "欲しい",
+    "hiragana": "ほしい",
+    "katakana": "ホシイ",
+    "romaji": "hoshii",
+    "meaningEn": "want / desired",
+    "meaningZh": "想要",
+    "pos": "i-adjective",
+    "category": "emotions",
     "level": "N5"
   },
   {
-    "id": "word-import-359",
-    "kanji": "行きます",
-    "hiragana": "いきます",
-    "katakana": "イキマス",
-    "romaji": "ikimasu",
-    "meaningEn": "go",
-    "meaningZh": "去",
-    "pos": "verb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-360",
+    "id": "word-import-355",
     "kanji": "好き",
     "hiragana": "すき",
     "katakana": "スキ",
@@ -4322,67 +4262,31 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-361",
-    "kanji": "出かけます",
-    "hiragana": "でかけます",
-    "katakana": "デカケマス",
-    "romaji": "dekakemasu",
-    "meaningEn": "go out",
-    "meaningZh": "出去",
-    "pos": "verb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-362",
+    "id": "word-import-356",
     "kanji": "起きます",
     "hiragana": "おきます",
     "katakana": "オキマス",
     "romaji": "okimasu",
     "meaningEn": "get up",
-    "meaningZh": "起床/起身",
+    "meaningZh": "起床 / 起身",
     "pos": "verb",
     "category": "daily-life",
     "level": "N5"
   },
   {
-    "id": "word-import-363",
-    "kanji": "話します",
-    "hiragana": "はなします",
-    "katakana": "ハナシマス",
-    "romaji": "hanashimasu",
-    "meaningEn": "speak",
-    "meaningZh": "說",
-    "pos": "verb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-364",
+    "id": "word-import-357",
     "kanji": "作ります",
     "hiragana": "つくります",
     "katakana": "ツクリマス",
     "romaji": "tsukurimasu",
     "meaningEn": "make / cook",
-    "meaningZh": "做 / 煮",
+    "meaningZh": "做 / 打扮 / 煮",
     "pos": "verb",
     "category": "daily-life",
     "level": "N5"
   },
   {
-    "id": "word-import-365",
-    "kanji": "",
-    "hiragana": "あります",
-    "katakana": "アリマス",
-    "romaji": "arimasu",
-    "meaningEn": "exist / have",
-    "meaningZh": "有",
-    "pos": "verb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-366",
+    "id": "word-import-358",
     "kanji": "買います",
     "hiragana": "かいます",
     "katakana": "カイマス",
@@ -4394,19 +4298,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-367",
-    "kanji": "引っ越しします",
-    "hiragana": "ひっこしします",
-    "katakana": "ヒッコシシマス",
-    "romaji": "hikkoshishimasu",
-    "meaningEn": "move house",
-    "meaningZh": "搬家",
-    "pos": "verb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-368",
+    "id": "word-import-359",
     "kanji": "寝ます",
     "hiragana": "ねます",
     "katakana": "ネマス",
@@ -4418,19 +4310,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-369",
-    "kanji": "休みます",
-    "hiragana": "やすみます",
-    "katakana": "ヤスミマス",
-    "romaji": "yasumimasu",
-    "meaningEn": "rest",
-    "meaningZh": "休息",
-    "pos": "verb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-370",
+    "id": "word-import-360",
     "kanji": "泳ぐ",
     "hiragana": "およぐ",
     "katakana": "オヨグ",
@@ -4442,7 +4322,139 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
+    "id": "word-import-361",
+    "kanji": "",
+    "hiragana": "します",
+    "katakana": "シマス",
+    "romaji": "shimasu",
+    "meaningEn": "do / play",
+    "meaningZh": "做 /運動",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-362",
+    "kanji": "",
+    "hiragana": "しゃわー",
+    "katakana": "シャワー",
+    "romaji": "shawaa",
+    "meaningEn": "take a shower",
+    "meaningZh": "洗澡",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-363",
+    "kanji": "会います",
+    "hiragana": "あいます",
+    "katakana": "アイマス",
+    "romaji": "aimasu",
+    "meaningEn": "meet",
+    "meaningZh": "見面",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-364",
+    "kanji": "遊びます",
+    "hiragana": "あそびます",
+    "katakana": "アソビマス",
+    "romaji": "asobimasu",
+    "meaningEn": "play / hang out",
+    "meaningZh": "玩",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-365",
+    "kanji": "掛かる",
+    "hiragana": "かかる",
+    "katakana": "カカル",
+    "romaji": "kakaru",
+    "meaningEn": "take / cost / hang",
+    "meaningZh": "花費 / 需要",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-366",
+    "kanji": "来ます",
+    "hiragana": "きます",
+    "katakana": "キマス",
+    "romaji": "kimasu",
+    "meaningEn": "come",
+    "meaningZh": "來",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-367",
+    "kanji": "行きます",
+    "hiragana": "いきます",
+    "katakana": "イキマス",
+    "romaji": "ikimasu",
+    "meaningEn": "go",
+    "meaningZh": "去 / 行",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-368",
+    "kanji": "出かけます",
+    "hiragana": "でかけます",
+    "katakana": "デカケマス",
+    "romaji": "dekakemasu",
+    "meaningEn": "go out",
+    "meaningZh": "出去",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-369",
+    "kanji": "",
+    "hiragana": "あります",
+    "katakana": "アリマス",
+    "romaji": "arimasu",
+    "meaningEn": "exist / have",
+    "meaningZh": "有",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-370",
+    "kanji": "引っ越しします",
+    "hiragana": "ひっこしします",
+    "katakana": "ヒッコシシマス",
+    "romaji": "hikkoshishimasu",
+    "meaningEn": "move house",
+    "meaningZh": "搬家",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
     "id": "word-import-371",
+    "kanji": "休みます",
+    "hiragana": "やすみます",
+    "katakana": "ヤスミマス",
+    "romaji": "yasumimasu",
+    "meaningEn": "rest",
+    "meaningZh": "休息",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-372",
     "kanji": "座ります",
     "hiragana": "すわります",
     "katakana": "スワリマス",
@@ -4454,25 +4466,13 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-372",
+    "id": "word-import-373",
     "kanji": "飲みます",
     "hiragana": "のみます",
     "katakana": "ノミマス",
     "romaji": "nomimasu",
     "meaningEn": "drink",
     "meaningZh": "飲",
-    "pos": "verb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-373",
-    "kanji": "",
-    "hiragana": "います",
-    "katakana": "イマス",
-    "romaji": "imasu",
-    "meaningEn": "there is / be",
-    "meaningZh": "有（人 / 動物）",
     "pos": "verb",
     "category": "daily-life",
     "level": "N5"
@@ -4491,42 +4491,18 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-375",
-    "kanji": "できます",
-    "hiragana": "できます",
-    "katakana": "デキマス",
-    "romaji": "dekimasu",
-    "meaningEn": "can / be able to",
-    "meaningZh": "會",
+    "kanji": "出かけます",
+    "hiragana": "でかけます",
+    "katakana": "デカケマス",
+    "romaji": "dekakemasu",
+    "meaningEn": "go out / leave home",
+    "meaningZh": "出去 / 出門",
     "pos": "verb",
     "category": "daily-life",
     "level": "N5"
   },
   {
     "id": "word-import-376",
-    "kanji": "出かけます",
-    "hiragana": "でかけます",
-    "katakana": "デカケマス",
-    "romaji": "dekakemasu",
-    "meaningEn": "go out / leave home",
-    "meaningZh": "出去/出門",
-    "pos": "verb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-377",
-    "kanji": "楽しみです",
-    "hiragana": "たのしみです",
-    "katakana": "タノシミデス",
-    "romaji": "tanoshimi desu",
-    "meaningEn": "look forward to it",
-    "meaningZh": "期待",
-    "pos": "expression",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-378",
     "kanji": "お願いします",
     "hiragana": "おねがいします",
     "katakana": "オネガイシマス",
@@ -4538,19 +4514,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-379",
-    "kanji": "予約します",
-    "hiragana": "よやくします",
-    "katakana": "ヨヤクシマス",
-    "romaji": "yoyakushimasu",
-    "meaningEn": "make a reservation",
-    "meaningZh": "要預約",
-    "pos": "verb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-380",
+    "id": "word-import-377",
     "kanji": "具合が悪い",
     "hiragana": "ぐあいがわるい",
     "katakana": "グアイガワルイ",
@@ -4562,19 +4526,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-381",
-    "kanji": "着ます",
-    "hiragana": "きます",
-    "katakana": "キマス",
-    "romaji": "kimasu",
-    "meaningEn": "wear",
-    "meaningZh": "穿",
-    "pos": "verb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-382",
+    "id": "word-import-378",
     "kanji": "悪い",
     "hiragana": "わるい",
     "katakana": "ワルイ",
@@ -4586,19 +4538,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-383",
-    "kanji": "大好き",
-    "hiragana": "だいすき",
-    "katakana": "ダイスキ",
-    "romaji": "daisuki",
-    "meaningEn": "love / like very much",
-    "meaningZh": "大好",
-    "pos": "na-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-384",
+    "id": "word-import-379",
     "kanji": "何ですか",
     "hiragana": "なんですか",
     "katakana": "ナンデスカ",
@@ -4610,7 +4550,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-385",
+    "id": "word-import-380",
     "kanji": "歌います",
     "hiragana": "うたいます",
     "katakana": "ウタイマス",
@@ -4622,19 +4562,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-386",
-    "kanji": "使います",
-    "hiragana": "つかいます",
-    "katakana": "ツカイマス",
-    "romaji": "tsukaimasu",
-    "meaningEn": "use",
-    "meaningZh": "使用",
-    "pos": "verb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-387",
+    "id": "word-import-381",
     "kanji": "作ります",
     "hiragana": "つくります",
     "katakana": "ツクリマス",
@@ -4646,55 +4574,139 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
+    "id": "word-import-382",
+    "kanji": "",
+    "hiragana": "います",
+    "katakana": "イマス",
+    "romaji": "imasu",
+    "meaningEn": "there is / be",
+    "meaningZh": "有（人 / 動物）",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-383",
+    "kanji": "できます",
+    "hiragana": "できます",
+    "katakana": "デキマス",
+    "romaji": "dekimasu",
+    "meaningEn": "can / be able to",
+    "meaningZh": "會",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-384",
+    "kanji": "楽しみです",
+    "hiragana": "たのしみです",
+    "katakana": "タノシミデス",
+    "romaji": "tanoshimi desu",
+    "meaningEn": "look forward to it",
+    "meaningZh": "期待",
+    "pos": "expression",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-385",
+    "kanji": "予約します",
+    "hiragana": "よやくします",
+    "katakana": "ヨヤクシマス",
+    "romaji": "yoyakushimasu",
+    "meaningEn": "make a reservation",
+    "meaningZh": "要預約",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-386",
+    "kanji": "着ます",
+    "hiragana": "きます",
+    "katakana": "キマス",
+    "romaji": "kimasu",
+    "meaningEn": "wear",
+    "meaningZh": "穿",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-387",
+    "kanji": "大好き",
+    "hiragana": "だいすき",
+    "katakana": "ダイスキ",
+    "romaji": "daisuki",
+    "meaningEn": "love / like very much",
+    "meaningZh": "非常喜歡",
+    "pos": "na-adjective",
+    "category": "emotions",
+    "level": "N5"
+  },
+  {
     "id": "word-import-388",
-    "kanji": "優しい",
-    "hiragana": "やさしい",
-    "katakana": "ヤサシイ",
-    "romaji": "yasashii",
-    "meaningEn": "kind / gentle",
-    "meaningZh": "→溫柔的",
-    "pos": "i-adjective",
+    "kanji": "使います",
+    "hiragana": "つかいます",
+    "katakana": "ツカイマス",
+    "romaji": "tsukaimasu",
+    "meaningEn": "use",
+    "meaningZh": "使用",
+    "pos": "verb",
     "category": "daily-life",
     "level": "N5"
   },
   {
     "id": "word-import-389",
-    "kanji": "友好",
-    "hiragana": "ゆうこう",
-    "katakana": "ユウコウ",
-    "romaji": "yuukou",
-    "meaningEn": "friendly",
-    "meaningZh": "友好",
-    "pos": "na-adjective",
+    "kanji": "",
+    "hiragana": "すぐ",
+    "katakana": "スグ",
+    "romaji": "sugu",
+    "meaningEn": "right away / soon",
+    "meaningZh": "馬上、容易、距離近",
+    "pos": "adverb",
     "category": "daily-life",
     "level": "N5"
   },
   {
     "id": "word-import-390",
+    "kanji": "",
+    "hiragana": "もうすぐ",
+    "katakana": "モウスグ",
+    "romaji": "mousugu",
+    "meaningEn": "soon",
+    "meaningZh": "快要 / 就快",
+    "pos": "adverb",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-391",
+    "kanji": "優しい",
+    "hiragana": "やさしい",
+    "katakana": "ヤサシイ",
+    "romaji": "yasashii",
+    "meaningEn": "kind / gentle",
+    "meaningZh": "溫柔的",
+    "pos": "i-adjective",
+    "category": "emotions",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-392",
     "kanji": "温かい",
     "hiragana": "あたたかい",
     "katakana": "アタタカイ",
     "romaji": "atatakai",
     "meaningEn": "warm",
-    "meaningZh": "→溫暖的",
+    "meaningZh": "溫暖的",
     "pos": "i-adjective",
-    "category": "daily-life",
+    "category": "emotions",
     "level": "N5"
   },
   {
-    "id": "word-import-391",
-    "kanji": "善意",
-    "hiragana": "ぜんい",
-    "katakana": "ゼンイ",
-    "romaji": "zeni",
-    "meaningEn": "goodwill / kindness",
-    "meaningZh": "善意、好意",
-    "pos": "i-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-392",
+    "id": "word-import-393",
     "kanji": "情け深い",
     "hiragana": "なさけぶかい",
     "katakana": "ナサケブカイ",
@@ -4706,67 +4718,31 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-393",
-    "kanji": "思いやり",
-    "hiragana": "おもいやり",
-    "katakana": "オモイヤリ",
-    "romaji": "omoiyari",
-    "meaningEn": "thoughtfulness / sympathy",
-    "meaningZh": "關懷、同情",
-    "pos": "na-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
     "id": "word-import-394",
     "kanji": "親切",
     "hiragana": "しんせつ",
     "katakana": "シンセツ",
     "romaji": "shinsetsu",
-    "meaningEn": "kind / considerate",
-    "meaningZh": "→親切",
+    "meaningEn": "kind",
+    "meaningZh": "亲切",
     "pos": "na-adjective",
-    "category": "daily-life",
-    "level": "N5"
+    "category": "emotions",
+    "level": "N4"
   },
   {
     "id": "word-import-395",
-    "kanji": "温情ある",
-    "hiragana": "おんじょうある",
-    "katakana": "オンジョウアル",
-    "romaji": "onjouaru",
-    "meaningEn": "warmhearted",
-    "meaningZh": "飽含溫情",
-    "pos": "na-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-396",
     "kanji": "穏やか",
     "hiragana": "おだやか",
     "katakana": "オダヤカ",
     "romaji": "odayaka",
     "meaningEn": "calm / gentle",
-    "meaningZh": "→穩重",
+    "meaningZh": "穩重",
     "pos": "na-adjective",
-    "category": "daily-life",
+    "category": "emotions",
     "level": "N5"
   },
   {
-    "id": "word-import-397",
-    "kanji": "博愛",
-    "hiragana": "はくあい",
-    "katakana": "ハクアイ",
-    "romaji": "hakuai",
-    "meaningEn": "benevolence / broad love",
-    "meaningZh": "博愛、廣愛",
-    "pos": "i-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-398",
+    "id": "word-import-396",
     "kanji": "赤心",
     "hiragana": "せきしん",
     "katakana": "セキシン",
@@ -4778,19 +4754,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-399",
-    "kanji": "可愛い",
-    "hiragana": "かわいい",
-    "katakana": "カワイイ",
-    "romaji": "kawaii",
-    "meaningEn": "cute",
-    "meaningZh": "可愛",
-    "pos": "i-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-400",
+    "id": "word-import-397",
     "kanji": "度量が大きい",
     "hiragana": "どりょうがおおきい",
     "katakana": "ドリョウガオオキイ",
@@ -4802,7 +4766,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-401",
+    "id": "word-import-398",
     "kanji": "愛顧",
     "hiragana": "あいこ",
     "katakana": "アイコ",
@@ -4814,19 +4778,19 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-402",
+    "id": "word-import-399",
     "kanji": "気さく",
     "hiragana": "きさく",
     "katakana": "キサク",
     "romaji": "kisaku",
     "meaningEn": "frank / easygoing",
-    "meaningZh": "爽朗、坦率",
+    "meaningZh": "爽朗 / 坦率",
     "pos": "na-adjective",
-    "category": "daily-life",
+    "category": "emotions",
     "level": "N5"
   },
   {
-    "id": "word-import-403",
+    "id": "word-import-400",
     "kanji": "善人",
     "hiragana": "ぜんにん",
     "katakana": "ゼンニン",
@@ -4838,7 +4802,79 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
+    "id": "word-import-401",
+    "kanji": "友好",
+    "hiragana": "ゆうこう",
+    "katakana": "ユウコウ",
+    "romaji": "yuukou",
+    "meaningEn": "friendly",
+    "meaningZh": "友好",
+    "pos": "na-adjective",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-402",
+    "kanji": "善意",
+    "hiragana": "ぜんい",
+    "katakana": "ゼンイ",
+    "romaji": "zeni",
+    "meaningEn": "goodwill / kindness",
+    "meaningZh": "善意、好意",
+    "pos": "i-adjective",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-403",
+    "kanji": "思いやり",
+    "hiragana": "おもいやり",
+    "katakana": "オモイヤリ",
+    "romaji": "omoiyari",
+    "meaningEn": "thoughtfulness / sympathy",
+    "meaningZh": "關懷 / 同情",
+    "pos": "na-adjective",
+    "category": "emotions",
+    "level": "N5"
+  },
+  {
     "id": "word-import-404",
+    "kanji": "温情ある",
+    "hiragana": "おんじょうある",
+    "katakana": "オンジョウアル",
+    "romaji": "onjouaru",
+    "meaningEn": "warmhearted",
+    "meaningZh": "飽含溫情",
+    "pos": "na-adjective",
+    "category": "emotions",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-405",
+    "kanji": "博愛",
+    "hiragana": "はくあい",
+    "katakana": "ハクアイ",
+    "romaji": "hakuai",
+    "meaningEn": "benevolence / broad love",
+    "meaningZh": "博愛、廣愛",
+    "pos": "i-adjective",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-406",
+    "kanji": "可愛い",
+    "hiragana": "かわいい",
+    "katakana": "カワイイ",
+    "romaji": "kawaii",
+    "meaningEn": "cute",
+    "meaningZh": "可愛",
+    "pos": "i-adjective",
+    "category": "emotions",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-407",
     "kanji": "",
     "hiragana": "かっこいい",
     "katakana": "カッコイイ",
@@ -4850,7 +4886,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-405",
+    "id": "word-import-408",
     "kanji": "面白い",
     "hiragana": "おもしろい",
     "katakana": "オモシロイ",
@@ -4862,55 +4898,31 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-406",
+    "id": "word-import-409",
     "kanji": "静か",
     "hiragana": "しずか",
     "katakana": "シズカ",
     "romaji": "shizuka",
     "meaningEn": "quiet",
-    "meaningZh": "安靜",
+    "meaningZh": "安静",
     "pos": "na-adjective",
-    "category": "daily-life",
+    "category": "abstract",
     "level": "N5"
   },
   {
-    "id": "word-import-407",
-    "kanji": "賑やか",
-    "hiragana": "にぎやか",
-    "katakana": "ニギヤカ",
-    "romaji": "nigiyaka",
-    "meaningEn": "lively",
-    "meaningZh": "熱鬧、繁華",
-    "pos": "na-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-408",
+    "id": "word-import-410",
     "kanji": "小さい",
     "hiragana": "ちいさい",
     "katakana": "チイサイ",
     "romaji": "chiisai",
     "meaningEn": "small",
-    "meaningZh": "小",
+    "meaningZh": "小的",
     "pos": "i-adjective",
-    "category": "daily-life",
+    "category": "abstract",
     "level": "N5"
   },
   {
-    "id": "word-import-409",
-    "kanji": "安い",
-    "hiragana": "やすい",
-    "katakana": "ヤスイ",
-    "romaji": "yasui",
-    "meaningEn": "cheap / easy",
-    "meaningZh": "便宜/易",
-    "pos": "i-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-410",
+    "id": "word-import-411",
     "kanji": "時々",
     "hiragana": "ときどき",
     "katakana": "トキドキ",
@@ -4918,18 +4930,6 @@ export const importedVocabulary: VocabEntry[] = [
     "meaningEn": "sometimes",
     "meaningZh": "有時",
     "pos": "na-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-411",
-    "kanji": "互い",
-    "hiragana": "たかい",
-    "katakana": "タカイ",
-    "romaji": "takai",
-    "meaningEn": "expensive / noble",
-    "meaningZh": "貴/高贵",
-    "pos": "i-adjective",
     "category": "daily-life",
     "level": "N5"
   },
@@ -4947,18 +4947,6 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-413",
-    "kanji": "恋愛",
-    "hiragana": "れんあい",
-    "katakana": "レンアイ",
-    "romaji": "renai",
-    "meaningEn": "romantic / love-related",
-    "meaningZh": "戀愛的",
-    "pos": "i-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-414",
     "kanji": "濃い",
     "hiragana": "こい",
     "katakana": "コイ",
@@ -4970,19 +4958,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-415",
-    "kanji": "長い",
-    "hiragana": "ながい",
-    "katakana": "ナガイ",
-    "romaji": "nagai",
-    "meaningEn": "long",
-    "meaningZh": "長",
-    "pos": "i-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-416",
+    "id": "word-import-414",
     "kanji": "古い",
     "hiragana": "ふるい",
     "katakana": "フルイ",
@@ -4994,19 +4970,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-417",
-    "kanji": "",
-    "hiragana": "くらい",
-    "katakana": "クライ",
-    "romaji": "kurai",
-    "meaningEn": "approximately",
-    "meaningZh": "大概",
-    "pos": "i-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-418",
+    "id": "word-import-415",
     "kanji": "",
     "hiragana": "ふぁんたじー",
     "katakana": "ファンタジー",
@@ -5018,19 +4982,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-419",
-    "kanji": "早い",
-    "hiragana": "はやい",
-    "katakana": "ハヤイ",
-    "romaji": "hayai",
-    "meaningEn": "fast / early",
-    "meaningZh": "快",
-    "pos": "i-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-420",
+    "id": "word-import-416",
     "kanji": "",
     "hiragana": "ほらー",
     "katakana": "ホラー",
@@ -5042,7 +4994,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-421",
+    "id": "word-import-417",
     "kanji": "狭い",
     "hiragana": "せまい",
     "katakana": "セマイ",
@@ -5054,19 +5006,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-422",
-    "kanji": "広い",
-    "hiragana": "ひろい",
-    "katakana": "ヒロイ",
-    "romaji": "hiroi",
-    "meaningEn": "wide / spacious",
-    "meaningZh": "寬廣",
-    "pos": "i-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-423",
+    "id": "word-import-418",
     "kanji": "良い",
     "hiragana": "いい",
     "katakana": "イイ",
@@ -5078,31 +5018,19 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-424",
+    "id": "word-import-419",
     "kanji": "高い",
     "hiragana": "たかい",
     "katakana": "タカイ",
     "romaji": "takai",
     "meaningEn": "high / expensive",
-    "meaningZh": "高/昂貴",
+    "meaningZh": "高 / 昂貴",
     "pos": "i-adjective",
-    "category": "daily-life",
+    "category": "abstract",
     "level": "N5"
   },
   {
-    "id": "word-import-425",
-    "kanji": "近い",
-    "hiragana": "ちかい",
-    "katakana": "チカイ",
-    "romaji": "chikai",
-    "meaningEn": "near",
-    "meaningZh": "近",
-    "pos": "i-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-426",
+    "id": "word-import-420",
     "kanji": "遠い",
     "hiragana": "とおい",
     "katakana": "トオイ",
@@ -5114,19 +5042,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-427",
-    "kanji": "暇",
-    "hiragana": "ひま",
-    "katakana": "ヒマ",
-    "romaji": "hima",
-    "meaningEn": "free / available",
-    "meaningZh": "有空嗎",
-    "pos": "na-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-428",
+    "id": "word-import-421",
     "kanji": "危ない",
     "hiragana": "あぶない",
     "katakana": "アブナイ",
@@ -5138,7 +5054,115 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
+    "id": "word-import-422",
+    "kanji": "賑やか",
+    "hiragana": "にぎやか",
+    "katakana": "ニギヤカ",
+    "romaji": "nigiyaka",
+    "meaningEn": "lively",
+    "meaningZh": "熱鬧、繁華",
+    "pos": "na-adjective",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-423",
+    "kanji": "安い",
+    "hiragana": "やすい",
+    "katakana": "ヤスイ",
+    "romaji": "yasui",
+    "meaningEn": "cheap / easy",
+    "meaningZh": "便宜/易",
+    "pos": "i-adjective",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-424",
+    "kanji": "恋愛",
+    "hiragana": "れんあい",
+    "katakana": "レンアイ",
+    "romaji": "renai",
+    "meaningEn": "romantic / love-related",
+    "meaningZh": "戀愛的",
+    "pos": "i-adjective",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-425",
+    "kanji": "長い",
+    "hiragana": "ながい",
+    "katakana": "ナガイ",
+    "romaji": "nagai",
+    "meaningEn": "long",
+    "meaningZh": "長",
+    "pos": "i-adjective",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-426",
+    "kanji": "",
+    "hiragana": "くらい",
+    "katakana": "クライ",
+    "romaji": "kurai",
+    "meaningEn": "approximately",
+    "meaningZh": "大概",
+    "pos": "i-adjective",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-427",
+    "kanji": "早い",
+    "hiragana": "はやい",
+    "katakana": "ハヤイ",
+    "romaji": "hayai",
+    "meaningEn": "fast / early",
+    "meaningZh": "快",
+    "pos": "i-adjective",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-428",
+    "kanji": "広い",
+    "hiragana": "ひろい",
+    "katakana": "ヒロイ",
+    "romaji": "hiroi",
+    "meaningEn": "wide / spacious",
+    "meaningZh": "寬廣",
+    "pos": "i-adjective",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
     "id": "word-import-429",
+    "kanji": "近い",
+    "hiragana": "ちかい",
+    "katakana": "チカイ",
+    "romaji": "chikai",
+    "meaningEn": "near",
+    "meaningZh": "近",
+    "pos": "i-adjective",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-430",
+    "kanji": "暇",
+    "hiragana": "ひま",
+    "katakana": "ヒマ",
+    "romaji": "hima",
+    "meaningEn": "free / available",
+    "meaningZh": "有空嗎",
+    "pos": "na-adjective",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-431",
     "kanji": "難しい",
     "hiragana": "むずかしい",
     "katakana": "ムズカシイ",
@@ -5146,11 +5170,11 @@ export const importedVocabulary: VocabEntry[] = [
     "meaningEn": "difficult",
     "meaningZh": "難",
     "pos": "i-adjective",
-    "category": "daily-life",
+    "category": "abstract",
     "level": "N5"
   },
   {
-    "id": "word-import-430",
+    "id": "word-import-432",
     "kanji": "おいしい美味しい",
     "hiragana": "おいしいしい",
     "katakana": "オイシイシイ",
@@ -5162,19 +5186,19 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-431",
+    "id": "word-import-433",
     "kanji": "大きい",
     "hiragana": "おおきい",
     "katakana": "オオキイ",
     "romaji": "ookii",
     "meaningEn": "big",
-    "meaningZh": "大",
+    "meaningZh": "大的",
     "pos": "i-adjective",
-    "category": "food",
+    "category": "abstract",
     "level": "N5"
   },
   {
-    "id": "word-import-432",
+    "id": "word-import-434",
     "kanji": "",
     "hiragana": "あまい",
     "katakana": "アマイ",
@@ -5186,19 +5210,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-433",
-    "kanji": "塩っぱい",
-    "hiragana": "しょっぱい",
-    "katakana": "ショッパイ",
-    "romaji": "shoppai",
-    "meaningEn": "salty",
-    "meaningZh": "咸",
-    "pos": "i-adjective",
-    "category": "food",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-434",
+    "id": "word-import-435",
     "kanji": "生",
     "hiragana": "なま",
     "katakana": "ナマ",
@@ -5210,7 +5222,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-435",
+    "id": "word-import-436",
     "kanji": "明るい",
     "hiragana": "あかるい",
     "katakana": "アカルイ",
@@ -5222,25 +5234,13 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-436",
+    "id": "word-import-437",
     "kanji": "綺麗",
     "hiragana": "きれい",
     "katakana": "キレイ",
     "romaji": "kirei",
     "meaningEn": "clean / beautiful",
     "meaningZh": "明亮/乾淨",
-    "pos": "na-adjective",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-437",
-    "kanji": "",
-    "hiragana": "ふるいふるい",
-    "katakana": "フルイフルイ",
-    "romaji": "furuifurui",
-    "meaningEn": "old / worn",
-    "meaningZh": "古舊的",
     "pos": "na-adjective",
     "category": "daily-life",
     "level": "N5"
@@ -5374,7 +5374,7 @@ export const importedVocabulary: VocabEntry[] = [
     "meaningEn": "warm",
     "meaningZh": "暖",
     "pos": "i-adjective",
-    "category": "daily-life",
+    "category": "emotions",
     "level": "N5"
   },
   {
@@ -5419,7 +5419,7 @@ export const importedVocabulary: VocabEntry[] = [
     "hiragana": "ちょっと",
     "katakana": "チョット",
     "romaji": "chotto",
-    "meaningEn": "a little",
+    "meaningEn": "a little / a bit",
     "meaningZh": "有點",
     "pos": "adverb",
     "category": "daily-life",
@@ -5451,18 +5451,6 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-455",
-    "kanji": "",
-    "hiragana": "あと",
-    "katakana": "アト",
-    "romaji": "ato",
-    "meaningEn": "after",
-    "meaningZh": "之後",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-456",
     "kanji": "時々",
     "hiragana": "ときどき",
     "katakana": "トキドキ",
@@ -5474,19 +5462,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-457",
-    "kanji": "",
-    "hiragana": "さい",
-    "katakana": "サイ",
-    "romaji": "sai",
-    "meaningEn": "most / years old",
-    "meaningZh": "最/歲",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-458",
+    "id": "word-import-456",
     "kanji": "",
     "hiragana": "よく",
     "katakana": "ヨク",
@@ -5498,19 +5474,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-459",
-    "kanji": "最後",
-    "hiragana": "さいご",
-    "katakana": "サイゴ",
-    "romaji": "saigo",
-    "meaningEn": "last / final",
-    "meaningZh": "最後",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-460",
+    "id": "word-import-457",
     "kanji": "初",
     "hiragana": "はじ",
     "katakana": "ハジ",
@@ -5522,43 +5486,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-461",
-    "kanji": "後",
-    "hiragana": "このあと",
-    "katakana": "コノアト",
-    "romaji": "konoato",
-    "meaningEn": "after this",
-    "meaningZh": "這之後",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-462",
-    "kanji": "",
-    "hiragana": "すぐ",
-    "katakana": "スグ",
-    "romaji": "sugu",
-    "meaningEn": "right away / soon",
-    "meaningZh": "馬上、容易、距離近",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-463",
-    "kanji": "",
-    "hiragana": "すぐに",
-    "katakana": "スグニ",
-    "romaji": "suguni",
-    "meaningEn": "quickly / soon",
-    "meaningZh": "很快",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-464",
+    "id": "word-import-458",
     "kanji": "",
     "hiragana": "ちょうど",
     "katakana": "チョウド",
@@ -5570,43 +5498,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-465",
-    "kanji": "",
-    "hiragana": "でも",
-    "katakana": "デモ",
-    "romaji": "demo",
-    "meaningEn": "but",
-    "meaningZh": "但是",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-466",
-    "kanji": "全部",
-    "hiragana": "ぜんぶ",
-    "katakana": "ゼンブ",
-    "romaji": "zenbu",
-    "meaningEn": "all",
-    "meaningZh": "全部",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-467",
-    "kanji": "",
-    "hiragana": "もっと",
-    "katakana": "モット",
-    "romaji": "motto",
-    "meaningEn": "more",
-    "meaningZh": "更多",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-468",
+    "id": "word-import-459",
     "kanji": "",
     "hiragana": "ゆっくり",
     "katakana": "ユックリ",
@@ -5618,19 +5510,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-469",
-    "kanji": "一緒に",
-    "hiragana": "いっしょに",
-    "katakana": "イッショニ",
-    "romaji": "isshoni",
-    "meaningEn": "together",
-    "meaningZh": "一起",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-470",
+    "id": "word-import-460",
     "kanji": "色々",
     "hiragana": "いろいろ",
     "katakana": "イロイロ",
@@ -5642,7 +5522,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-471",
+    "id": "word-import-461",
     "kanji": "",
     "hiragana": "また",
     "katakana": "マタ",
@@ -5654,7 +5534,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-472",
+    "id": "word-import-462",
     "kanji": "",
     "hiragana": "もう",
     "katakana": "モウ",
@@ -5666,7 +5546,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-473",
+    "id": "word-import-463",
     "kanji": "",
     "hiragana": "まだ",
     "katakana": "マダ",
@@ -5678,7 +5558,91 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-474",
+    "id": "word-import-464",
+    "kanji": "",
+    "hiragana": "あと",
+    "katakana": "アト",
+    "romaji": "ato",
+    "meaningEn": "after",
+    "meaningZh": "之後",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-465",
+    "kanji": "",
+    "hiragana": "さい",
+    "katakana": "サイ",
+    "romaji": "sai",
+    "meaningEn": "most / years old",
+    "meaningZh": "最/歲",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-466",
+    "kanji": "最後",
+    "hiragana": "さいご",
+    "katakana": "サイゴ",
+    "romaji": "saigo",
+    "meaningEn": "last / final",
+    "meaningZh": "最後",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-467",
+    "kanji": "後",
+    "hiragana": "このあと",
+    "katakana": "コノアト",
+    "romaji": "konoato",
+    "meaningEn": "after this",
+    "meaningZh": "這之後",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-468",
+    "kanji": "",
+    "hiragana": "すぐに",
+    "katakana": "スグニ",
+    "romaji": "suguni",
+    "meaningEn": "quickly / soon",
+    "meaningZh": "很快",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-469",
+    "kanji": "",
+    "hiragana": "でも",
+    "katakana": "デモ",
+    "romaji": "demo",
+    "meaningEn": "but",
+    "meaningZh": "但是",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-470",
+    "kanji": "",
+    "hiragana": "もっと",
+    "katakana": "モット",
+    "romaji": "motto",
+    "meaningEn": "more",
+    "meaningZh": "更多",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-471",
     "kanji": "",
     "hiragana": "よく",
     "katakana": "ヨク",
@@ -5690,31 +5654,19 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-475",
-    "kanji": "大分",
-    "hiragana": "だいぶ",
-    "katakana": "ダイブ",
-    "romaji": "daibu",
-    "meaningEn": "considerably",
-    "meaningZh": "很大程度",
+    "id": "word-import-472",
+    "kanji": "",
+    "hiragana": "あまり",
+    "katakana": "アマリ",
+    "romaji": "amari",
+    "meaningEn": "not very (with negative)",
+    "meaningZh": "不很 / 不太",
     "pos": "adverb",
     "category": "daily-life",
     "level": "N5"
   },
   {
-    "id": "word-import-476",
-    "kanji": "随分",
-    "hiragana": "ずいぶん",
-    "katakana": "ズイブン",
-    "romaji": "zuibun",
-    "meaningEn": "very / quite",
-    "meaningZh": "非常、相當",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-477",
+    "id": "word-import-473",
     "kanji": "",
     "hiragana": "あまりに",
     "katakana": "アマリニ",
@@ -5726,19 +5678,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-478",
-    "kanji": "十分",
-    "hiragana": "じゅうぶん",
-    "katakana": "ジュウブン",
-    "romaji": "juubun",
-    "meaningEn": "enough / sufficient",
-    "meaningZh": "十分，足夠",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-479",
+    "id": "word-import-474",
     "kanji": "",
     "hiragana": "だんだん",
     "katakana": "ダンダン",
@@ -5750,25 +5690,85 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-480",
+    "id": "word-import-475",
+    "kanji": "少し",
+    "hiragana": "すこし",
+    "katakana": "スコシ",
+    "romaji": "sukoshi",
+    "meaningEn": "a little / some",
+    "meaningZh": "一點點 / 一些",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-476",
     "kanji": "",
-    "hiragana": "ちゃんと",
-    "katakana": "チャント",
-    "romaji": "chanto",
-    "meaningEn": "properly / correctly",
-    "meaningZh": "好好地",
+    "hiragana": "たくさん",
+    "katakana": "タクサン",
+    "romaji": "takusan",
+    "meaningEn": "a lot / many",
+    "meaningZh": "很多、足夠（一般指物品）",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-477",
+    "kanji": "",
+    "hiragana": "おおぜい",
+    "katakana": "オオゼイ",
+    "romaji": "oozei",
+    "meaningEn": "many people",
+    "meaningZh": "表人數眾多",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-478",
+    "kanji": "結構",
+    "hiragana": "けっこう",
+    "katakana": "ケッコウ",
+    "romaji": "kekkou",
+    "meaningEn": "quite enough / fine",
+    "meaningZh": "很好、完美 (這裡有滿足、十分足夠的意思)",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-479",
+    "kanji": "大抵",
+    "hiragana": "たいてい",
+    "katakana": "タイテイ",
+    "romaji": "taitei",
+    "meaningEn": "usually / mostly",
+    "meaningZh": "大致、通常、大部分（指佔的比率高）",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-480",
+    "kanji": "大変",
+    "hiragana": "たいへん",
+    "katakana": "タイヘン",
+    "romaji": "taihen",
+    "meaningEn": "very",
+    "meaningZh": "非常",
     "pos": "adverb",
     "category": "daily-life",
     "level": "N5"
   },
   {
     "id": "word-import-481",
-    "kanji": "",
-    "hiragana": "ちょっと",
-    "katakana": "チョット",
-    "romaji": "chotto",
-    "meaningEn": "a little / a bit",
-    "meaningZh": "稍微、有點",
+    "kanji": "一番",
+    "hiragana": "いちばん",
+    "katakana": "イチバン",
+    "romaji": "ichiban",
+    "meaningEn": "most / best",
+    "meaningZh": "最、第一（表極致程度）",
     "pos": "adverb",
     "category": "daily-life",
     "level": "N5"
@@ -5787,90 +5787,6 @@ export const importedVocabulary: VocabEntry[] = [
   },
   {
     "id": "word-import-483",
-    "kanji": "少し",
-    "hiragana": "すこし",
-    "katakana": "スコシ",
-    "romaji": "sukoshi",
-    "meaningEn": "a little / some",
-    "meaningZh": "一點點、一些",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-484",
-    "kanji": "",
-    "hiragana": "たくさん",
-    "katakana": "タクサン",
-    "romaji": "takusan",
-    "meaningEn": "a lot / many",
-    "meaningZh": "很多、足夠（一般指物品）",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-485",
-    "kanji": "",
-    "hiragana": "おおぜい",
-    "katakana": "オオゼイ",
-    "romaji": "oozei",
-    "meaningEn": "many people",
-    "meaningZh": "表人數眾多",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-486",
-    "kanji": "結構",
-    "hiragana": "けっこう",
-    "katakana": "ケッコウ",
-    "romaji": "kekkou",
-    "meaningEn": "quite enough / fine",
-    "meaningZh": "很好、完美 (這裡有滿足、十分足夠的意思)",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-487",
-    "kanji": "大抵",
-    "hiragana": "たいてい",
-    "katakana": "タイテイ",
-    "romaji": "taitei",
-    "meaningEn": "usually / mostly",
-    "meaningZh": "大致、通常、大部分（指佔的比率高）",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-488",
-    "kanji": "大変",
-    "hiragana": "たいへん",
-    "katakana": "タイヘン",
-    "romaji": "taihen",
-    "meaningEn": "very",
-    "meaningZh": "非常",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-489",
-    "kanji": "一番",
-    "hiragana": "いちばん",
-    "katakana": "イチバン",
-    "romaji": "ichiban",
-    "meaningEn": "most / best",
-    "meaningZh": "最、第一（表極致程度）",
-    "pos": "adverb",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-490",
     "kanji": "",
     "hiragana": "どうも",
     "katakana": "ドウモ",
@@ -5882,7 +5798,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-491",
+    "id": "word-import-484",
     "kanji": "",
     "hiragana": "もう",
     "katakana": "モウ",
@@ -5894,7 +5810,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-492",
+    "id": "word-import-485",
     "kanji": "",
     "hiragana": "もっと",
     "katakana": "モット",
@@ -5906,7 +5822,67 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-493",
+    "id": "word-import-486",
+    "kanji": "大分",
+    "hiragana": "だいぶ",
+    "katakana": "ダイブ",
+    "romaji": "daibu",
+    "meaningEn": "considerably",
+    "meaningZh": "很大程度",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-487",
+    "kanji": "随分",
+    "hiragana": "ずいぶん",
+    "katakana": "ズイブン",
+    "romaji": "zuibun",
+    "meaningEn": "very / quite",
+    "meaningZh": "非常、相當",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-488",
+    "kanji": "多分",
+    "hiragana": "たぶん",
+    "katakana": "タブン",
+    "romaji": "tabun",
+    "meaningEn": "probably / perhaps",
+    "meaningZh": "大概 / 或許",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-489",
+    "kanji": "十分",
+    "hiragana": "じゅうぶん",
+    "katakana": "ジュウブン",
+    "romaji": "juubun",
+    "meaningEn": "enough / sufficient",
+    "meaningZh": "十分，足夠",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-490",
+    "kanji": "",
+    "hiragana": "ちゃんと",
+    "katakana": "チャント",
+    "romaji": "chanto",
+    "meaningEn": "properly / correctly",
+    "meaningZh": "好好地",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-491",
     "kanji": "",
     "hiragana": "とても",
     "katakana": "トテモ",
@@ -5918,7 +5894,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-494",
+    "id": "word-import-492",
     "kanji": "",
     "hiragana": "どう",
     "katakana": "ドウ",
@@ -5930,7 +5906,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-495",
+    "id": "word-import-493",
     "kanji": "",
     "hiragana": "いかが",
     "katakana": "イカガ",
@@ -5942,7 +5918,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-496",
+    "id": "word-import-494",
     "kanji": "",
     "hiragana": "どうも",
     "katakana": "ドウモ",
@@ -5954,7 +5930,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-497",
+    "id": "word-import-495",
     "kanji": "",
     "hiragana": "どうしても",
     "katakana": "ドウシテモ",
@@ -5966,7 +5942,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-498",
+    "id": "word-import-496",
     "kanji": "",
     "hiragana": "たぶん",
     "katakana": "タブン",
@@ -5978,7 +5954,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-499",
+    "id": "word-import-497",
     "kanji": "",
     "hiragana": "なんで",
     "katakana": "ナンデ",
@@ -5990,31 +5966,31 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-500",
+    "id": "word-import-498",
     "kanji": "",
     "hiragana": "どうして",
     "katakana": "ドウシテ",
     "romaji": "doushite",
     "meaningEn": "why",
-    "meaningZh": "為什麼（比「なんで」鄭重）",
+    "meaningZh": "為什麼",
     "pos": "adverb",
     "category": "daily-life",
     "level": "N5"
   },
   {
-    "id": "word-import-501",
+    "id": "word-import-499",
     "kanji": "",
     "hiragana": "なぜ",
     "katakana": "ナゼ",
     "romaji": "naze",
     "meaningEn": "why",
-    "meaningZh": "為何（比「どうして」鄭重）",
+    "meaningZh": "為何",
     "pos": "adverb",
     "category": "daily-life",
     "level": "N5"
   },
   {
-    "id": "word-import-502",
+    "id": "word-import-500",
     "kanji": "",
     "hiragana": "もちろん",
     "katakana": "モチロン",
@@ -6026,7 +6002,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-503",
+    "id": "word-import-501",
     "kanji": "",
     "hiragana": "まるで",
     "katakana": "マルデ",
@@ -6038,7 +6014,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-504",
+    "id": "word-import-502",
     "kanji": "",
     "hiragana": "なん",
     "katakana": "ナン",
@@ -6050,7 +6026,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-505",
+    "id": "word-import-503",
     "kanji": "",
     "hiragana": "この",
     "katakana": "コノ",
@@ -6062,7 +6038,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-506",
+    "id": "word-import-504",
     "kanji": "",
     "hiragana": "あの",
     "katakana": "アノ",
@@ -6074,7 +6050,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-507",
+    "id": "word-import-505",
     "kanji": "",
     "hiragana": "どの",
     "katakana": "ドノ",
@@ -6086,7 +6062,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-508",
+    "id": "word-import-506",
     "kanji": "",
     "hiragana": "こん",
     "katakana": "コン",
@@ -6098,7 +6074,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-509",
+    "id": "word-import-507",
     "kanji": "",
     "hiragana": "じゃあ",
     "katakana": "ジャア",
@@ -6110,7 +6086,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-510",
+    "id": "word-import-508",
     "kanji": "",
     "hiragana": "ああ",
     "katakana": "アア",
@@ -6122,7 +6098,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-511",
+    "id": "word-import-509",
     "kanji": "",
     "hiragana": "ええ",
     "katakana": "エエ",
@@ -6134,7 +6110,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-512",
+    "id": "word-import-510",
     "kanji": "",
     "hiragana": "そう",
     "katakana": "ソウ",
@@ -6146,19 +6122,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-513",
-    "kanji": "",
-    "hiragana": "あのあのう",
-    "katakana": "アノアノウ",
-    "romaji": "anoanou",
-    "meaningEn": "um / well",
-    "meaningZh": "那個、、 隈 (開頭的冒頭語)",
-    "pos": "interjection",
-    "category": "daily-life",
-    "level": "N5"
-  },
-  {
-    "id": "word-import-514",
+    "id": "word-import-511",
     "kanji": "",
     "hiragana": "さあ",
     "katakana": "サア",
@@ -6170,7 +6134,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-515",
+    "id": "word-import-512",
     "kanji": "",
     "hiragana": "はい",
     "katakana": "ハイ",
@@ -6182,7 +6146,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-516",
+    "id": "word-import-513",
     "kanji": "",
     "hiragana": "いいえ",
     "katakana": "イイエ",
@@ -6194,7 +6158,7 @@ export const importedVocabulary: VocabEntry[] = [
     "level": "N5"
   },
   {
-    "id": "word-import-517",
+    "id": "word-import-514",
     "kanji": "",
     "hiragana": "もしもし",
     "katakana": "モシモシ",
@@ -6203,6 +6167,1002 @@ export const importedVocabulary: VocabEntry[] = [
     "meaningZh": "隈(在電話中呼喚對方)",
     "pos": "interjection",
     "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-515",
+    "kanji": "",
+    "hiragana": "すーぷ",
+    "katakana": "スープ",
+    "romaji": "suupu",
+    "meaningEn": "soup",
+    "meaningZh": "湯",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-516",
+    "kanji": "豆乳",
+    "hiragana": "とうにゅう",
+    "katakana": "トウニュウ",
+    "romaji": "tounyuu",
+    "meaningEn": "soy milk",
+    "meaningZh": "豆漿 / 豆奶",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-517",
+    "kanji": "",
+    "hiragana": "これから",
+    "katakana": "コレカラ",
+    "romaji": "korekara",
+    "meaningEn": "from now on",
+    "meaningZh": "從現在開始",
+    "pos": "adverb",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-518",
+    "kanji": "砂糖",
+    "hiragana": "さとう",
+    "katakana": "サトウ",
+    "romaji": "satou",
+    "meaningEn": "sugar",
+    "meaningZh": "糖",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-519",
+    "kanji": "油っこい",
+    "hiragana": "あぶらっこい",
+    "katakana": "アブラッコイ",
+    "romaji": "aburakkoi",
+    "meaningEn": "greasy / oily",
+    "meaningZh": "油膩的",
+    "pos": "i-adjective",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-520",
+    "kanji": "果物",
+    "hiragana": "くだもの",
+    "katakana": "クダモノ",
+    "romaji": "kudamono",
+    "meaningEn": "fruit",
+    "meaningZh": "水果",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-521",
+    "kanji": "",
+    "hiragana": "ぶろっこりー",
+    "katakana": "ブロッコリー",
+    "romaji": "burokkorii",
+    "meaningEn": "broccoli",
+    "meaningZh": "西蘭花",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-522",
+    "kanji": "",
+    "hiragana": "おれんじ",
+    "katakana": "オレンジ",
+    "romaji": "orenji",
+    "meaningEn": "orange",
+    "meaningZh": "橙子",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-523",
+    "kanji": "九つ",
+    "hiragana": "ここのつ",
+    "katakana": "ココノツ",
+    "romaji": "kokonotsu",
+    "meaningEn": "nine things",
+    "meaningZh": "九個",
+    "pos": "noun",
+    "category": "numbers",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-524",
+    "kanji": "",
+    "hiragana": "りんご",
+    "katakana": "リンゴ",
+    "romaji": "ringo",
+    "meaningEn": "apple",
+    "meaningZh": "蘋果",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-525",
+    "kanji": "",
+    "hiragana": "よーぐると",
+    "katakana": "ヨーグルト",
+    "romaji": "yooguruto",
+    "meaningEn": "yogurt",
+    "meaningZh": "乳酪",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-526",
+    "kanji": "健康的",
+    "hiragana": "けんこうてき",
+    "katakana": "ケンコウテキ",
+    "romaji": "kenkouteki",
+    "meaningEn": "healthy",
+    "meaningZh": "健康",
+    "pos": "na-adjective",
+    "category": "emotions",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-527",
+    "kanji": "八つ",
+    "hiragana": "やっつ",
+    "katakana": "ヤッツ",
+    "romaji": "yattsu",
+    "meaningEn": "eight things",
+    "meaningZh": "八個",
+    "pos": "noun",
+    "category": "numbers",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-528",
+    "kanji": "",
+    "hiragana": "いくつ",
+    "katakana": "イクツ",
+    "romaji": "ikutsu",
+    "meaningEn": "how many",
+    "meaningZh": "幾多個",
+    "pos": "pronoun",
+    "category": "numbers",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-529",
+    "kanji": "",
+    "hiragana": "じむ",
+    "katakana": "ジム",
+    "romaji": "jimu",
+    "meaningEn": "gym",
+    "meaningZh": "健身房",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-530",
+    "kanji": "",
+    "hiragana": "ぷろていんばー",
+    "katakana": "プロテインバー",
+    "romaji": "puroteinbaa",
+    "meaningEn": "protein bar",
+    "meaningZh": "蛋白棒",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-531",
+    "kanji": "大会",
+    "hiragana": "たいかい",
+    "katakana": "タイカイ",
+    "romaji": "taikai",
+    "meaningEn": "tournament / competition",
+    "meaningZh": "比賽",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-532",
+    "kanji": "水泳",
+    "hiragana": "すいえい",
+    "katakana": "スイエイ",
+    "romaji": "suiei",
+    "meaningEn": "swimming",
+    "meaningZh": "游泳",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-533",
+    "kanji": "",
+    "hiragana": "さーくる",
+    "katakana": "サークル",
+    "romaji": "saakuru",
+    "meaningEn": "club / circle",
+    "meaningZh": "俱樂部",
+    "pos": "noun",
+    "category": "school",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-534",
+    "kanji": "",
+    "hiragana": "ぼらんてぃあ",
+    "katakana": "ボランティア",
+    "romaji": "borantia",
+    "meaningEn": "volunteer work",
+    "meaningZh": "志願服務",
+    "pos": "noun",
+    "category": "society",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-535",
+    "kanji": "",
+    "hiragana": "ちぇす",
+    "katakana": "チェス",
+    "romaji": "chesu",
+    "meaningEn": "chess",
+    "meaningZh": "棋 / 國際象棋",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-536",
+    "kanji": "",
+    "hiragana": "ぼーどげーむ",
+    "katakana": "ボードゲーム",
+    "romaji": "boodogeemu",
+    "meaningEn": "board game",
+    "meaningZh": "桌游",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-537",
+    "kanji": "入ります",
+    "hiragana": "はいります",
+    "katakana": "ハイリマス",
+    "romaji": "hairimasu",
+    "meaningEn": "join / enter",
+    "meaningZh": "加入",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-538",
+    "kanji": "寮",
+    "hiragana": "りょう",
+    "katakana": "リョウ",
+    "romaji": "ryou",
+    "meaningEn": "dormitory",
+    "meaningZh": "宿舍",
+    "pos": "noun",
+    "category": "school",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-539",
+    "kanji": "駅",
+    "hiragana": "えき",
+    "katakana": "エキ",
+    "romaji": "eki",
+    "meaningEn": "station",
+    "meaningZh": "車站",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-540",
+    "kanji": "近くの",
+    "hiragana": "ちかくの",
+    "katakana": "チカクノ",
+    "romaji": "chikakuno",
+    "meaningEn": "nearby",
+    "meaningZh": "附近的",
+    "pos": "expression",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-541",
+    "kanji": "",
+    "hiragana": "きゃんぱす",
+    "katakana": "キャンパス",
+    "romaji": "kyampasu",
+    "meaningEn": "campus",
+    "meaningZh": "校園",
+    "pos": "noun",
+    "category": "school",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-542",
+    "kanji": "",
+    "hiragana": "るーむめいと",
+    "katakana": "ルームメイト",
+    "romaji": "ruumumeito",
+    "meaningEn": "roommate",
+    "meaningZh": "室友",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-543",
+    "kanji": "ドイツ語",
+    "hiragana": "どいつご",
+    "katakana": "ドイツゴ",
+    "romaji": "doitsugo",
+    "meaningEn": "German",
+    "meaningZh": "德語",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-544",
+    "kanji": "",
+    "hiragana": "どいつ",
+    "katakana": "ドイツ",
+    "romaji": "doitsu",
+    "meaningEn": "Germany",
+    "meaningZh": "德國",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-545",
+    "kanji": "タガログ語",
+    "hiragana": "たがろぐご",
+    "katakana": "タガログゴ",
+    "romaji": "tagarogugo",
+    "meaningEn": "Tagalog",
+    "meaningZh": "他加碌語 / 菲律賓語",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-546",
+    "kanji": "",
+    "hiragana": "ふぃりぴん",
+    "katakana": "フィリピン",
+    "romaji": "firipin",
+    "meaningEn": "the Philippines",
+    "meaningZh": "菲律賓",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-547",
+    "kanji": "四年生",
+    "hiragana": "よねんせい",
+    "katakana": "ヨネンセイ",
+    "romaji": "yonensei",
+    "meaningEn": "fourth-year student",
+    "meaningZh": "四年級生",
+    "pos": "noun",
+    "category": "school",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-548",
+    "kanji": "専攻",
+    "hiragana": "せんこう",
+    "katakana": "センコウ",
+    "romaji": "senkou",
+    "meaningEn": "major",
+    "meaningZh": "專業",
+    "pos": "noun",
+    "category": "school",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-549",
+    "kanji": "",
+    "hiragana": "びじねす",
+    "katakana": "ビジネス",
+    "romaji": "bijinesu",
+    "meaningEn": "business",
+    "meaningZh": "商業",
+    "pos": "noun",
+    "category": "work",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-550",
+    "kanji": "数学",
+    "hiragana": "すうがく",
+    "katakana": "スウガク",
+    "romaji": "suugaku",
+    "meaningEn": "mathematics",
+    "meaningZh": "數學",
+    "pos": "noun",
+    "category": "school",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-551",
+    "kanji": "三年生",
+    "hiragana": "さんねんせい",
+    "katakana": "サンネンセイ",
+    "romaji": "sannensei",
+    "meaningEn": "third-year student",
+    "meaningZh": "三年級生",
+    "pos": "noun",
+    "category": "school",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-552",
+    "kanji": "二年生",
+    "hiragana": "にねんせい",
+    "katakana": "ニネンセイ",
+    "romaji": "ninensei",
+    "meaningEn": "second-year student",
+    "meaningZh": "二年級生",
+    "pos": "noun",
+    "category": "school",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-553",
+    "kanji": "一年生",
+    "hiragana": "いちねんせい",
+    "katakana": "イチネンセイ",
+    "romaji": "ichinensei",
+    "meaningEn": "first-year student",
+    "meaningZh": "一年級生",
+    "pos": "noun",
+    "category": "school",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-554",
+    "kanji": "",
+    "hiragana": "せむ",
+    "katakana": "セム",
+    "romaji": "semu",
+    "meaningEn": "Sam",
+    "meaningZh": "山姆",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-555",
+    "kanji": "何年生",
+    "hiragana": "なんねんせい",
+    "katakana": "ナンネンセイ",
+    "romaji": "nannensei",
+    "meaningEn": "what year student",
+    "meaningZh": "幾年級生",
+    "pos": "noun",
+    "category": "school",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-556",
+    "kanji": "",
+    "hiragana": "いるみねーしょん",
+    "katakana": "イルミネーション",
+    "romaji": "irumineeshon",
+    "meaningEn": "illumination / light display",
+    "meaningZh": "燈光大會",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-557",
+    "kanji": "",
+    "hiragana": "かうんとだうん",
+    "katakana": "カウントダウン",
+    "romaji": "kauntodaun",
+    "meaningEn": "countdown",
+    "meaningZh": "倒數",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-558",
+    "kanji": "大晦日",
+    "hiragana": "おおみそか",
+    "katakana": "オオミソカ",
+    "romaji": "oomisoka",
+    "meaningEn": "New Year's Eve",
+    "meaningZh": "除夕",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-559",
+    "kanji": "十二月",
+    "hiragana": "じゅうにがつ",
+    "katakana": "ジュウニガツ",
+    "romaji": "juunigatsu",
+    "meaningEn": "December",
+    "meaningZh": "十二月",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-560",
+    "kanji": "",
+    "hiragana": "くりすます",
+    "katakana": "クリスマス",
+    "romaji": "kurisumasu",
+    "meaningEn": "Christmas",
+    "meaningZh": "聖誕節",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-561",
+    "kanji": "",
+    "hiragana": "ぱーてぃー",
+    "katakana": "パーティー",
+    "romaji": "paatii",
+    "meaningEn": "party",
+    "meaningZh": "派對",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-562",
+    "kanji": "",
+    "hiragana": "はろうぃん",
+    "katakana": "ハロウィン",
+    "romaji": "harowin",
+    "meaningEn": "Halloween",
+    "meaningZh": "萬聖節",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-563",
+    "kanji": "十月",
+    "hiragana": "じゅうがつ",
+    "katakana": "ジュウガツ",
+    "romaji": "juugatsu",
+    "meaningEn": "October",
+    "meaningZh": "十月",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-564",
+    "kanji": "三十一日",
+    "hiragana": "さんじゅういちにち",
+    "katakana": "サンジュウイチニチ",
+    "romaji": "sanjuuichinichi",
+    "meaningEn": "the thirty-first",
+    "meaningZh": "三十一日",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-565",
+    "kanji": "",
+    "hiragana": "ぱれーど",
+    "katakana": "パレード",
+    "romaji": "pareedo",
+    "meaningEn": "parade",
+    "meaningZh": "游行",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-566",
+    "kanji": "",
+    "hiragana": "こみゅにてぃせんたー",
+    "katakana": "コミュニティセンター",
+    "romaji": "komyunitisentaa",
+    "meaningEn": "community center",
+    "meaningZh": "社區中心",
+    "pos": "noun",
+    "category": "society",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-567",
+    "kanji": "太鼓",
+    "hiragana": "たいこ",
+    "katakana": "タイコ",
+    "romaji": "taiko",
+    "meaningEn": "taiko drum",
+    "meaningZh": "太鼓",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-568",
+    "kanji": "",
+    "hiragana": "こんてすと",
+    "katakana": "コンテスト",
+    "romaji": "kontesuto",
+    "meaningEn": "contest",
+    "meaningZh": "競賽",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-569",
+    "kanji": "",
+    "hiragana": "だんす",
+    "katakana": "ダンス",
+    "romaji": "dansu",
+    "meaningEn": "dance",
+    "meaningZh": "舞蹈",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-570",
+    "kanji": "八月",
+    "hiragana": "はちがつ",
+    "katakana": "ハチガツ",
+    "romaji": "hachigatsu",
+    "meaningEn": "August",
+    "meaningZh": "八月",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-571",
+    "kanji": "お祭り",
+    "hiragana": "おまつり",
+    "katakana": "オマツリ",
+    "romaji": "omatsuri",
+    "meaningEn": "festival",
+    "meaningZh": "節慶",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-572",
+    "kanji": "",
+    "hiragana": "ちょこばなな",
+    "katakana": "チョコバナナ",
+    "romaji": "chokobanana",
+    "meaningEn": "chocolate banana",
+    "meaningZh": "巧克力香蕉",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-573",
+    "kanji": "食べ物",
+    "hiragana": "たべもの",
+    "katakana": "タベモノ",
+    "romaji": "tabemono",
+    "meaningEn": "food",
+    "meaningZh": "食物",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-574",
+    "kanji": "今週末",
+    "hiragana": "こんしゅうまつ",
+    "katakana": "コンシュウマツ",
+    "romaji": "konshuumatsu",
+    "meaningEn": "this weekend",
+    "meaningZh": "今週末",
+    "pos": "noun",
+    "category": "time",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-575",
+    "kanji": "",
+    "hiragana": "いべんと",
+    "katakana": "イベント",
+    "romaji": "ibento",
+    "meaningEn": "event",
+    "meaningZh": "活動",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-576",
+    "kanji": "花火大会",
+    "hiragana": "はなびたいかい",
+    "katakana": "ハナビタイカイ",
+    "romaji": "hanabitaikai",
+    "meaningEn": "fireworks festival",
+    "meaningZh": "煙火大會",
+    "pos": "noun",
+    "category": "culture",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-577",
+    "kanji": "お皿",
+    "hiragana": "おさら",
+    "katakana": "オサラ",
+    "romaji": "osara",
+    "meaningEn": "plate",
+    "meaningZh": "盤子",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-578",
+    "kanji": "",
+    "hiragana": "いらっしゃい",
+    "katakana": "イラッシャイ",
+    "romaji": "irasshai",
+    "meaningEn": "welcome",
+    "meaningZh": "歡迎",
+    "pos": "interjection",
+    "category": "greetings",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-579",
+    "kanji": "",
+    "hiragana": "ないふ",
+    "katakana": "ナイフ",
+    "romaji": "naifu",
+    "meaningEn": "knife",
+    "meaningZh": "刀子",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-580",
+    "kanji": "切ります",
+    "hiragana": "きります",
+    "katakana": "キリマス",
+    "romaji": "kirimasu",
+    "meaningEn": "cut",
+    "meaningZh": "切",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-581",
+    "kanji": "六百",
+    "hiragana": "ろっぴゃく",
+    "katakana": "ロッピャク",
+    "romaji": "roppyaku",
+    "meaningEn": "six hundred",
+    "meaningZh": "六百",
+    "pos": "noun",
+    "category": "numbers",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-582",
+    "kanji": "",
+    "hiragana": "おもちゃ",
+    "katakana": "オモチャ",
+    "romaji": "omocha",
+    "meaningEn": "toy",
+    "meaningZh": "玩具",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-583",
+    "kanji": "",
+    "hiragana": "へっどほん",
+    "katakana": "ヘッドホン",
+    "romaji": "heddohon",
+    "meaningEn": "headphones",
+    "meaningZh": "耳機",
+    "pos": "noun",
+    "category": "technology",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-584",
+    "kanji": "",
+    "hiragana": "たぶれっと",
+    "katakana": "タブレット",
+    "romaji": "taburetto",
+    "meaningEn": "tablet",
+    "meaningZh": "平板電腦",
+    "pos": "noun",
+    "category": "technology",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-585",
+    "kanji": "電気屋",
+    "hiragana": "でんきや",
+    "katakana": "デンキヤ",
+    "romaji": "denkiya",
+    "meaningEn": "electronics store",
+    "meaningZh": "電器店",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-586",
+    "kanji": "",
+    "hiragana": "かっぷ",
+    "katakana": "カップ",
+    "romaji": "kappu",
+    "meaningEn": "cup",
+    "meaningZh": "杯子",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-587",
+    "kanji": "百円ショップ",
+    "hiragana": "ひゃくえんしょっぷ",
+    "katakana": "ヒャクエンショップ",
+    "romaji": "hyakuenshoppu",
+    "meaningEn": "100-yen shop",
+    "meaningZh": "一百日元店",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-588",
+    "kanji": "",
+    "hiragana": "ふぉーく",
+    "katakana": "フォーク",
+    "romaji": "fooku",
+    "meaningEn": "fork",
+    "meaningZh": "叉子",
+    "pos": "noun",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-589",
+    "kanji": "渡ります",
+    "hiragana": "わたります",
+    "katakana": "ワタリマス",
+    "romaji": "watarimasu",
+    "meaningEn": "cross",
+    "meaningZh": "過 / 經過",
+    "pos": "verb",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-590",
+    "kanji": "途中で",
+    "hiragana": "とちゅうで",
+    "katakana": "トチュウデ",
+    "romaji": "tochuude",
+    "meaningEn": "on the way",
+    "meaningZh": "在路上",
+    "pos": "adverb",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-591",
+    "kanji": "",
+    "hiragana": "ふらいどちきん",
+    "katakana": "フライドチキン",
+    "romaji": "furaidochikin",
+    "meaningEn": "fried chicken",
+    "meaningZh": "炸雞",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-592",
+    "kanji": "",
+    "hiragana": "どうやって",
+    "katakana": "ドウヤッテ",
+    "romaji": "douyatte",
+    "meaningEn": "how",
+    "meaningZh": "怎麼",
+    "pos": "adverb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-593",
+    "kanji": "道",
+    "hiragana": "みち",
+    "katakana": "ミチ",
+    "romaji": "michi",
+    "meaningEn": "road / way",
+    "meaningZh": "路",
+    "pos": "noun",
+    "category": "travel",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-594",
+    "kanji": "",
+    "hiragana": "ぽてとちっぷす",
+    "katakana": "ポテトチップス",
+    "romaji": "potetochippusu",
+    "meaningEn": "potato chips",
+    "meaningZh": "薯片",
+    "pos": "noun",
+    "category": "food",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-595",
+    "kanji": "待ちます",
+    "hiragana": "まちます",
+    "katakana": "マチマス",
+    "romaji": "machimasu",
+    "meaningEn": "wait",
+    "meaningZh": "等待",
+    "pos": "verb",
+    "category": "daily-life",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-596",
+    "kanji": "",
+    "hiragana": "いとこ",
+    "katakana": "イトコ",
+    "romaji": "itoko",
+    "meaningEn": "cousin",
+    "meaningZh": "表親",
+    "pos": "noun",
+    "category": "family",
+    "level": "N5"
+  },
+  {
+    "id": "word-import-597",
+    "kanji": "円",
+    "hiragana": "えん",
+    "katakana": "エン",
+    "romaji": "en",
+    "meaningEn": "yen",
+    "meaningZh": "日元",
+    "pos": "noun",
+    "category": "numbers",
     "level": "N5"
   }
 ];

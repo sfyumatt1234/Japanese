@@ -8,6 +8,7 @@ import Levels from './pages/Levels';
 import ImportPage from './pages/Import';
 import Grammar from './pages/Grammar';
 import WordSheet from './pages/WordSheet';
+import VocabularyQA from './pages/VocabularyQA';
 
 export default function App() {
   return (
@@ -18,6 +19,7 @@ export default function App() {
           <Route path="gojuon" element={<Gojuon />} />
           <Route path="kanji" element={<Kanji />} />
           <Route path="vocab" element={<Vocabulary />} />
+          <Route path="vocab-qa" element={<VocabularyQA />} />
           <Route path="word-sheet" element={<WordSheet />} />
           <Route path="grammar" element={<Grammar />} />
           <Route path="levels" element={<Levels />} />
